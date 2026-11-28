@@ -11,8 +11,8 @@
         "anchor": "pizza-agent",
         "title": "AI 비서가|카드 없이|피자 9판을 시켰어요",
         "dek": "영국에서|은행 계좌로 바로 내는|시험을 했어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d_min.webp"
+        "illust": "assets/img/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d.webp",
+        "thumb": "assets/img/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d_min.webp"
       },
       {
         "tag": "일",
@@ -20,8 +20,8 @@
         "anchor": "ai-datacenter",
         "title": "동해에|아시아에서 가장 큰|AI 데이터센터를|짓기 시작했어요",
         "dek": "다 지으면|일자리가 1,000개쯤|생길 거래요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8_min.webp"
+        "illust": "assets/img/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8.webp",
+        "thumb": "assets/img/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8_min.webp"
       },
       {
         "tag": "일",
@@ -29,8 +29,8 @@
         "anchor": "vibe-coding",
         "title": "AI에게 말로 시켜|공무원이 만든 앱,|시청이 정식으로 써요",
         "dek": "코딩을 몰라도|말로 설명해서|앱을 만들었어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1_min.webp"
+        "illust": "assets/img/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1.webp",
+        "thumb": "assets/img/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1_min.webp"
       }
     ],
     "keywords": [
