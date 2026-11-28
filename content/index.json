@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-11-29",
+      "title": "카드 없이 결제하는 AI, 동해 AI 데이터센터, 공무원이 말로 만든 앱",
+      "file": "content/2026-11-29.json",
+      "stories": [
+        {
+          "anchor": "pizza-agent",
+          "tag": "돈",
+          "color": "yellow",
+          "title": "AI 비서가 카드 없이 피자 9판을 시켰어요"
+        },
+        {
+          "anchor": "ai-datacenter",
+          "tag": "일",
+          "color": "blue",
+          "title": "동해에 아시아에서 가장 큰 AI 데이터센터를 짓기 시작했어요"
+        },
+        {
+          "anchor": "vibe-coding",
+          "tag": "일",
+          "color": "green",
+          "title": "AI에게 말로 시켜 공무원이 만든 앱, 시청이 정식으로 써요"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "title": "가짜 AI 치과의사, 사기범 목소리 잡는 AI, AI 타고 온 쇼핑 손님",
       "file": "content/2026-11-28.json",
