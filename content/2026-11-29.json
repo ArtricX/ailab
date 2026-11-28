@@ -1,0 +1,649 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "weekday": "일",
+  "url": "https://aigo.artricx.com/posts/2026-11-29.html",
+  "minutes": 5,
+  "title": {
+    "text": "카드 없이 결제하는 AI, 동해 AI 데이터센터, 공무원이 말로 만든 앱",
+    "phrases": [
+      "카드 없이",
+      "결제하는 AI,",
+      "동해 AI 데이터센터,",
+      "공무원이 말로 만든 앱"
+    ]
+  },
+  "share": {
+    "title": "AI 비서가 카드 없이 피자 9판을 시켰어요 외 2건 · 아이고 11월 29일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 11월 29일 일요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-11-29.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "pizza-agent",
+      "tag": "돈",
+      "color": "yellow",
+      "label": "카드 없는 AI 결제"
+    },
+    {
+      "anchor": "ai-datacenter",
+      "tag": "일",
+      "color": "blue",
+      "label": "동해 AI 데이터센터"
+    },
+    {
+      "anchor": "vibe-coding",
+      "tag": "일",
+      "color": "green",
+      "label": "말로 만든 앱"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "pizza-agent",
+      "url": "https://aigo.artricx.com/posts/2026-11-29.html#pizza-agent",
+      "tag": "돈",
+      "color": "yellow",
+      "title": {
+        "text": "AI 비서가 카드 없이 피자 9판을 시켰어요",
+        "phrases": [
+          "AI 비서가",
+          "카드 없이",
+          "피자 9판을 시켰어요"
+        ]
+      },
+      "dek": {
+        "text": "영국에서 은행 계좌로 바로 내는 시험을 했어요.",
+        "phrases": [
+          "영국에서",
+          "은행 계좌로 바로 내는",
+          "시험을 했어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 거실의 크림색 소파에서 남색 스웨터를 입은 회색 머리 남성이 어깨 너머로 보이는 휴대폰 화면 속 초록 확인 표시와 자물쇠를 보다가, 열린 현관문으로 작은 배달 로봇이 천장까지 닿을 듯 높이 쌓인 피자 상자를 들고 들어오자 놀라 돌아보는 그림"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-11-29-pizza-agent.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-11-29-pizza-agent.png",
+        "viewBox": "0 0 1080 2304",
+        "title": "한눈에 보기: 9판 AI 비서가 카드 없이 주문한 작은 피자",
+        "desc": "9판 AI 비서가 카드 없이 주문한 작은 피자. 트루레이어 · 11월 27일 발표 · 영국 금융감독청 시험장. 이렇게 돈을 내요: 은행 계좌를 피자 가게에 연결해요, 은행에서 쓸 수 있는 한도를 정해요, AI 비서가 피자를 주문해요, 은행이 한도를 보고 넘으면 거절해요. 누가, 어디서: 누가 결제 회사 트루레이어, 피자 가게 파파존스, 어디서 영국 금융감독청의 시험장. 알아 두세요: 아직 시험이에요. 누구나 쓰는 서비스는 아니에요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "9판",
+          "what": {
+            "text": "AI 비서가 카드 없이 주문한 작은 피자",
+            "phrases": [
+              "AI 비서가",
+              "카드 없이 주문한",
+              "작은 피자"
+            ]
+          },
+          "source": "트루레이어 · 11월 27일 발표 · 영국 금융감독청 시험장"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 돈을 내요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "은행 계좌를 피자 가게에 연결해요",
+                "phrases": [
+                  "은행 계좌를",
+                  "피자 가게에 연결해요"
+                ]
+              },
+              {
+                "text": "은행에서 쓸 수 있는 한도를 정해요",
+                "phrases": [
+                  "은행에서",
+                  "쓸 수 있는 한도를 정해요"
+                ]
+              },
+              {
+                "text": "AI 비서가 피자를 주문해요",
+                "phrases": [
+                  "AI 비서가",
+                  "피자를 주문해요"
+                ]
+              },
+              {
+                "text": "은행이 한도를 보고 넘으면 거절해요",
+                "phrases": [
+                  "은행이 한도를 보고",
+                  "넘으면 거절해요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "누가, 어디서",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "누가",
+                "text": {
+                  "text": "결제 회사 트루레이어, 피자 가게 파파존스",
+                  "phrases": [
+                    "결제 회사 트루레이어,",
+                    "피자 가게 파파존스"
+                  ]
+                }
+              },
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "영국 금융감독청의 시험장",
+                  "phrases": [
+                    "영국 금융감독청의",
+                    "시험장"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "아직 시험이에요. 누구나 쓰는 서비스는 아니에요.",
+                "phrases": [
+                  "아직 시험이에요.",
+                  "누구나 쓰는",
+                  "서비스는 아니에요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "영국의 결제 회사 트루레이어가 11월 27일 새 시험 결과를 알렸어요. 피자 가게 파파존스의 AI 비서가 손님 대신 작은 피자 9판을 주문했어요. 값은 카드가 아니라 손님의 은행 계좌에서 바로 나갔어요. 트루레이어는 영국에서 이름 있는 가게가 이렇게 돈을 받은 첫 사례라고 해요. 영국 금융감독청이 지켜보는 시험장에서 한 일이에요.",
+            "nobreak": [
+              "11월 27일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "요즘은 AI 비서가 물건을 찾고 주문까지 해 주는 쪽으로 바뀌고 있어요. 그러면 AI가 내 돈을 마음대로 쓰지 않게 막을 방법이 꼭 필요해요. 이번 시험에서는 손님이 은행에서 한 번에 쓸 수 있는 돈의 한도를 미리 정했어요. 은행은 주문마다 이 한도를 살피고, 넘으면 결제를 거절해요. AI 비서는 은행 비밀번호를 보지 못하고, 손님은 언제든 연결을 끊을 수 있어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "머지않아 우리나라에서도 AI 비서에게 장보기나 배달 주문을 맡기는 날이 올 수 있어요. 그때는 AI가 쓸 수 있는 돈의 한도를 꼭 먼저 정해 두세요. 결제 알림을 켜 두면 AI가 무엇을 샀는지 바로 알 수 있어요. 다만 이번 일은 시험이라, 아직 아무나 이렇게 쓸 수는 없어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "트루레이어 발표",
+          "date": "",
+          "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+        },
+        {
+          "name": "더넥스트웹",
+          "date": "11월 27일",
+          "url": "https://thenextweb.com/news/papa-johns-ai-agent-pay-by-bank-truelayer-fca-pilot"
+        },
+        {
+          "name": "가젯리뷰",
+          "date": "11월 27일",
+          "url": "https://www.gadgetreview.com/nine-pizzas-zero-cards-truelayer-and-papa-johns-complete-uks-first-agentic-pay-by-bank-order-in-fca-sandbox"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200636_6797d8dd-1176-4325-81a5-0c4c368894c2.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200636_6797d8dd-1176-4325-81a5-0c4c368894c2.mp3"
+      }
+    },
+    {
+      "anchor": "ai-datacenter",
+      "url": "https://aigo.artricx.com/posts/2026-11-29.html#ai-datacenter",
+      "tag": "일",
+      "color": "blue",
+      "title": {
+        "text": "동해에 아시아에서 가장 큰 AI 데이터센터를 짓기 시작했어요",
+        "phrases": [
+          "동해에",
+          "아시아에서 가장 큰",
+          "AI 데이터센터를",
+          "짓기 시작했어요"
+        ]
+      },
+      "dek": {
+        "text": "다 지으면 일자리가 1,000개쯤 생길 거래요.",
+        "phrases": [
+          "다 지으면",
+          "일자리가 1,000개쯤",
+          "생길 거래요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 하늘 아래 바닷가 공사장에서 회색 양복에 노란 안전모를 쓴 안경 낀 남성이 삽으로 첫 흙을 뜨며 뿌듯하게 웃고, 뒤로 컴퓨터 장비가 가득한 커다란 건물이 바닷물 관으로 이어져 있으며, 남성의 안전모 위에는 갈매기 한 마리가 태연히 앉아 있는 그림"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-11-29-ai-datacenter.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-11-29-ai-datacenter.png",
+        "viewBox": "0 0 1080 2520",
+        "title": "한눈에 보기: 2.4GW 다 지었을 때 데이터센터의 크기 (쓰는 전기 기준)",
+        "desc": "2.4GW 다 지었을 때 데이터센터의 크기 (쓰는 전기 기준). GS·과기정통부 · 11월 28일 착공 · 전체 계획 기준. 1,000개 다 지은 뒤 생길 일자리. 이렇게 지어요: 2026년 11월 첫 삽을 떴어요, 먼저 1.2GW를 지어요, 2028년부터 차례로 다 지어요, 2029년에 모두 문을 열어요. 누가, 어디서: 누가 GS그룹, 어디서 강원 동해시 북평 제2산업단지. 알아 두세요: 데이터센터는 전기를 아주 많이 써요. 전기를 어떻게 마련할지도 지켜봐야 해요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "2.4GW",
+          "what": {
+            "text": "다 지었을 때 데이터센터의 크기 (쓰는 전기 기준)",
+            "phrases": [
+              "다 지었을 때",
+              "데이터센터의 크기",
+              "(쓰는 전기 기준)"
+            ]
+          },
+          "source": "GS·과기정통부 · 11월 28일 착공 · 전체 계획 기준"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "1,000개",
+            "text": {
+              "text": "다 지은 뒤 생길 일자리",
+              "phrases": [
+                "다 지은 뒤",
+                "생길 일자리"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 지어요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "2026년 11월 첫 삽을 떴어요",
+                "phrases": [
+                  "2026년 11월",
+                  "첫 삽을 떴어요"
+                ]
+              },
+              {
+                "text": "먼저 1.2GW를 지어요",
+                "phrases": [
+                  "먼저 1.2GW를",
+                  "지어요"
+                ]
+              },
+              {
+                "text": "2028년부터 차례로 다 지어요",
+                "phrases": [
+                  "2028년부터",
+                  "차례로 다 지어요"
+                ]
+              },
+              {
+                "text": "2029년에 모두 문을 열어요",
+                "phrases": [
+                  "2029년에",
+                  "모두 문을 열어요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "누가, 어디서",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "누가",
+                "text": {
+                  "text": "GS그룹",
+                  "phrases": [
+                    "GS그룹"
+                  ]
+                }
+              },
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "강원 동해시 북평 제2산업단지",
+                  "phrases": [
+                    "강원 동해시",
+                    "북평 제2산업단지"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "데이터센터는 전기를 아주 많이 써요. 전기를 어떻게 마련할지도 지켜봐야 해요.",
+                "phrases": [
+                  "데이터센터는",
+                  "전기를 아주 많이 써요.",
+                  "전기를 어떻게 마련할지도",
+                  "지켜봐야 해요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "11월 28일 강원 동해시에서 GS그룹의 AI 데이터센터 공사가 시작됐어요. 다 지으면 쓰는 전기가 2.4GW에 이르는, 아시아에서 가장 큰 규모라고 해요. 먼저 1.2GW만큼 짓고, 2028년부터 차례로 완성해 2029년에 모두 문을 열 계획이에요. 다 지은 뒤에는 일자리가 1,000개쯤 생기고, 동네 주민을 먼저 뽑기로 했어요.",
+            "nobreak": [
+              "11월 28일",
+              "2.4GW",
+              "1.2GW",
+              "2028년",
+              "2029년",
+              "1,000개"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "데이터센터는 컴퓨터 수만 대를 한곳에 모아 둔 커다란 건물이에요. 챗GPT 같은 AI는 이런 곳에서 쉬지 않고 계산하며 돌아가요. AI를 쓰는 사람이 늘수록 이런 건물이 더 필요해요. 컴퓨터는 뜨거워지기 때문에 식히는 일도 중요해요. 동해는 바닷가라 바닷물로 식히는 방법도 살펴보고 있어요. 근처에 전기를 만드는 시설이 많은 것도 이곳을 고른 까닭으로 꼽혀요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "우리가 휴대폰으로 AI에게 묻는 질문도 결국 이런 데이터센터에서 답이 만들어져요. 나라 안에 큰 데이터센터가 생기면 우리 AI 서비스를 더 안정적으로 돌릴 수 있어요. 강원도에 사는 분이라면 공사와 운영에서 생길 일자리 소식을 눈여겨보세요. 다만 아주 많은 전기를 쓰는 만큼, 전기를 어떻게 마련할지는 함께 지켜봐야 해요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "date": "11월 28일",
+          "url": "https://zdnet.co.kr/view/?no=20261128143956"
+        },
+        {
+          "name": "아시아경제",
+          "date": "11월 28일",
+          "url": "https://view.asiae.co.kr/article/2026112820114128416"
+        },
+        {
+          "name": "이투데이",
+          "date": "11월 28일",
+          "url": "https://www.etoday.co.kr/news/view/2654199"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200636_05206f1d-4f79-4970-83b8-5e2aa1762c93.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200636_05206f1d-4f79-4970-83b8-5e2aa1762c93.mp3"
+      }
+    },
+    {
+      "anchor": "vibe-coding",
+      "url": "https://aigo.artricx.com/posts/2026-11-29.html#vibe-coding",
+      "tag": "일",
+      "color": "green",
+      "title": {
+        "text": "AI에게 말로 시켜 공무원이 만든 앱, 시청이 정식으로 써요",
+        "phrases": [
+          "AI에게 말로 시켜",
+          "공무원이 만든 앱,",
+          "시청이 정식으로 써요"
+        ]
+      },
+      "dek": {
+        "text": "코딩을 몰라도 말로 설명해서 앱을 만들었어요.",
+        "phrases": [
+          "코딩을 몰라도",
+          "말로 설명해서",
+          "앱을 만들었어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 시청 사무실에서 크림색 블라우스에 파란 목걸이 명찰을 한 공무원이 말을 하듯 손짓하며 체크 표시가 가득한 앱 화면을 보고 있고, 책상 옆에는 두꺼운 프로그래밍 책이 거미줄과 먼지를 뒤집어쓴 채 놓여 있는 그림"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-11-29-vibe-coding.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-11-29-vibe-coding.png",
+        "viewBox": "0 0 1080 2382",
+        "title": "한눈에 보기: 107개 작품 가운데 공무원 부문 대상을 받았어요",
+        "desc": "107개 작품 가운데 공무원 부문 대상을 받았어요. 화성시 · 2026 AI 화성 챌린지 · 9월 대회. 앱 '위-원'이 도와요: 가게 문 열기 전 위생 신고 받기, 갖춰야 할 것 확인하기, 행정 서류 초안 쓰기. 이렇게 왔어요: 시청 AI 학교에서 바이브 코딩을 배워요, 말로 설명해 앱을 만들어요, 보안 점검과 시험 운영을 해요, 2027년 3월 정식으로 써요. 알아 두세요: 일이 얼마나 빨라졌는지는 아직 확인하는 중이에요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "107개",
+          "what": {
+            "text": "작품 가운데 공무원 부문 대상을 받았어요",
+            "phrases": [
+              "작품 가운데",
+              "공무원 부문 대상을 받았어요"
+            ]
+          },
+          "source": "화성시 · 2026 AI 화성 챌린지 · 9월 대회"
+        },
+        "blocks": [
+          {
+            "head": "앱 '위-원'이 도와요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "가게 문 열기 전 위생 신고 받기",
+                "phrases": [
+                  "가게 문 열기 전",
+                  "위생 신고 받기"
+                ]
+              },
+              {
+                "text": "갖춰야 할 것 확인하기",
+                "phrases": [
+                  "갖춰야 할 것",
+                  "확인하기"
+                ]
+              },
+              {
+                "text": "행정 서류 초안 쓰기",
+                "phrases": [
+                  "행정 서류",
+                  "초안 쓰기"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "이렇게 왔어요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "시청 AI 학교에서 바이브 코딩을 배워요",
+                "phrases": [
+                  "시청 AI 학교에서",
+                  "바이브 코딩을 배워요"
+                ]
+              },
+              {
+                "text": "말로 설명해 앱을 만들어요",
+                "phrases": [
+                  "말로 설명해",
+                  "앱을 만들어요"
+                ]
+              },
+              {
+                "text": "보안 점검과 시험 운영을 해요",
+                "phrases": [
+                  "보안 점검과",
+                  "시험 운영을 해요"
+                ]
+              },
+              {
+                "text": "2027년 3월 정식으로 써요",
+                "phrases": [
+                  "2027년 3월",
+                  "정식으로 써요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "일이 얼마나 빨라졌는지는 아직 확인하는 중이에요.",
+                "phrases": [
+                  "일이 얼마나 빨라졌는지는",
+                  "아직 확인하는 중이에요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "경기도 화성시는 시청 공무원이 직접 만든 앱 '위-원'을 2027년 3월부터 정식으로 쓰겠다고 알렸어요. 이 앱은 음식점 같은 가게가 문을 열기 전에 내는 위생 신고를 받아요. 갖춰야 할 것을 확인하고, 행정 서류의 초안도 써 줘요. 만든 사람은 만세구청에서 위생 민원을 맡은 나현희 주무관이에요. 프로그래머가 아닌데도 AI의 도움으로 앱을 완성했어요.",
+            "nobreak": [
+              "2027년 3월"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "요즘 AI는 사람이 하고 싶은 일을 말로 설명하면 프로그램을 대신 짜 줘요. 이렇게 만드는 방법을 '바이브 코딩'이라고 해요. 나 주무관은 시청의 AI 교육에서 이 방법을 배운 뒤, 매일 하던 일을 덜어 줄 앱을 직접 만들었어요. 이 앱은 9월에 열린 시청 AI 대회에서 작품 107개 가운데 공무원 부문 대상을 받았어요. 지금은 보안 점검을 하고 시청의 다른 시스템과 잇는 중이에요.",
+            "nobreak": [
+              "9월",
+              "107개"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "일을 하다 늘 번거롭던 부분이 있다면, AI에게 말로 설명해 작은 도구를 만들어 볼 수 있어요. 처음에는 할 일 목록이나 간단한 계산표처럼 쉬운 것부터 시작해 보세요. 다만 AI가 짠 프로그램도 틀릴 수 있어요. 개인정보를 다루는 도구라면 꼭 전문가의 보안 점검을 받으세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "경인일보",
+          "date": "11월 26일",
+          "url": "https://www.kyeongin.com/article/1775449"
+        },
+        {
+          "name": "매일일보",
+          "date": "11월 26일",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2024078"
+        },
+        {
+          "name": "세계일보",
+          "date": "11월 27일",
+          "url": "https://www.segye.com/newsView/20261127500355"
+        },
+        {
+          "name": "아시아경제",
+          "date": "11월 28일",
+          "url": "https://view.asiae.co.kr/article/2026112810150761127"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200638_d8ab50e1-1309-4b9d-bf55-677ffeaf0767.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200638_d8ab50e1-1309-4b9d-bf55-677ffeaf0767.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "한도",
+      "meaning": {
+        "text": "정해 둔 가장 큰 금액",
+        "phrases": [
+          "정해 둔",
+          "가장 큰 금액"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "데이터센터",
+      "meaning": {
+        "text": "컴퓨터 수만 대를 모아 둔 큰 건물",
+        "phrases": [
+          "컴퓨터 수만 대를",
+          "모아 둔 큰 건물"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "GW(기가와트)",
+      "meaning": {
+        "text": "전기의 크기를 재는 단위, 1GW는 10억 와트",
+        "phrases": [
+          "전기의 크기를 재는 단위,",
+          "1GW는 10억 와트"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "바이브 코딩",
+      "meaning": {
+        "text": "AI에게 말로 설명해 프로그램을 만드는 방법",
+        "phrases": [
+          "AI에게 말로 설명해",
+          "프로그램을 만드는 방법"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "주무관",
+      "meaning": {
+        "text": "나라나 시청에서 일을 맡은 공무원",
+        "phrases": [
+          "나라나 시청에서",
+          "일을 맡은 공무원"
+        ]
+      },
+      "color": "green"
+    }
+  ]
+}

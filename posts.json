@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "카드 없이|결제하는 AI,|동해 AI 데이터센터,|공무원이 말로 만든 앱",
+    "summary": "영국에서 AI 비서가|카드 없이 은행 계좌로|피자 값을 내는 시험을 했어요.|동해에서는 아시아에서 가장 큰|AI 데이터센터를 짓기 시작했고,|화성시는 공무원이 AI에게|말로 시켜 만든 앱을|정식으로 쓰기로 했어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "돈",
+        "color": "yellow",
+        "anchor": "pizza-agent",
+        "title": "AI 비서가|카드 없이|피자 9판을 시켰어요",
+        "dek": "영국에서|은행 계좌로 바로 내는|시험을 했어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200341_1b2037ab-75c3-4fa0-b7e2-e649cfcb329d_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "blue",
+        "anchor": "ai-datacenter",
+        "title": "동해에|아시아에서 가장 큰|AI 데이터센터를|짓기 시작했어요",
+        "dek": "다 지으면|일자리가 1,000개쯤|생길 거래요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_052db1f3-46ce-4bdb-a751-bb5c4d203ca8_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "green",
+        "anchor": "vibe-coding",
+        "title": "AI에게 말로 시켜|공무원이 만든 앱,|시청이 정식으로 써요",
+        "dek": "코딩을 몰라도|말로 설명해서|앱을 만들었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261128_200343_3aca6b9c-ca94-452c-825d-7d2649ad6ff1_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "한도",
+        "meaning": "정해 둔|가장 큰 금액"
+      },
+      {
+        "word": "데이터센터",
+        "meaning": "컴퓨터 수만 대를|모아 둔 큰 건물"
+      },
+      {
+        "word": "GW(기가와트)",
+        "meaning": "전기의 크기를 재는 단위,|1GW는 10억 와트"
+      },
+      {
+        "word": "바이브 코딩",
+        "meaning": "AI에게 말로 설명해|프로그램을 만드는 방법"
+      },
+      {
+        "word": "주무관",
+        "meaning": "나라나 시청에서|일을 맡은 공무원"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "가짜 AI 치과의사,|사기범 목소리|잡는 AI,|AI 타고 온 쇼핑 손님",
     "summary": "AI로 만든 가짜 치과의사 광고를|60대 이상은 절반쯤만 가려냈어요.|보이스피싱범 목소리를 잡는 AI는|대통령상을 받았고,|미국에선 AI에게 묻고 온|쇼핑 손님이 크게 늘었어요.",
