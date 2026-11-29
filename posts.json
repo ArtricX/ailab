@@ -11,8 +11,8 @@
         "anchor": "ai-song",
         "title": "가수 없는 AI 노래가|'인기가요'|1위를 했어요",
         "dek": "아이돌을 제쳤는데,|상을 받을 가수가|무대에 없었어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c_min.webp"
+        "illust": "assets/img/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c.webp",
+        "thumb": "assets/img/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c_min.webp"
       },
       {
         "tag": "일",
@@ -20,8 +20,8 @@
         "anchor": "soma-ai",
         "title": "동네 가게 홍보,|AI가 날씨를 보고|짜 줘요",
         "dek": "KT가 사장님을 돕는|AI 홍보 도우미를|내놨어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0_min.webp"
+        "illust": "assets/img/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0.webp",
+        "thumb": "assets/img/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0_min.webp"
       },
       {
         "tag": "학교",
@@ -29,8 +29,8 @@
         "anchor": "dwarf-planet",
         "title": "아마추어들이 AI와 함께|해왕성 너머|작은 행성 후보를 찾았어요",
         "dek": "망원경 대신|공개된 사진 자료를|AI로 뒤졌어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af_min.webp"
+        "illust": "assets/img/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af.webp",
+        "thumb": "assets/img/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af_min.webp"
       }
     ],
     "keywords": [
