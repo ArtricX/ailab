@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "가수 없는|AI 노래 1위,|AI 가게 홍보 도우미,|AI와 찾은 행성 후보",
+    "summary": "AI로 목소리를 만든 노래가|'인기가요'에서|아이돌을 제치고 1위를 했어요.|KT는 날씨를 보고|가게 홍보를 짜 주는 AI를 내놨고,|미국의 아마추어들은 AI와 함께|해왕성 너머에서|작은 행성 후보를 찾았어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "창작",
+        "color": "pink",
+        "anchor": "ai-song",
+        "title": "가수 없는 AI 노래가|'인기가요'|1위를 했어요",
+        "dek": "아이돌을 제쳤는데,|상을 받을 가수가|무대에 없었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200250_7180710c-87b1-4ae2-a4da-0a748deea41c_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "yellow",
+        "anchor": "soma-ai",
+        "title": "동네 가게 홍보,|AI가 날씨를 보고|짜 줘요",
+        "dek": "KT가 사장님을 돕는|AI 홍보 도우미를|내놨어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200248_9d6bccf8-cef9-4475-a349-65c358c360f0_min.webp"
+      },
+      {
+        "tag": "학교",
+        "color": "blue",
+        "anchor": "dwarf-planet",
+        "title": "아마추어들이 AI와 함께|해왕성 너머|작은 행성 후보를 찾았어요",
+        "dek": "망원경 대신|공개된 사진 자료를|AI로 뒤졌어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261129_200247_4449ebfe-9ac6-47ec-93d6-7cc2ea7451af_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "음원",
+        "meaning": "음악 앱에서 듣거나|내려받는 노래 파일"
+      },
+      {
+        "word": "저작권료",
+        "meaning": "노래나 글을 쓸 때|만든 사람에게 내는 돈"
+      },
+      {
+        "word": "소상공인",
+        "meaning": "동네 가게처럼|작은 가게를 하는 사장님"
+      },
+      {
+        "word": "업종",
+        "meaning": "빵집, 식당처럼|하는 일의 종류"
+      },
+      {
+        "word": "왜소행성",
+        "meaning": "공처럼 둥글지만|행성보다 작은 천체"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "title": "카드 없이|결제하는 AI,|동해 AI 데이터센터,|공무원이 말로 만든 앱",
     "summary": "영국에서 AI 비서가|카드 없이 은행 계좌로|피자 값을 내는 시험을 했어요.|동해에서는 아시아에서 가장 큰|AI 데이터센터를 짓기 시작했고,|화성시는 공무원이 AI에게|말로 시켜 만든 앱을|정식으로 쓰기로 했어요.",
