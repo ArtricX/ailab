@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-11-30",
+      "title": "가수 없는 AI 노래 1위, AI 가게 홍보 도우미, AI와 찾은 행성 후보",
+      "file": "content/2026-11-30.json",
+      "stories": [
+        {
+          "anchor": "ai-song",
+          "tag": "창작",
+          "color": "pink",
+          "title": "가수 없는 AI 노래가 '인기가요' 1위를 했어요"
+        },
+        {
+          "anchor": "soma-ai",
+          "tag": "일",
+          "color": "yellow",
+          "title": "동네 가게 홍보, AI가 날씨를 보고 짜 줘요"
+        },
+        {
+          "anchor": "dwarf-planet",
+          "tag": "학교",
+          "color": "blue",
+          "title": "아마추어들이 AI와 함께 해왕성 너머 작은 행성 후보를 찾았어요"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "title": "카드 없이 결제하는 AI, 동해 AI 데이터센터, 공무원이 말로 만든 앱",
       "file": "content/2026-11-29.json",
