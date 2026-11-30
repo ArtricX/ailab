@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-01",
+      "title": "어르신께 거는 AI 대피 전화, 뉴스로 답하는 시리, 간 지방 재는 초음파",
+      "file": "content/2026-12-01.json",
+      "stories": [
+        {
+          "anchor": "ai-evacuation",
+          "tag": "안전",
+          "color": "yellow",
+          "title": "산불이 나면 AI가 어르신께 대피 전화를 걸어요"
+        },
+        {
+          "anchor": "siri-news",
+          "tag": "생활",
+          "color": "blue",
+          "title": "시리 AI에게 물으면 언론사 기사로 답해 줘요"
+        },
+        {
+          "anchor": "ai-ultrasound",
+          "tag": "건강",
+          "color": "green",
+          "title": "초음파 검사 때 AI가 간의 지방을 재 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "title": "가수 없는 AI 노래 1위, AI 가게 홍보 도우미, AI와 찾은 행성 후보",
       "file": "content/2026-11-30.json",

@@ -1,0 +1,638 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "weekday": "화",
+  "url": "https://aigo.artricx.com/posts/2026-12-01.html",
+  "minutes": 5,
+  "title": {
+    "text": "어르신께 거는 AI 대피 전화, 뉴스로 답하는 시리, 간 지방 재는 초음파",
+    "phrases": [
+      "어르신께 거는",
+      "AI 대피 전화,",
+      "뉴스로 답하는 시리,",
+      "간 지방 재는 초음파"
+    ]
+  },
+  "share": {
+    "title": "산불이 나면 AI가 어르신께 대피 전화를 걸어요 외 2건 · 아이고 12월 1일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 1일 화요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-01.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "ai-evacuation",
+      "tag": "안전",
+      "color": "yellow",
+      "label": "AI 대피 전화"
+    },
+    {
+      "anchor": "siri-news",
+      "tag": "생활",
+      "color": "blue",
+      "label": "뉴스로 답하는 시리"
+    },
+    {
+      "anchor": "ai-ultrasound",
+      "tag": "건강",
+      "color": "green",
+      "label": "AI 초음파"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "ai-evacuation",
+      "url": "https://aigo.artricx.com/posts/2026-12-01.html#ai-evacuation",
+      "tag": "안전",
+      "color": "yellow",
+      "title": {
+        "text": "산불이 나면 AI가 어르신께 대피 전화를 걸어요",
+        "phrases": [
+          "산불이 나면",
+          "AI가 어르신께",
+          "대피 전화를 걸어요"
+        ]
+      },
+      "dek": {
+        "text": "재난 문자를 놓치기 쉬운 분도 목소리로 챙겨요.",
+        "phrases": [
+          "재난 문자를 놓치기 쉬운 분도",
+          "목소리로 챙겨요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200350_ecbe218e-5183-4f66-a3db-69e6060ef09a.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200350_ecbe218e-5183-4f66-a3db-69e6060ef09a.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 시골집 현관에서 파란 카디건을 입은 회색 머리 여성이 휴대폰을 귀에 대고 차분히 웃으며 안내를 듣는 그림. 한 팔에는 짐을 챙긴 크림색 가방을 걸고 다른 손에는 붉은 목도리를 든 채 벌써 신발을 신으려 하고, 창밖 먼 산 위로는 주황빛 연기가 살짝 보여요. 신발장 위 감 바구니에는 또 다른 휴대폰이 엎어져 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-01-ai-evacuation.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-01-ai-evacuation.png",
+        "viewBox": "0 0 1080 2445",
+        "title": "한눈에 보기: 47곳 AI 대피 전화를 먼저 쓰는 마을",
+        "desc": "47곳 AI 대피 전화를 먼저 쓰는 마을. 경상북도 · 11월 30일 발표 · 시범 마을. 77곳 내년에 넓혀 갈 임시 주택 마을. 이렇게 대피를 도와요: 산불이나 산사태 위험을 알아채요, AI가 어르신께 전화로 대피를 알려요, 대피소에 닿으면 안심번호로 전화해요, 상황실이 아직 못 나온 분을 바로 알아봐요. 다른 분들께는: 대피 앱으로 알림을 보내요, 재난 문자를 보내요. 알아 두세요: 대피하라는 전화나 문자를 받으면 미루지 말고 바로 움직이세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "47곳",
+          "what": {
+            "text": "AI 대피 전화를 먼저 쓰는 마을",
+            "phrases": [
+              "AI 대피 전화를",
+              "먼저 쓰는 마을"
+            ]
+          },
+          "source": "경상북도 · 11월 30일 발표 · 시범 마을"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "77곳",
+            "text": {
+              "text": "내년에 넓혀 갈 임시 주택 마을",
+              "phrases": [
+                "내년에 넓혀 갈",
+                "임시 주택 마을"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 대피를 도와요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "산불이나 산사태 위험을 알아채요",
+                "phrases": [
+                  "산불이나 산사태",
+                  "위험을 알아채요"
+                ]
+              },
+              {
+                "text": "AI가 어르신께 전화로 대피를 알려요",
+                "phrases": [
+                  "AI가 어르신께",
+                  "전화로 대피를 알려요"
+                ]
+              },
+              {
+                "text": "대피소에 닿으면 안심번호로 전화해요",
+                "phrases": [
+                  "대피소에 닿으면",
+                  "안심번호로 전화해요"
+                ]
+              },
+              {
+                "text": "상황실이 아직 못 나온 분을 바로 알아봐요",
+                "phrases": [
+                  "상황실이 아직 못 나온 분을",
+                  "바로 알아봐요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "다른 분들께는",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "대피 앱으로 알림을 보내요",
+                "phrases": [
+                  "대피 앱으로",
+                  "알림을 보내요"
+                ]
+              },
+              {
+                "text": "재난 문자를 보내요",
+                "phrases": [
+                  "재난 문자를 보내요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "대피하라는 전화나 문자를 받으면 미루지 말고 바로 움직이세요.",
+                "phrases": [
+                  "대피하라는 전화나",
+                  "문자를 받으면",
+                  "미루지 말고",
+                  "바로 움직이세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "경상북도가 11월 30일 AI로 주민 대피를 돕는 방법을 마련했다고 알렸어요. 지금은 47개 마을에서 먼저 쓰고 있어요. 산불이나 산사태 위험이 생기면 AI가 어르신께 직접 전화를 걸어 대피하라고 알려요. 대피소에 도착한 주민이 그곳의 안심번호로 전화하면, 대피를 마쳤다고 저절로 기록돼요.",
+            "nobreak": [
+              "11월 30일",
+              "47개 마을"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "지난해 3월 경북에서 큰 산불이 나서 27명이 목숨을 잃었어요. 어르신 가운데는 휴대폰 문자를 바로 확인하기 어려운 분이 많아요. 예전에는 마을 사람들이 집집마다 전화하거나 찾아가서 대피를 알렸어요. 이제는 AI가 한꺼번에 전화를 걸고, 상황실에서는 아직 대피하지 못한 분이 누구인지 바로 볼 수 있어요.",
+            "nobreak": [
+              "지난해 3월",
+              "27명"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "시골에 부모님이 계신다면 이런 대피 전화가 있다는 것을 알려 드리면 좋아요. 모르는 번호라도 재난 때 걸려 온 전화는 끝까지 들어 보시라고 말씀드려 보세요. 경북은 내년에 산불 피해 주민이 사는 임시 주택 마을 77곳으로 넓힐 계획이에요. 다른 지역에도 이런 방법이 퍼질지 지켜보면 좋아요.",
+            "nobreak": [
+              "내년에",
+              "77곳"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "경향신문",
+          "date": "11월 30일",
+          "url": "https://www.khan.co.kr/article/202611301113011/"
+        },
+        {
+          "name": "뉴스1",
+          "date": "11월 30일",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370023"
+        },
+        {
+          "name": "경북도민일보",
+          "date": "11월 30일",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=731686"
+        },
+        {
+          "name": "아시아투데이",
+          "date": "11월 30일",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011384"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200707_59f037fd-b598-4243-b19e-0bd113403d07.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200707_59f037fd-b598-4243-b19e-0bd113403d07.mp3"
+      }
+    },
+    {
+      "anchor": "siri-news",
+      "url": "https://aigo.artricx.com/posts/2026-12-01.html#siri-news",
+      "tag": "생활",
+      "color": "blue",
+      "title": {
+        "text": "시리 AI에게 물으면 언론사 기사로 답해 줘요",
+        "phrases": [
+          "시리 AI에게 물으면",
+          "언론사 기사로",
+          "답해 줘요"
+        ]
+      },
+      "dek": {
+        "text": "애플이 BBC, CNN 등 언론사 21곳과 손잡았어요.",
+        "phrases": [
+          "애플이 BBC, CNN 등",
+          "언론사 21곳과",
+          "손잡았어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200348_26d321f6-a4bf-4673-b13d-e1c0b0fab5f9.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200348_26d321f6-a4bf-4673-b13d-e1c0b0fab5f9.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 부엌 식탁에서 크림색 스웨터를 입은 안경 낀 남성이 커피잔을 들고 휴대폰을 보는 모습을 어깨 너머로 그린 그림. 휴대폰 화면에는 알록달록한 신문 모양 칸 세 개와 작은 링크 표시가 떠 있고, 옆에 놓인 종이 신문 위에서는 하얀 고양이가 세상모르게 자고 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-01-siri-news.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-01-siri-news.png",
+        "viewBox": "0 0 1080 2016",
+        "title": "한눈에 보기: 21곳 시리 AI에 기사를 주는 언론사",
+        "desc": "21곳 시리 AI에 기사를 주는 언론사. 애플 · 11월 30일(미국 시각) 발표 · 처음 함께하는 곳. 이렇게 달라져요: 요즘 소식을 담아 답해요, 답에 원래 기사로 가는 링크를 달아요. 함께하는 곳 가운데: 미국 AP 통신, CNN, 워싱턴포스트, 영국 BBC, 가디언, 한국 조선일보. 알아 두세요: AI의 답도 틀릴 수 있어요. 중요한 소식은 링크로 원래 기사를 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "21곳",
+          "what": {
+            "text": "시리 AI에 기사를 주는 언론사",
+            "phrases": [
+              "시리 AI에",
+              "기사를 주는 언론사"
+            ]
+          },
+          "source": "애플 · 11월 30일(미국 시각) 발표 · 처음 함께하는 곳"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 달라져요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "요즘 소식을 담아 답해요",
+                "phrases": [
+                  "요즘 소식을 담아",
+                  "답해요"
+                ]
+              },
+              {
+                "text": "답에 원래 기사로 가는 링크를 달아요",
+                "phrases": [
+                  "답에 원래 기사로 가는",
+                  "링크를 달아요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "함께하는 곳 가운데",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "미국",
+                "text": {
+                  "text": "AP 통신, CNN, 워싱턴포스트",
+                  "phrases": [
+                    "AP 통신, CNN,",
+                    "워싱턴포스트"
+                  ]
+                }
+              },
+              {
+                "label": "영국",
+                "text": {
+                  "text": "BBC, 가디언",
+                  "phrases": [
+                    "BBC,",
+                    "가디언"
+                  ]
+                }
+              },
+              {
+                "label": "한국",
+                "text": {
+                  "text": "조선일보",
+                  "phrases": [
+                    "조선일보"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "AI의 답도 틀릴 수 있어요. 중요한 소식은 링크로 원래 기사를 확인하세요.",
+                "phrases": [
+                  "AI의 답도 틀릴 수 있어요.",
+                  "중요한 소식은",
+                  "링크로 원래 기사를 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "애플이 미국 시각으로 11월 30일 여러 언론사와 손잡았다고 알렸어요. 아이폰의 AI 비서 '시리 AI'가 이 언론사들의 기사를 바탕으로 질문에 답하게 돼요. 처음 함께하는 곳은 BBC, CNN, AP 통신 등 21곳이고, 우리나라의 조선일보도 들어 있어요. 애플은 앞으로 함께하는 언론사를 더 늘릴 계획이라고 했어요.",
+            "nobreak": [
+              "11월 30일",
+              "21곳"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "AI 비서는 오늘 일어난 일처럼 새 소식에 약할 때가 많아요. 언론사의 기사를 바로 쓸 수 있으면 더 새롭고 정확한 답을 줄 수 있어요. 시리 AI는 답할 때 어디서 가져온 내용인지 링크로 보여 줘요. 그동안 몇몇 AI 회사는 허락 없이 기사를 썼다는 이유로 언론사와 다투기도 했어요. 애플은 언론사와 약속을 맺는 방법을 골랐는데, 돈을 얼마나 주는지는 밝히지 않았어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "아이폰을 쓴다면 앞으로 시리에게 새 소식을 묻고 출처까지 함께 볼 수 있어요. 다만 한국어로 이 기능을 언제 쓸 수 있는지는 아직 알려지지 않았어요. AI가 짧게 줄인 답은 중요한 내용을 빠뜨릴 수 있어요. 궁금한 소식은 링크를 눌러 원래 기사를 함께 읽어 보세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "애플 뉴스룸",
+          "date": "11월 30일",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "name": "테크크런치",
+          "date": "11월 30일",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "name": "더넥스트웹",
+          "date": "11월 30일",
+          "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200706_33476690-24ed-4b55-a969-1e2c58901d5f.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200706_33476690-24ed-4b55-a969-1e2c58901d5f.mp3"
+      }
+    },
+    {
+      "anchor": "ai-ultrasound",
+      "url": "https://aigo.artricx.com/posts/2026-12-01.html#ai-ultrasound",
+      "tag": "건강",
+      "color": "green",
+      "title": {
+        "text": "초음파 검사 때 AI가 간의 지방을 재 줘요",
+        "phrases": [
+          "초음파 검사 때",
+          "AI가 간의 지방을",
+          "재 줘요"
+        ]
+      },
+      "dek": {
+        "text": "삼성이 미국 의사 학회에서 AI 의료 기기를 선보였어요.",
+        "phrases": [
+          "삼성이 미국 의사 학회에서",
+          "AI 의료 기기를",
+          "선보였어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200349_c0bc6281-dd71-4e63-88a6-6519a6b70e9b.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200349_c0bc6281-dd71-4e63-88a6-6519a6b70e9b.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 검사실에서 흰 가운을 입은 여성 의사가 누운 남성의 배에 초음파 기구를 대고, 화면 속 간 그림에 노랗게 표시된 곳과 작은 눈금판을 보며 생각하는 모습을 어깨 너머로 그린 그림. 담요를 덮고 누운 남성은 손을 배 위에 모은 채 편안하게 웃으며 졸고 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-01-ai-ultrasound.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-01-ai-ultrasound.png",
+        "viewBox": "0 0 1080 2073",
+        "title": "한눈에 보기: 0.89 AI가 잰 간 지방과 MRI 결과가 닮은 정도",
+        "desc": "0.89 AI가 잰 간 지방과 MRI 결과가 닮은 정도. 삼성 · 11월 30일 발표 · 여러 병원 연구, 1에 가까울수록 비슷. AI가 이렇게 도와요: 초음파로 간의 지방 양을 재요, 엑스레이 찍을 때 자세를 살펴요, 몸집에 맞게 방사선 양을 맞춰요. 어디서 보였나요: 어디서 미국 시카고 북미영상의학회, 언제 11월 29일~12월 3일. 알아 두세요: AI는 의사를 돕는 도구예요. 진단은 의사가 내려요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "0.89",
+          "what": {
+            "text": "AI가 잰 간 지방과 MRI 결과가 닮은 정도",
+            "phrases": [
+              "AI가 잰 간 지방과",
+              "MRI 결과가 닮은 정도"
+            ]
+          },
+          "source": "삼성 · 11월 30일 발표 · 여러 병원 연구, 1에 가까울수록 비슷"
+        },
+        "blocks": [
+          {
+            "head": "AI가 이렇게 도와요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "초음파로 간의 지방 양을 재요",
+                "phrases": [
+                  "초음파로",
+                  "간의 지방 양을 재요"
+                ]
+              },
+              {
+                "text": "엑스레이 찍을 때 자세를 살펴요",
+                "phrases": [
+                  "엑스레이 찍을 때",
+                  "자세를 살펴요"
+                ]
+              },
+              {
+                "text": "몸집에 맞게 방사선 양을 맞춰요",
+                "phrases": [
+                  "몸집에 맞게",
+                  "방사선 양을 맞춰요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "어디서 보였나요",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "미국 시카고 북미영상의학회",
+                  "phrases": [
+                    "미국 시카고",
+                    "북미영상의학회"
+                  ]
+                }
+              },
+              {
+                "label": "언제",
+                "text": {
+                  "text": "11월 29일~12월 3일",
+                  "phrases": [
+                    "11월 29일~12월 3일"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "AI는 의사를 돕는 도구예요. 진단은 의사가 내려요.",
+                "phrases": [
+                  "AI는 의사를 돕는 도구예요.",
+                  "진단은",
+                  "의사가 내려요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "삼성전자와 삼성메디슨이 미국 시카고에서 열린 북미영상의학회에 AI 의료 기기를 내놨어요. 이 학회는 11월 29일부터 12월 3일까지 열려요. 초음파 기기 'R20'은 AI로 간에 낀 지방의 양을 재 줘요. 응급실과 수술실에서 들고 다니며 쓰는 새 초음파 기기도 처음 공개했어요.",
+            "nobreak": [
+              "11월 29일",
+              "12월 3일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "초음파 검사는 검사하는 사람의 솜씨에 따라 결과가 조금씩 달라질 수 있어요. AI가 반복되는 측정을 대신하면 결과가 고르고 검사 시간도 줄어요. 여러 병원이 함께한 연구에서 R20의 AI가 잰 간 지방은 MRI로 잰 결과와 비슷하게 나왔어요. 두 결과가 얼마나 닮았는지 나타낸 숫자가 0.89인데, 1에 가까울수록 더 비슷하다는 뜻이에요.",
+            "nobreak": [
+              "0.89"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "간에 지방이 많이 끼는 지방간은 흔하지만, 일찍 알면 생활 습관으로 관리할 수 있어요. MRI는 비싸고 시간이 오래 걸리지만, 초음파는 더 쉽고 빠르게 받을 수 있어요. 엑스레이 기기에도 AI가 들어가 몸집에 맞게 방사선 양을 줄여 줘요. 다만 이런 기기가 우리 동네 병원에 언제 들어올지는 아직 알려지지 않았어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "이투데이",
+          "date": "11월 30일",
+          "url": "https://www.etoday.co.kr/news/view/2654446"
+        },
+        {
+          "name": "데일리안",
+          "date": "11월 30일",
+          "url": "https://www.dailian.co.kr/news/view/1721105"
+        },
+        {
+          "name": "아시아경제",
+          "date": "11월 30일",
+          "url": "https://view.asiae.co.kr/article/2026113008354887039"
+        },
+        {
+          "name": "메디칼업저버",
+          "date": "11월 30일",
+          "url": "https://www.monews.co.kr/news/articleView.html?idxno=415923"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200707_b7220f73-0249-4fbf-9449-37fcb543fc28.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200707_b7220f73-0249-4fbf-9449-37fcb543fc28.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "대피소",
+      "meaning": {
+        "text": "재난 때 몸을 피해 머무는 안전한 곳",
+        "phrases": [
+          "재난 때 몸을 피해",
+          "머무는 안전한 곳"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "안심번호",
+      "meaning": {
+        "text": "대피소마다 정해진 확인용 전화번호",
+        "phrases": [
+          "대피소마다 정해진",
+          "확인용 전화번호"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "언론사",
+      "meaning": {
+        "text": "신문, 방송처럼 뉴스를 만드는 곳",
+        "phrases": [
+          "신문, 방송처럼",
+          "뉴스를 만드는 곳"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "초음파",
+      "meaning": {
+        "text": "소리로 몸속을 비춰 보는 검사",
+        "phrases": [
+          "소리로",
+          "몸속을 비춰 보는 검사"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "지방간",
+      "meaning": {
+        "text": "간에 지방이 많이 낀 상태",
+        "phrases": [
+          "간에 지방이",
+          "많이 낀 상태"
+        ]
+      },
+      "color": "green"
+    }
+  ]
+}

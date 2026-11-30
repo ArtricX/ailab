@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "어르신께 거는|AI 대피 전화,|뉴스로 답하는 시리,|간 지방 재는 초음파",
+    "summary": "경북 47개 마을에서는|산불이나 산사태 위험이 생기면|AI가 어르신께 전화를 걸어|대피를 알려요.|애플은 언론사 21곳과 손잡고|시리 AI가 기사로 답하게 했고,|삼성은 간의 지방을 재는|AI 초음파를 선보였어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "안전",
+        "color": "yellow",
+        "anchor": "ai-evacuation",
+        "title": "산불이 나면|AI가 어르신께|대피 전화를 걸어요",
+        "dek": "재난 문자를 놓치기 쉬운 분도|목소리로 챙겨요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200350_ecbe218e-5183-4f66-a3db-69e6060ef09a.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200350_ecbe218e-5183-4f66-a3db-69e6060ef09a_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "siri-news",
+        "title": "시리 AI에게 물으면|언론사 기사로|답해 줘요",
+        "dek": "애플이 BBC, CNN 등|언론사 21곳과|손잡았어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200348_26d321f6-a4bf-4673-b13d-e1c0b0fab5f9.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200348_26d321f6-a4bf-4673-b13d-e1c0b0fab5f9_min.webp"
+      },
+      {
+        "tag": "건강",
+        "color": "green",
+        "anchor": "ai-ultrasound",
+        "title": "초음파 검사 때|AI가 간의 지방을|재 줘요",
+        "dek": "삼성이 미국 의사 학회에서|AI 의료 기기를|선보였어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200349_c0bc6281-dd71-4e63-88a6-6519a6b70e9b.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261130_200349_c0bc6281-dd71-4e63-88a6-6519a6b70e9b_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "대피소",
+        "meaning": "재난 때 몸을 피해|머무는 안전한 곳"
+      },
+      {
+        "word": "안심번호",
+        "meaning": "대피소마다 정해진|확인용 전화번호"
+      },
+      {
+        "word": "언론사",
+        "meaning": "신문, 방송처럼|뉴스를 만드는 곳"
+      },
+      {
+        "word": "초음파",
+        "meaning": "소리로|몸속을 비춰 보는 검사"
+      },
+      {
+        "word": "지방간",
+        "meaning": "간에 지방이|많이 낀 상태"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "가수 없는|AI 노래 1위,|AI 가게 홍보 도우미,|AI와 찾은 행성 후보",
     "summary": "AI로 목소리를 만든 노래가|'인기가요'에서|아이돌을 제치고 1위를 했어요.|KT는 날씨를 보고|가게 홍보를 짜 주는 AI를 내놨고,|미국의 아마추어들은 AI와 함께|해왕성 너머에서|작은 행성 후보를 찾았어요.",
