@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "이달 나올|나라 AI 비서,|사장님 AI 도우미,|구글 AI 학습 끄기",
+    "summary": "정부가 국민 누구나 쓸|AI 비서 '모두의 AI'를|이달 15일에 내놓겠다고 밝혔어요.|가게 사장님을 돕는|AI 도우미도 시험 운영을 시작했고,|구글은 검색 기록을|AI 학습에서 뺄 수 있게 해요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "modu-ai",
+        "title": "모든 국민이 쓸|나라 AI 비서가|이달 나올 예정이에요",
+        "dek": "이름은 '모두의 AI',|통신·IT 회사 3곳이|함께 만들어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200244_a043d882-aeba-41bb-b943-eeec6b5f036e.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200244_a043d882-aeba-41bb-b943-eeec6b5f036e_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "yellow",
+        "anchor": "shop-ai",
+        "title": "가게 사장님이|말로 물으면|AI가 지원 사업을 찾아 줘요",
+        "dek": "중소벤처기업부가|오늘부터|시험 운영해요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200244_64ab19c7-9b7c-4ad0-8f5a-daf83f2ffbe2.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200244_64ab19c7-9b7c-4ad0-8f5a-daf83f2ffbe2_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "green",
+        "anchor": "search-history",
+        "title": "구글 검색 기록은 두고|AI 학습에만|안 쓰게 할 수 있어요",
+        "dek": "앞으로 몇 달에 걸쳐|세계 곳곳에서|설정이 열려요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200547_1aa0a05f-b83d-4419-b18f-7cff35aa746f.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261201_200547_1aa0a05f-b83d-4419-b18f-7cff35aa746f_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "국무회의",
+        "meaning": "대통령과 장관들이|나랏일을 의논하는 회의"
+      },
+      {
+        "word": "소상공인",
+        "meaning": "작은 가게나 회사를|꾸리는 사람"
+      },
+      {
+        "word": "상권",
+        "meaning": "가게들이 모여|장사하는 지역"
+      },
+      {
+        "word": "생성형 AI",
+        "meaning": "글이나 그림을|새로 만들어 내는 AI"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "어르신께 거는|AI 대피 전화,|뉴스로 답하는 시리,|간 지방 재는 초음파",
     "summary": "경북 47개 마을에서는|산불이나 산사태 위험이 생기면|AI가 어르신께 전화를 걸어|대피를 알려요.|애플은 언론사 21곳과 손잡고|시리 AI가 기사로 답하게 했고,|삼성은 간의 지방을 재는|AI 초음파를 선보였어요.",
