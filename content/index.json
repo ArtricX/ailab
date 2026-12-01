@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-02",
+      "title": "이달 나올 나라 AI 비서, 사장님 AI 도우미, 구글 AI 학습 끄기",
+      "file": "content/2026-12-02.json",
+      "stories": [
+        {
+          "anchor": "modu-ai",
+          "tag": "생활",
+          "color": "blue",
+          "title": "모든 국민이 쓸 나라 AI 비서가 이달 나올 예정이에요"
+        },
+        {
+          "anchor": "shop-ai",
+          "tag": "일",
+          "color": "yellow",
+          "title": "가게 사장님이 말로 물으면 AI가 지원 사업을 찾아 줘요"
+        },
+        {
+          "anchor": "search-history",
+          "tag": "안전",
+          "color": "green",
+          "title": "구글 검색 기록은 두고 AI 학습에만 안 쓰게 할 수 있어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "어르신께 거는 AI 대피 전화, 뉴스로 답하는 시리, 간 지방 재는 초음파",
       "file": "content/2026-12-01.json",
