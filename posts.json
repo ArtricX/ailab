@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "심장 위험 찾는 AI,|더 빨라진|이어폰 통역,|일 맡기는|챗GPT 비서",
+    "summary": "영국이 CT 사진 속 숨은 염증을 찾아|심장마비 위험을 알려 주는|AI 검사를 쓰기로 했어요.|구글 이어폰 통역은 더 빨라졌고,|챗GPT의 일 맡기는 AI 비서는|월 20달러 요금제에서도 써요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "건강",
+        "color": "pink",
+        "anchor": "heart-ai",
+        "title": "CT 사진 속|숨은 염증을 찾아|심장마비 위험을 알려 줘요",
+        "dek": "영국이|가슴 통증 환자 검사에|AI를 쓰기로 했어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200350_8a2be25a-054b-4c53-94c9-0287d2456ad5.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200350_8a2be25a-054b-4c53-94c9-0287d2456ad5_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "live-translate",
+        "title": "이어폰으로 듣는|구글 실시간 통역이|더 빨라졌어요",
+        "dek": "70개 넘는 언어를|2초 안에|옮기기 시작해요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200351_49368070-0b8d-4530-b931-00e10410f1d5.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200351_49368070-0b8d-4530-b931-00e10410f1d5_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "yellow",
+        "anchor": "chatgpt-dots",
+        "title": "일을 맡기는|챗GPT AI 비서를|월 20달러 요금제로|쓸 수 있어요",
+        "dek": "대화창을 닫아도|예약하고 지켜보는 일을|이어서 해 줘요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200350_0ad74bae-553f-4cd8-96ac-e5649d84844c.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261202_200350_0ad74bae-553f-4cd8-96ac-e5649d84844c_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "CT",
+        "meaning": "엑스선으로 몸속을|여러 장 찍어 보는 검사"
+      },
+      {
+        "word": "염증",
+        "meaning": "몸 한 곳이 붓거나|상해 생기는 탈"
+      },
+      {
+        "word": "실시간 통역",
+        "meaning": "말하는 동안|바로 다른 말로 옮기기"
+      },
+      {
+        "word": "요금제",
+        "meaning": "한 달에 얼마를 내고|무엇을 쓸지 정한 약속"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "이달 나올|나라 AI 비서,|사장님 AI 도우미,|구글 AI 학습 끄기",
     "summary": "정부가 국민 누구나 쓸|AI 비서 '모두의 AI'를|이달 15일에 내놓겠다고 밝혔어요.|가게 사장님을 돕는|AI 도우미도 시험 운영을 시작했고,|구글은 검색 기록을|AI 학습에서 뺄 수 있게 해요.",
