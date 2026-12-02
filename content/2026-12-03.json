@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "weekday": "목",
+  "url": "https://aigo.artricx.com/posts/2026-12-03.html",
+  "minutes": 5,
+  "title": {
+    "text": "심장 위험 찾는 AI, 더 빨라진 이어폰 통역, 일 맡기는 챗GPT 비서",
+    "phrases": [
+      "심장 위험 찾는 AI,",
+      "더 빨라진",
+      "이어폰 통역,",
+      "일 맡기는",
+      "챗GPT 비서"
+    ]
+  },
+  "share": {
+    "title": "CT 사진 속 숨은 염증을 찾아 심장마비 위험을 알려 줘요 외 2건 · 아이고 12월 3일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 3일 목요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-03.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "heart-ai",
+      "tag": "건강",
+      "color": "pink",
+      "label": "심장 위험 AI"
+    },
+    {
+      "anchor": "live-translate",
+      "tag": "생활",
+      "color": "blue",
+      "label": "빨라진 통역"
+    },
+    {
+      "anchor": "chatgpt-dots",
+      "tag": "일",
+      "color": "yellow",
+      "label": "챗GPT 닷"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "heart-ai",
+      "url": "https://aigo.artricx.com/posts/2026-12-03.html#heart-ai",
+      "tag": "건강",
+      "color": "pink",
+      "title": {
+        "text": "CT 사진 속 숨은 염증을 찾아 심장마비 위험을 알려 줘요",
+        "phrases": [
+          "CT 사진 속",
+          "숨은 염증을 찾아",
+          "심장마비 위험을 알려 줘요"
+        ]
+      },
+      "dek": {
+        "text": "영국이 가슴 통증 환자 검사에 AI를 쓰기로 했어요.",
+        "phrases": [
+          "영국이",
+          "가슴 통증 환자 검사에",
+          "AI를 쓰기로 했어요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261202_200350_8a2be25a-054b-4c53-94c9-0287d2456ad5.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261202_200350_8a2be25a-054b-4c53-94c9-0287d2456ad5.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 진료실에서 흰 가운을 입은 여의사가 펜으로 모니터 속 가슴 CT 사진의 심장 옆 작은 주황색 점을 가리키는 모습을 환자의 어깨 너머로 그린 그림. 파란 카디건을 입은 회색 머리 남성 환자는 가슴에 손을 얹고 놀란 얼굴로 화면을 봐요. 책상에는 약병과 심장 그림이 놓여 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-03-heart-ai.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-03-heart-ai.png",
+        "viewBox": "0 0 1080 2484",
+        "title": "한눈에 보기: 10년 앞까지 내다보는 심장 위험 점수",
+        "desc": "10년 앞까지 내다보는 심장 위험 점수. 영국 국립보건임상연구원 · 12월 2일 권고 · 심장 CT를 찍은 환자. 80% 심장 CT에서 혈관이 좁아 보이지 않는 경우. 이렇게 찾아요: 가슴이 아파 심장 CT를 찍어요, AI가 혈관 둘레 지방의 염증을 살펴요, 10년 위험 점수를 의사에게 알려요. 숫자로 보면: 연구 약 1,600명 중 절반이 약을 새로 받거나 양을 늘렸어요, 한 해 잉글랜드 심장 CT 약 30만 건. 알아 두세요: 아직 영국에서 쓰기로 한 검사예요. 실제로 심장마비가 줄었는지는 더 지켜봐야 해요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "10년",
+          "what": {
+            "text": "앞까지 내다보는 심장 위험 점수",
+            "phrases": [
+              "앞까지 내다보는",
+              "심장 위험 점수"
+            ]
+          },
+          "source": "영국 국립보건임상연구원 · 12월 2일 권고 · 심장 CT를 찍은 환자"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "80%",
+            "text": {
+              "text": "심장 CT에서 혈관이 좁아 보이지 않는 경우",
+              "phrases": [
+                "심장 CT에서",
+                "혈관이 좁아",
+                "보이지 않는 경우"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 찾아요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "가슴이 아파 심장 CT를 찍어요",
+                "phrases": [
+                  "가슴이 아파",
+                  "심장 CT를 찍어요"
+                ]
+              },
+              {
+                "text": "AI가 혈관 둘레 지방의 염증을 살펴요",
+                "phrases": [
+                  "AI가 혈관 둘레 지방의",
+                  "염증을 살펴요"
+                ]
+              },
+              {
+                "text": "10년 위험 점수를 의사에게 알려요",
+                "phrases": [
+                  "10년 위험 점수를",
+                  "의사에게 알려요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "숫자로 보면",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "연구",
+                "text": {
+                  "text": "약 1,600명 중 절반이 약을 새로 받거나 양을 늘렸어요",
+                  "phrases": [
+                    "약 1,600명 중 절반이",
+                    "약을 새로 받거나",
+                    "양을 늘렸어요"
+                  ]
+                }
+              },
+              {
+                "label": "한 해",
+                "text": {
+                  "text": "잉글랜드 심장 CT 약 30만 건",
+                  "phrases": [
+                    "잉글랜드 심장 CT",
+                    "약 30만 건"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "아직 영국에서 쓰기로 한 검사예요. 실제로 심장마비가 줄었는지는 더 지켜봐야 해요.",
+                "phrases": [
+                  "아직 영국에서",
+                  "쓰기로 한 검사예요.",
+                  "실제로 심장마비가 줄었는지는",
+                  "더 지켜봐야 해요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "영국에서 어떤 검사와 치료를 쓸지 정하는 국립보건임상연구원(NICE)이 12월 2일, '캐리하트'라는 AI 검사를 쓰라고 권했어요. 가슴이 아파 심장 CT를 찍은 잉글랜드 환자들이 대상이에요. AI가 CT 사진을 다시 살펴, 앞으로 10년 동안 심장마비 같은 큰 병이 생길 위험을 점수로 알려 줘요. 영국 옥스퍼드대학교 연구진이 만든 도구예요.",
+            "nobreak": [
+              "12월 2일",
+              "10년"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "보통 심장 CT는 혈관이 좁아졌는지를 봐요. 그런데 심장 CT를 찍은 사람의 약 80%는 혈관이 좁아 보이지 않아요. 이 가운데에도 나중에 심장마비를 겪는 사람이 있어요. AI는 혈관 둘레 지방에 생긴 염증을 찾아요. 염증은 혈관이 막히기 전에 나타나는 위험 신호예요. 그래서 사람 눈으로는 놓치기 쉬운 위험을 미리 알아챌 수 있어요.",
+            "nobreak": [
+              "80%"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "아직 영국에서 쓰기로 한 검사라, 우리나라 병원에서 바로 받을 수는 없어요. 잉글랜드에서 약 1,600명을 살펴본 연구에서는 절반쯤이 이 검사 뒤에 콜레스테롤 약을 새로 받거나 양을 늘렸어요. 다만 그 덕분에 심장마비가 실제로 줄었는지는 더 지켜봐야 해요. 가슴이 아프거나 답답하면 기다리지 말고 바로 병원에 가세요.",
+            "nobreak": [
+              "약 1,600명"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "가디언",
+          "date": "12월 2일",
+          "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
+        },
+        {
+          "name": "IB타임스 싱가포르",
+          "date": "12월 2일",
+          "url": "https://www.ibtimes.sg/what-cari-heart-nhs-approves-ai-tool-detect-hidden-heart-attack-risks-96946"
+        },
+        {
+          "name": "슈퍼파워데일리",
+          "date": "12월 2일",
+          "url": "https://superpowerdaily.com/posts/nice-recommends-ai-heart-risk-analysis-for-chest-pain-patients-receiving-ct-scans"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261202_200716_0d5cf83d-b373-43a6-93bb-d46eb9ebc36e.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261202_200716_0d5cf83d-b373-43a6-93bb-d46eb9ebc36e.mp3"
+      }
+    },
+    {
+      "anchor": "live-translate",
+      "url": "https://aigo.artricx.com/posts/2026-12-03.html#live-translate",
+      "tag": "생활",
+      "color": "blue",
+      "title": {
+        "text": "이어폰으로 듣는 구글 실시간 통역이 더 빨라졌어요",
+        "phrases": [
+          "이어폰으로 듣는",
+          "구글 실시간 통역이",
+          "더 빨라졌어요"
+        ]
+      },
+      "dek": {
+        "text": "70개 넘는 언어를 2초 안에 옮기기 시작해요.",
+        "phrases": [
+          "70개 넘는 언어를",
+          "2초 안에",
+          "옮기기 시작해요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261202_200351_49368070-0b8d-4530-b931-00e10410f1d5.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261202_200351_49368070-0b8d-4530-b931-00e10410f1d5.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 차양이 있는 외국 시장 과일 가게에서 단발머리 여성이 귀에 무선 이어폰을 끼고 휴대폰을 든 채, 곱슬 수염 상인의 말을 알아듣고 웃으며 오렌지를 가리키는 그림. 옆에서 안경 쓴 남편은 두꺼운 회화책을 뒤적이며 고개를 갸웃해요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-03-live-translate.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-03-live-translate.png",
+        "viewBox": "0 0 1080 2487",
+        "title": "한눈에 보기: 2초 안에 통역을 시작해요",
+        "desc": "2초 안에 통역을 시작해요. 구글 · 12월 2일 발표 · 구글 번역 앱의 이어폰 통역. 70개 넘는 언어를 옮겨 줘요. 통역이 시작되기까지: 예전 3초 넘게, 이제 2초 안. 막대가 짧을수록 빨라요. 구글이 밝힌 값이에요. 이렇게 써요: 아무 이어폰이나, 안드로이드폰과 아이폰의 구글 번역 앱. 알아 두세요: 기계 통역은 틀릴 수 있어요. 중요한 이야기는 한 번 더 확인하세요. 12월 10일 나오는 스마트 안경의 통역은 미국과 우리나라에서 먼저 열려요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "2초",
+          "what": {
+            "text": "안에 통역을 시작해요",
+            "phrases": [
+              "안에 통역을",
+              "시작해요"
+            ]
+          },
+          "source": "구글 · 12월 2일 발표 · 구글 번역 앱의 이어폰 통역"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "70개",
+            "text": {
+              "text": "넘는 언어를 옮겨 줘요",
+              "phrases": [
+                "넘는 언어를",
+                "옮겨 줘요"
+              ]
+            }
+          },
+          {
+            "head": "통역이 시작되기까지",
+            "head_style": "",
+            "type": "bars",
+            "items": [
+              {
+                "label": "예전",
+                "value": "3초 넘게",
+                "ratio": 1.0,
+                "main": false
+              },
+              {
+                "label": "이제",
+                "value": "2초 안",
+                "ratio": 0.67,
+                "main": true
+              }
+            ],
+            "note": "막대가 짧을수록 빨라요. 구글이 밝힌 값이에요."
+          },
+          {
+            "head": "이렇게 써요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "아무 이어폰이나",
+                "phrases": [
+                  "아무 이어폰이나"
+                ]
+              },
+              {
+                "text": "안드로이드폰과 아이폰의 구글 번역 앱",
+                "phrases": [
+                  "안드로이드폰과 아이폰의",
+                  "구글 번역 앱"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "기계 통역은 틀릴 수 있어요. 중요한 이야기는 한 번 더 확인하세요.",
+                "phrases": [
+                  "기계 통역은 틀릴 수 있어요.",
+                  "중요한 이야기는",
+                  "한 번 더 확인하세요."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "foot",
+            "text": {
+              "text": "12월 10일 나오는 스마트 안경의 통역은 미국과 우리나라에서 먼저 열려요.",
+              "phrases": [
+                "12월 10일 나오는 스마트 안경의 통역은",
+                "미국과 우리나라에서 먼저 열려요."
+              ]
+            }
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글이 12월 2일, 말을 듣자마자 다른 언어로 옮겨 주는 새 AI 음성 기술 '제미나이 4 라이브 번역'을 내놓았어요. 이 기술은 구글 번역 앱과 화상 회의 서비스 '구글 미트' 등에 들어가요. 구글 번역 앱에서는 아무 이어폰이나 끼고 상대의 말을 내 언어로 바로 들을 수 있어요. 구글은 안드로이드폰과 아이폰 모두에서 전 세계에 차례로 열린다고 밝혔어요.",
+            "nobreak": [
+              "12월 2일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "통역을 기다리는 시간이 길면 대화가 자꾸 끊겨요. 구글은 통역이 시작되기까지 3초 넘게 걸리던 것을 2초 안으로 줄였다고 밝혔어요. 말의 순서가 크게 다른 언어끼리도 더 정확해졌다고 해요. 휴대폰 스피커로 나온 통역 소리를 다시 듣고 또 옮기는 실수도 줄였어요.",
+            "nobreak": [
+              "3초",
+              "2초"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "해외여행을 가거나 외국인 손님을 만날 때, 휴대폰과 이어폰만 있으면 도움을 받을 수 있어요. 12월 10일에는 삼성과 함께 만든 구글 스마트 안경도 나와요. 안경으로 통역하는 기능은 미국과 우리나라에서 먼저 열려요. 다만 기계 통역은 틀릴 수 있어요. 병원이나 계약처럼 중요한 이야기는 꼭 한 번 더 확인하세요.",
+            "nobreak": [
+              "12월 10일"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 블로그",
+          "date": "12월 2일",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "name": "더넥스트웹",
+          "date": "12월 2일",
+          "url": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models"
+        },
+        {
+          "name": "슈퍼파워데일리",
+          "date": "12월 2일",
+          "url": "https://superpowerdaily.com/posts/google-releases-gemini-4-live-with-faster-speech-and-proactive-camera-responses"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261202_200717_9208b5da-2425-4124-b9f7-332415f56819.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261202_200717_9208b5da-2425-4124-b9f7-332415f56819.mp3"
+      }
+    },
+    {
+      "anchor": "chatgpt-dots",
+      "url": "https://aigo.artricx.com/posts/2026-12-03.html#chatgpt-dots",
+      "tag": "일",
+      "color": "yellow",
+      "title": {
+        "text": "일을 맡기는 챗GPT AI 비서를 월 20달러 요금제로 쓸 수 있어요",
+        "phrases": [
+          "일을 맡기는",
+          "챗GPT AI 비서를",
+          "월 20달러 요금제로",
+          "쓸 수 있어요"
+        ]
+      },
+      "dek": {
+        "text": "대화창을 닫아도 예약하고 지켜보는 일을 이어서 해 줘요.",
+        "phrases": [
+          "대화창을 닫아도",
+          "예약하고 지켜보는 일을",
+          "이어서 해 줘요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261202_200350_0ad74bae-553f-4cd8-96ac-e5649d84844c.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261202_200350_0ad74bae-553f-4cd8-96ac-e5649d84844c.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 서재에서 파란 스웨터를 입은 회색 머리 남성이 커피를 곁에 두고 노트북을 보는 모습을 어깨 너머로 그린 그림. 화면에는 포크와 나이프, 달력, 가격표 옆에 체크 표시가 붙어 있고, 맨 아래 확인 버튼과 취소 버튼이 있는 창을 손가락으로 누르려 해요. 책상 위 종이 할 일 목록은 모두 줄이 그어져 있고, 화분은 축 늘어져 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-03-chatgpt-dots.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-03-chatgpt-dots.png",
+        "viewBox": "0 0 1080 2163",
+        "title": "한눈에 보기: 20달러 한 달 요금인 플러스에서도 쓸 수 있어요",
+        "desc": "20달러 한 달 요금인 플러스에서도 쓸 수 있어요. 오픈AI · 12월 2일(미국 시각) · 미국 요금 기준. 이런 일을 맡길 수 있어요: 식당 예약, 장보기 주문, 메일 초안 쓰기, 물건값이나 집 매물 지켜보기. 함께 알아 둘 점: 무료 요금제에서는 아직 못 써요, 만 18세 이상만 써요, 계정마다 차례로 열려요. 알아 두세요: 메일 보내기나 결제는 내 허락을 받고 해요. 맡길 일과 지킬 선을 먼저 정해 두세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "20달러",
+          "what": {
+            "text": "한 달 요금인 플러스에서도 쓸 수 있어요",
+            "phrases": [
+              "한 달 요금인",
+              "플러스에서도 쓸 수 있어요"
+            ]
+          },
+          "source": "오픈AI · 12월 2일(미국 시각) · 미국 요금 기준"
+        },
+        "blocks": [
+          {
+            "head": "이런 일을 맡길 수 있어요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "식당 예약, 장보기 주문",
+                "phrases": [
+                  "식당 예약,",
+                  "장보기 주문"
+                ]
+              },
+              {
+                "text": "메일 초안 쓰기",
+                "phrases": [
+                  "메일 초안 쓰기"
+                ]
+              },
+              {
+                "text": "물건값이나 집 매물 지켜보기",
+                "phrases": [
+                  "물건값이나 집 매물",
+                  "지켜보기"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "함께 알아 둘 점",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "무료 요금제에서는 아직 못 써요",
+                "phrases": [
+                  "무료 요금제에서는",
+                  "아직 못 써요"
+                ]
+              },
+              {
+                "text": "만 18세 이상만 써요",
+                "phrases": [
+                  "만 18세 이상만 써요"
+                ]
+              },
+              {
+                "text": "계정마다 차례로 열려요",
+                "phrases": [
+                  "계정마다",
+                  "차례로 열려요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "메일 보내기나 결제는 내 허락을 받고 해요. 맡길 일과 지킬 선을 먼저 정해 두세요.",
+                "phrases": [
+                  "메일 보내기나 결제는",
+                  "내 허락을 받고 해요.",
+                  "맡길 일과 지킬 선을",
+                  "먼저 정해 두세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "오픈AI가 미국 시각으로 12월 2일, 챗GPT의 AI 비서 '닷'을 한 달 20달러인 플러스 요금제에서도 쓸 수 있게 했어요. 닷은 9월에 처음 나왔는데, 그동안은 더 비싼 요금제에서만 쓸 수 있었어요. 플러스 이용자에게는 전 세계에 차례로 열리고, 만 18세 이상만 쓸 수 있어요.",
+            "nobreak": [
+              "12월 2일",
+              "20달러",
+              "9월",
+              "만 18세"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "보통 챗봇은 내가 물어볼 때만 답해요. 닷은 일을 맡겨 두면 대화창을 닫아도 계속 일해요. 자기만의 컴퓨터와 인터넷 창을 쓰고, 메일과 일정을 연결하면 할 일을 챙겨요. 예를 들어 텔레비전 값이 내려가면 알려 주고, 식당을 예약하거나 메일 초안을 써 둬요. 구글 같은 다른 회사들도 비슷한 AI 비서를 내놓고 있어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "챗GPT 플러스를 쓰고 있다면 곧 닷을 만들어 볼 수 있어요. 무료 요금제에서는 아직 쓸 수 없어요. 닷은 메일을 보내거나 물건을 사기 전에 내 허락을 받아요. 그래도 이미 끝난 일은 작업을 멈춰도 되돌려지지 않아요. 맡길 일과 하지 말아야 할 일을 먼저 정해 두고 쓰세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "오픈AI 발표문",
+          "date": "",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "name": "위키트리",
+          "date": "12월 3일",
+          "url": "https://www.wikitree.co.kr/articles/1179877"
+        },
+        {
+          "name": "파스콸레 필리테리",
+          "date": "12월 2일",
+          "url": "https://pasqualepillitteri.it/en/news/38589/chatgpt-dots-plus-uk-europe"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261202_201510_5e5ae56e-1b82-4e75-9052-a9ec9d9451d5.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261202_201510_5e5ae56e-1b82-4e75-9052-a9ec9d9451d5.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "CT",
+      "meaning": {
+        "text": "엑스선으로 몸속을 여러 장 찍어 보는 검사",
+        "phrases": [
+          "엑스선으로 몸속을",
+          "여러 장 찍어 보는 검사"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "염증",
+      "meaning": {
+        "text": "몸 한 곳이 붓거나 상해 생기는 탈",
+        "phrases": [
+          "몸 한 곳이 붓거나",
+          "상해 생기는 탈"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "실시간 통역",
+      "meaning": {
+        "text": "말하는 동안 바로 다른 말로 옮기기",
+        "phrases": [
+          "말하는 동안",
+          "바로 다른 말로 옮기기"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "요금제",
+      "meaning": {
+        "text": "한 달에 얼마를 내고 무엇을 쓸지 정한 약속",
+        "phrases": [
+          "한 달에 얼마를 내고",
+          "무엇을 쓸지 정한 약속"
+        ]
+      },
+      "color": "yellow"
+    }
+  ]
+}
