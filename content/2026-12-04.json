@@ -63,8 +63,8 @@
         ]
       },
       "illustration": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016.png",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016.png",
+        "src": "assets/img/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016.webp",
         "width": 1600,
         "height": 1200,
         "alt": "노란 벽 거실 소파에서 파란 카디건을 입은 단발머리 여성이 찻잔을 들고, 통화 표시와 초록 체크 표시가 뜬 휴대폰 화면을 보며 웃는 모습을 어깨 너머로 그린 그림. 옆에 앉은 산호색 스웨터의 회색 머리 남편은 식당 전단지를 든 채 집 전화기를 귀에 대고 지루한 얼굴로 기다리고 있어요"
@@ -74,7 +74,7 @@
         "url": "https://aigo.artricx.com/content/graphics/2026-12-04-pickle-ai.png",
         "viewBox": "0 0 1080 2577",
         "title": "한눈에 보기: 약 17배 한 달 새 늘어난 월간 이용자",
-        "desc": "약 17배 한 달 새 늘어난 월간 이용자. 모바일인덱스 · 12월 3일 보도 · 10월과 11월 비교. 4위 우리나라 AI 앱 가운데 월간 이용자 순위. 한 달 동안 쓴 사람: 10월 약 3만 4천 명, 11월 약 57만 7천 명. 막대가 길수록 많이 썼어요. 한 달에 한 번 이상 쓴 사람 수예요. 이런 일을 해 줘요: 식당·기차표 전화 예약, 물건값 비교, 메일 확인. 알아 두세요: 잘못 처리한 사례도 보도됐어요. 예약 내용은 꼭 다시 확인하세요.",
+        "desc": "약 17배 한 달 새 늘어난 월간 이용자. 모바일인덱스 · 12월 3일 보도 · 10월과 11월 비교. 4위 우리나라 AI 앱 가운데 월간 이용자 순위. 한 달 동안 쓴 사람: 10월 3만 4천 명, 11월 57만 7천 명. 막대가 길수록 많이 썼어요. 한 달에 한 번 이상 쓴 사람 수예요. 이런 일을 해 줘요: 식당·기차표 전화 예약, 물건값 비교, 메일 확인. 알아 두세요: 잘못 처리한 사례도 보도됐어요. 예약 내용은 꼭 다시 확인하세요.",
         "caption": null,
         "kind": "card"
       },
@@ -109,13 +109,13 @@
             "items": [
               {
                 "label": "10월",
-                "value": "약 3만 4천 명",
+                "value": "3만 4천 명",
                 "ratio": 0.06,
                 "main": false
               },
               {
                 "label": "11월",
-                "value": "약 57만 7천 명",
+                "value": "57만 7천 명",
                 "ratio": 1.0,
                 "main": true
               }
@@ -220,8 +220,8 @@
         }
       ],
       "audio": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201816_7ab530e6-4ccd-4207-830e-22af584e9ffa.mp3",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201816_7ab530e6-4ccd-4207-830e-22af584e9ffa.mp3"
+        "src": "assets/audio/hf_20261203_201816_7ab530e6-4ccd-4207-830e-22af584e9ffa.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261203_201816_7ab530e6-4ccd-4207-830e-22af584e9ffa.mp3"
       }
     },
     {
@@ -245,8 +245,8 @@
         ]
       },
       "illustration": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288.png",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288.png",
+        "src": "assets/img/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288.webp",
         "width": 1600,
         "height": 1200,
         "alt": "초록 벽 식탁에서 파란 스웨터를 입은 안경 쓴 남성이 별 모양 배지와 구독 목록이 뜬 휴대폰을 보는 모습을 어깨 너머로 그린 그림. 식탁 위 가계부에는 음악, 영상, 저장 공간 같은 구독 항목이 줄지어 적혀 있고, 산호색 카디건을 입은 아내가 턱에 손을 대고 목록을 넘겨다봐요"
@@ -396,8 +396,8 @@
         }
       ],
       "audio": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201816_b12f7709-8831-46c2-8621-7d5935a709db.mp3",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201816_b12f7709-8831-46c2-8621-7d5935a709db.mp3"
+        "src": "assets/audio/hf_20261203_201816_b12f7709-8831-46c2-8621-7d5935a709db.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261203_201816_b12f7709-8831-46c2-8621-7d5935a709db.mp3"
       }
     },
     {
@@ -422,8 +422,8 @@
         ]
       },
       "illustration": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643.png",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643.png",
+        "src": "assets/img/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643.webp",
         "width": 1600,
         "height": 1200,
         "alt": "파란 벽 방의 책상에서 크림색 블라우스를 입은 여성이 노트북으로 화상 회의를 하는 모습을 어깨 너머로 그린 그림. 화면 오른쪽 위에 빨간 표시가 뜨자 여성은 깜짝 놀라 머리를 매만져요. 책상 아래로는 줄무늬 잠옷 바지와 실내화가 보여요"
@@ -572,8 +572,8 @@
         }
       ],
       "audio": {
-        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201817_540e3a43-dea7-4970-9b26-f0616c76125c.mp3",
-        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201817_540e3a43-dea7-4970-9b26-f0616c76125c.mp3"
+        "src": "assets/audio/hf_20261203_201817_540e3a43-dea7-4970-9b26-f0616c76125c.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261203_201817_540e3a43-dea7-4970-9b26-f0616c76125c.mp3"
       }
     }
   ],
