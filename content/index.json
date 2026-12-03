@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-04",
+      "title": "전화 걸어 주는 AI 비서, 유료 챗GPT 1억, 화상 회의 녹화 알림 표시",
+      "file": "content/2026-12-04.json",
+      "stories": [
+        {
+          "anchor": "pickle-ai",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "전화 예약까지 해 주는 AI 비서 앱, 한 달 새 이용자가 17배로 늘었어요"
+        },
+        {
+          "anchor": "chatgpt-paid",
+          "tag": "돈",
+          "color": "green",
+          "title": "돈을 내고 챗GPT를 쓰는 곳이 1억을 넘었어요"
+        },
+        {
+          "anchor": "meet-badge",
+          "tag": "안전",
+          "color": "blue",
+          "title": "화상 회의를 녹화하거나 AI가 받아 적으면 표시 하나로 알려 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "title": "심장 위험 찾는 AI, 더 빨라진 이어폰 통역, 일 맡기는 챗GPT 비서",
       "file": "content/2026-12-03.json",

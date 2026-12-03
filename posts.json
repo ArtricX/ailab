@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "전화 걸어 주는|AI 비서,|유료 챗GPT 1억,|화상 회의|녹화 알림 표시",
+    "summary": "전화 예약까지 해 주는|AI 비서 앱 이용자가|한 달 새 약 17배로 늘었어요.|돈 내고 챗GPT를 쓰는 곳은|1억을 넘었고,|구글 미트에는|녹화 알림 표시가 생겨요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "pickle-ai",
+        "title": "전화 예약까지 해 주는|AI 비서 앱,|한 달 새 이용자가|17배로 늘었어요",
+        "dek": "한국인이 만든|AI 비서 앱 '피클'이|빠르게 퍼지고 있어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_4b5d753f-f803-43ab-a0c2-08feed0b4016_min.webp"
+      },
+      {
+        "tag": "돈",
+        "color": "green",
+        "anchor": "chatgpt-paid",
+        "title": "돈을 내고|챗GPT를 쓰는 곳이|1억을 넘었어요",
+        "dek": "올해 2월보다|두 배로 늘었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201321_b56563e0-7dad-4611-82f0-aab1a8494288_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "meet-badge",
+        "title": "화상 회의를|녹화하거나|AI가 받아 적으면|표시 하나로 알려 줘요",
+        "dek": "구글 미트 화면 위에|'캡처 중' 표시가 생겨요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261203_201322_ad629af4-2a7d-4f2d-8443-0894135cb643_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "AI 비서",
+        "meaning": "말로 부탁하면|일을 대신 해 주는 AI"
+      },
+      {
+        "word": "월간 이용자",
+        "meaning": "한 달에 한 번 이상|앱을 쓴 사람 수"
+      },
+      {
+        "word": "구독",
+        "meaning": "매달 돈을 내고|서비스를 쓰는 방식"
+      },
+      {
+        "word": "받아쓰기",
+        "meaning": "회의에서 한 말을|글로 옮겨 적는 기능"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "title": "심장 위험 찾는 AI,|더 빨라진|이어폰 통역,|일 맡기는|챗GPT 비서",
     "summary": "영국이 CT 사진 속 숨은 염증을 찾아|심장마비 위험을 알려 주는|AI 검사를 쓰기로 했어요.|구글 이어폰 통역은 더 빨라졌고,|챗GPT의 일 맡기는 AI 비서는|월 20달러 요금제에서도 써요.",
