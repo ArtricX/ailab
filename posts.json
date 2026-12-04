@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "AI가 못 읽는|글꼴,|여행 짜 주는|AI 비서,|그림이 게임으로",
+    "summary": "사람 눈에만 보이고|AI는 못 읽는 글꼴이|나왔어요.|정부는 여행 일정을 짜 주는|AI 비서를 선보였고,|구글은 손 그림을|게임으로 바꾸는 도구를|내놓았어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "sans-ai",
+        "title": "사람은 읽고|AI는 못 읽는|글꼴이 나왔어요",
+        "dek": "호주의 한 대학교가|내 글을 지키는|글꼴을 만들었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "travel-agent",
+        "title": "여행 일정을 짜고|예약 화면까지 이어 주는|AI 비서를|정부가 선보였어요",
+        "dek": "AI 비서를 모아 둔|장터도|문을 열었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011_min.webp"
+      },
+      {
+        "tag": "창작",
+        "color": "pink",
+        "anchor": "pillowfort",
+        "title": "손 그림을 올리면|AI가 게임으로|만들어 줘요",
+        "dek": "구글이 게임 만들기 도구|'필로우포트'를|선보였어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "글꼴",
+        "meaning": "글자 모양을|정해 둔 묶음"
+      },
+      {
+        "word": "확장 프로그램",
+        "meaning": "인터넷 창에 덧붙여|기능을 더하는 작은 프로그램"
+      },
+      {
+        "word": "AI 에이전트",
+        "meaning": "말로 부탁하면|일을 대신 해 주는 AI 비서"
+      },
+      {
+        "word": "실험 서비스",
+        "meaning": "정식으로 내기 전에|먼저 써 보게 하는 서비스"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "전화 걸어 주는|AI 비서,|유료 챗GPT 1억,|화상 회의|녹화 알림 표시",
     "summary": "전화 예약까지 해 주는|AI 비서 앱 이용자가|한 달 새 약 17배로 늘었어요.|돈 내고 챗GPT를 쓰는 곳은|1억을 넘었고,|구글 미트에는|녹화 알림 표시가 생겨요.",
