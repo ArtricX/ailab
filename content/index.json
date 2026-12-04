@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-05",
+      "title": "AI가 못 읽는 글꼴, 여행 짜 주는 AI 비서, 그림이 게임으로",
+      "file": "content/2026-12-05.json",
+      "stories": [
+        {
+          "anchor": "sans-ai",
+          "tag": "안전",
+          "color": "blue",
+          "title": "사람은 읽고 AI는 못 읽는 글꼴이 나왔어요"
+        },
+        {
+          "anchor": "travel-agent",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "여행 일정을 짜고 예약 화면까지 이어 주는 AI 비서를 정부가 선보였어요"
+        },
+        {
+          "anchor": "pillowfort",
+          "tag": "창작",
+          "color": "pink",
+          "title": "손 그림을 올리면 AI가 게임으로 만들어 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "title": "전화 걸어 주는 AI 비서, 유료 챗GPT 1억, 화상 회의 녹화 알림 표시",
       "file": "content/2026-12-04.json",
