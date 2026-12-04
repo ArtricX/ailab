@@ -2,7 +2,7 @@
 """아이고 인스타툰 〈엄마와 딸〉 조립기.
 네 칸 그림 한 장(toon/sheets/*.webp, 2x2) + 아래 EPS의 대사 -> 편마다 1080x1350 다섯 장(PNG).
 
-사용법: python3 toon/make_toon.py <출력 폴더> [편 열쇠: ep1 … ep9]
+사용법: python3 toon/make_toon.py <출력 폴더> [편 열쇠: ep1 … ep12]
 필요한 것: pip install pillow playwright && playwright install chromium
 
 말풍선 위치는 칸(1000x1270) 안의 비율(0~1)로 적어요. 그림을 보고 빈 곳과 얼굴 위치에 맞춥니다.
@@ -10,7 +10,7 @@
   ("think", 글, cx, cy, tx, ty)                 생각 풍선
   ("msg", 글, cx, cy)                           문자 메시지
   ("cap", 글, x, y)                             지문 딱지(왼쪽 위 기준)
-  ("sfx", 글, cx, cy, 기울기)                    효과음
+  ("sfx", 글, cx, cy, 기울기[, 글자 크기])        효과음
   ("note", 글, cx, cy, 기울기, [화살표 점들])      손글씨 쪽지 + 화살표(점은 칸 비율, 마지막 점이 화살촉)
 face=(가로 위치%, 세로 위치%, 확대%), faceof=칸 번호(0부터): 마지막 장 동그란 얼굴 딱지.
 
@@ -83,6 +83,24 @@ EPS = [
         [("sfx", "쿡", .80, .93, -8)],
         [("say", "물 많이 줬네.", .42, .16, .30, .31, 1.25)],
     ], news="농사 고민을\nAI '이삭이'에게\n물어볼 수 있어요.", note="AI 진단은 참고만 하세요.", no=9, date="11월 23일", band="#C9EBCF", pop="#2348D6", faceof=2, face=(22, 55, 200)),
+    dict(key="ep10", sheet="ep10.webp", title="뚝", panels=[
+        [("say", "요즘은 AI가\n보이스피싱 목소리를\n잡아 준대.", .5, .15, .30, .40)],
+        [("say", "나는 진작부터\n잡았다.", .45, .15, .40, .36)],
+        [("say", "엄마~ 사랑해.\n이번 주에 갈게.", .5, .15, .50, .40)],
+        [("say", "우리 딸은 이렇게\n다정하게 안 말한다.", .5, .15, .45, .38), ("sfx", "뚝", .85, .43, 10, 150)],
+    ], news="보이스피싱범 목소리를\n전화하는 동안\nAI가 알아채요.", note="정부 일 잘하기 대회에서 대통령상을 받았어요.", no=10, date="11월 28일", band="#FFC9CF", pop="#F06A5C", faceof=3, face=(50, 48, 200)),
+    dict(key="ep11", sheet="ep11.webp", title="팬", panels=[
+        [("say", "이 가수 목소리\n참 좋다~", .5, .14, .45, .30)],
+        [("say", "엄마, 그 노래\nAI가 부른 거야.\n가수가 없어.", .45, .15, .30, .38)],
+        [("say", "…", .5, .17, .5, .34, 1.6)],
+        [("say", "그럼 사인은\n누구한테 받니.", .58, .14, .45, .34)],
+    ], news="가수 없는 AI 노래가\n'인기가요' 1위를\n했어요.", note="상을 받을 가수가 무대에 없었어요.", no=11, date="11월 30일", band="#FFE27A", pop="#2348D6", faceof=3, face=(45, 52, 200)),
+    dict(key="ep12", sheet="ep12.webp", title="대신 전화", panels=[
+        [("say", "AI가 전화를 대신\n걸어 준대. 살았다.", .45, .15, .30, .40)],
+        [("say", "그거 나도\n깔아 줘 봐라.", .40, .15, .32, .38)],
+        [("cap", "다음 날.", .05, .04), ("sfx", "지잉", .89, .74, -8)],
+        [("say", "어머님께서 주말에\n오는지 여쭤보래요.", .55, .13, .80, .52), ("say", "…바로 전화하면\n되잖아.", .23, .44, .44, .56)],
+    ], news="전화 예약까지 해 주는\nAI 비서 앱, 한 달 새\n이용자가 17배로 늘었어요.", note="한국인이 만든 앱 '피클'이에요.", no=12, date="12월 4일", band="#BBD7FF", pop="#F6C93B", faceof=3, face=(55, 52, 200)),
 ]
 
 
@@ -254,7 +272,7 @@ def bubbles(ep, i):
             arrow = "".join(f'<g fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"><path d="{d}"/>{head}</g>' for c, w in (("#fff", 24), ("#111", 9)))
             items.append(f'<svg width="{PW}" height="{PH}">{arrow}</svg><div class="b note" data-kind="note" style="left:{b[2]*PW}px;top:{b[3]*PH}px;transform:translate(-50%,-50%) rotate({b[4]}deg)">{text}</div>')
         elif kind == "sfx":
-            items.append(f'<div class="b sfx" data-kind="sfx" style="left:{b[2]*PW}px;top:{b[3]*PH}px;transform:translate(-50%,-50%) rotate({b[4]}deg)">{text}<i>{text}</i></div>')
+            items.append(f'<div class="b sfx" data-kind="sfx" style="left:{b[2]*PW}px;top:{b[3]*PH}px;transform:translate(-50%,-50%) rotate({b[4]}deg){';font-size:%dpx' % b[5] if len(b) > 5 else ''}">{text}<i>{text}</i></div>')
         else:
             cy = b[3] * PH - (34 if kind == "say" and b[3] <= .145 else 0)   # 위쪽 말풍선은 칸 밖으로 살짝 튀어나오게
             extra = f' data-tx="{b[4]*PW}" data-ty="{b[5]*PH}"' if kind in ("say", "think") else ""
