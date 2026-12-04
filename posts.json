@@ -11,8 +11,8 @@
         "anchor": "sans-ai",
         "title": "사람은 읽고|AI는 못 읽는|글꼴이 나왔어요",
         "dek": "호주의 한 대학교가|내 글을 지키는|글꼴을 만들었어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba_min.webp"
+        "illust": "assets/img/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba.webp",
+        "thumb": "assets/img/hf_20261204_201321_af51674d-4574-4a2b-879e-fd37922c99ba_min.webp"
       },
       {
         "tag": "생활",
@@ -20,8 +20,8 @@
         "anchor": "travel-agent",
         "title": "여행 일정을 짜고|예약 화면까지 이어 주는|AI 비서를|정부가 선보였어요",
         "dek": "AI 비서를 모아 둔|장터도|문을 열었어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011_min.webp"
+        "illust": "assets/img/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011.webp",
+        "thumb": "assets/img/hf_20261204_201321_7f842191-4f80-4bba-bf60-264e18a25011_min.webp"
       },
       {
         "tag": "창작",
@@ -29,8 +29,8 @@
         "anchor": "pillowfort",
         "title": "손 그림을 올리면|AI가 게임으로|만들어 줘요",
         "dek": "구글이 게임 만들기 도구|'필로우포트'를|선보였어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18_min.webp"
+        "illust": "assets/img/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18.webp",
+        "thumb": "assets/img/hf_20261204_201320_a79d896f-29c5-49fc-9922-670213ca7f18_min.webp"
       }
     ],
     "keywords": [
