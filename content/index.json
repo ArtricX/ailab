@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-06",
+      "title": "AI 노래와 구독료, AI 장난감 판매 금지, 가짜 목소리 가려내기",
+      "file": "content/2026-12-06.json",
+      "stories": [
+        {
+          "anchor": "ai-music",
+          "tag": "창작",
+          "color": "pink",
+          "title": "AI로만 만든 노래는 유튜브 구독료를 나눠 받지 못해요"
+        },
+        {
+          "anchor": "ai-toys",
+          "tag": "안전",
+          "color": "yellow",
+          "title": "AI와 말하는 아이 장난감, 이베이가 팔지 못하게 했어요"
+        },
+        {
+          "anchor": "voice-mark",
+          "tag": "생활",
+          "color": "blue",
+          "title": "AI 가짜 목소리를 가려내는 기술, 같은 잣대로 시험해요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "title": "AI가 못 읽는 글꼴, 여행 짜 주는 AI 비서, 그림이 게임으로",
       "file": "content/2026-12-05.json",

@@ -1,0 +1,577 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "weekday": "일",
+  "url": "https://aigo.artricx.com/posts/2026-12-06.html",
+  "minutes": 5,
+  "title": {
+    "text": "AI 노래와 구독료, AI 장난감 판매 금지, 가짜 목소리 가려내기",
+    "phrases": [
+      "AI 노래와",
+      "구독료,",
+      "AI 장난감",
+      "판매 금지,",
+      "가짜 목소리",
+      "가려내기"
+    ]
+  },
+  "share": {
+    "title": "AI로만 만든 노래는 유튜브 구독료를 나눠 받지 못해요 외 2건 · 아이고 12월 6일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 6일 일요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-06.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "ai-music",
+      "tag": "창작",
+      "color": "pink",
+      "label": "AI 노래 구독료"
+    },
+    {
+      "anchor": "ai-toys",
+      "tag": "안전",
+      "color": "yellow",
+      "label": "AI 장난감 금지"
+    },
+    {
+      "anchor": "voice-mark",
+      "tag": "생활",
+      "color": "blue",
+      "label": "가짜 목소리 시험"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "ai-music",
+      "url": "https://aigo.artricx.com/posts/2026-12-06.html#ai-music",
+      "tag": "창작",
+      "color": "pink",
+      "title": {
+        "text": "AI로만 만든 노래는 유튜브 구독료를 나눠 받지 못해요",
+        "phrases": [
+          "AI로만 만든 노래는",
+          "유튜브 구독료를",
+          "나눠 받지 못해요"
+        ]
+      },
+      "dek": {
+        "text": "가수 목소리를 흉내 낸 AI 노래를 찾는 도구도 나왔어요.",
+        "phrases": [
+          "가수 목소리를 흉내 낸",
+          "AI 노래를 찾는",
+          "도구도 나왔어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201259_f7f2aa79-4e51-4492-8b84-609f3ff42cee.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201259_f7f2aa79-4e51-4492-8b84-609f3ff42cee.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 거실의 노란 소파에 앉아 큰 헤드폰을 쓴 회색 머리 남성을 어깨 너머로 그린 그림. 남색 스웨터를 입은 남성은 눈을 감고 흥얼거리며 태블릿을 봐요. 화면에는 마이크를 든 가수 카드와 로봇 얼굴 표시가 붙은 노래 카드가 나란히 있고, 남성은 가수 카드를 손가락으로 눌러요. 옆 탁자에는 가수 사진이 담긴 음반과 찻잔이 있고, 발은 박자에 맞춰 들썩여요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-06-ai-music.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-06-ai-music.png",
+        "viewBox": "0 0 1080 2163",
+        "title": "한눈에 보기: 3가지 유튜브가 음악에서 바꾼 것",
+        "desc": "3가지 유튜브가 음악에서 바꾼 것. 유튜브 · 12월 4일(미국 시각) 발표 · 유튜브와 유튜브 뮤직. 이렇게 바뀌어요: AI로만 만든 노래는 구독료 몫에서 빠져요, 가수 목소리를 흉내 낸 AI 노래를 찾아 알려요, 사람이 만든 음악을 더 추천해요. 그대로예요: AI를 도구로만 쓴 노래는 몫을 받아요, 흉내 낸 노래를 내릴지는 가수가 정해요. 알아 두세요: AI가 크게 거든 노래에는 표시가 붙어요. 언제부터 모두에게 쓰이는지 날짜는 안 나왔어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "3가지",
+          "what": {
+            "text": "유튜브가 음악에서 바꾼 것",
+            "phrases": [
+              "유튜브가",
+              "음악에서 바꾼 것"
+            ]
+          },
+          "source": "유튜브 · 12월 4일(미국 시각) 발표 · 유튜브와 유튜브 뮤직"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 바뀌어요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "AI로만 만든 노래는 구독료 몫에서 빠져요",
+                "phrases": [
+                  "AI로만 만든 노래는",
+                  "구독료 몫에서 빠져요"
+                ]
+              },
+              {
+                "text": "가수 목소리를 흉내 낸 AI 노래를 찾아 알려요",
+                "phrases": [
+                  "가수 목소리를 흉내 낸",
+                  "AI 노래를 찾아 알려요"
+                ]
+              },
+              {
+                "text": "사람이 만든 음악을 더 추천해요",
+                "phrases": [
+                  "사람이 만든 음악을",
+                  "더 추천해요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "그대로예요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "AI를 도구로만 쓴 노래는 몫을 받아요",
+                "phrases": [
+                  "AI를 도구로만 쓴 노래는",
+                  "몫을 받아요"
+                ]
+              },
+              {
+                "text": "흉내 낸 노래를 내릴지는 가수가 정해요",
+                "phrases": [
+                  "흉내 낸 노래를 내릴지는",
+                  "가수가 정해요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "AI가 크게 거든 노래에는 표시가 붙어요. 언제부터 모두에게 쓰이는지 날짜는 안 나왔어요.",
+                "phrases": [
+                  "AI가 크게 거든 노래에는",
+                  "표시가 붙어요.",
+                  "언제부터 모두에게 쓰이는지",
+                  "날짜는 안 나왔어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "유튜브가 미국 시각으로 12월 4일 음악에 관한 새 규칙을 알렸어요. 처음부터 끝까지 AI로만 만든 노래는 음악 구독료에서 나오는 몫을 받지 못해요. 구독료는 유튜브 프리미엄이나 유튜브 뮤직처럼 다달이 내는 돈이에요. 가수의 노래 목소리를 AI로 흉내 낸 영상을 찾아 주는 도구도 함께 내놓았어요.",
+            "nobreak": [
+              "12월 4일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "요즘은 AI로 노래를 아주 빨리, 많이 만들 수 있어요. 구독료로 모인 돈은 여러 음악가가 나눠 가져요. 그래서 AI로만 만든 노래가 늘면 사람 음악가의 몫이 줄 수 있어요. 유튜브는 구독료가 사람 음악가에게 더 돌아가게 하려는 것이라고 밝혔어요. 목소리 찾기 도구는 가수의 얼굴을 흉내 낸 AI 영상을 찾던 도구를 넓힌 거예요. 흉내 낸 노래를 찾으면 가수가 내려 달라고 할지, 그냥 둘지 정해요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "유튜브와 유튜브 뮤직에서는 AI가 크게 거든 노래에 표시가 붙어요. 좋아하는 가수 목소리 같은데 처음 듣는 노래라면 이 표시를 한번 살펴보세요. 노래를 만드는 분이라면 AI를 도구로만 쓴 노래는 지금처럼 몫을 받는다는 점을 알아 두면 좋아요. 바뀐 규칙이 언제부터 모든 곳에 쓰이는지 정확한 날짜는 아직 안 나왔어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "유튜브 공식 블로그",
+          "date": "12월 4일",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        },
+        {
+          "name": "액시오스",
+          "date": "12월 4일",
+          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+        },
+        {
+          "name": "안드로이드헤드라인스",
+          "date": "12월 5일",
+          "url": "https://www.androidheadlines.com/2026/12/youtube-cuts-ai-music-royalties-voice-detector.html"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202750_cbdbbfcd-bba2-47d5-b06e-add96dbb2df3.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202750_cbdbbfcd-bba2-47d5-b06e-add96dbb2df3.mp3"
+      }
+    },
+    {
+      "anchor": "ai-toys",
+      "url": "https://aigo.artricx.com/posts/2026-12-06.html#ai-toys",
+      "tag": "안전",
+      "color": "yellow",
+      "title": {
+        "text": "AI와 말하는 아이 장난감, 이베이가 팔지 못하게 했어요",
+        "phrases": [
+          "AI와 말하는",
+          "아이 장난감,",
+          "이베이가",
+          "팔지 못하게 했어요"
+        ]
+      },
+      "dek": {
+        "text": "아이에게 알맞지 않은 말을 한 장난감이 시험에서 나왔어요.",
+        "phrases": [
+          "아이에게 알맞지 않은 말을 한",
+          "장난감이",
+          "시험에서 나왔어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201257_8f2d9733-1d90-47b3-92ca-e125887010d7.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201257_8f2d9733-1d90-47b3-92ca-e125887010d7.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 장난감 가게에서 안경을 쓰고 낙타색 코트에 파란 목도리를 두른 단발머리 여성이 가슴에 불빛이 켜진 하얀 곰 인형을 들고 걱정스럽게 살펴보는 그림. 다른 손에는 빨간 나무 기차 장난감을 들고 있어요. 뒤 선반에는 같은 불빛 곰 인형들이 줄을 쳐 막아 둔 채 놓여 있고, 아래 선반에는 쌓기 나무와 그림책이 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-06-ai-toys.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-06-ai-toys.png",
+        "viewBox": "0 0 1080 1941",
+        "title": "한눈에 보기: 16세 이하 이 나이 아이를 위한 AI 말동무 장난감이 대상",
+        "desc": "16세 이하 이 나이 아이를 위한 AI 말동무 장난감이 대상. 이베이 · 12월 4일(미국 시각) 발표 · 전 세계 판매. 이제 팔 수 없어요: AI 챗봇과 이어지는 아이 장난감, 지금은 아니어도 이어질 수 있는 장난감. 그대로 팔 수 있어요: 말을 주고받지 않는 AI 제품, 예전부터 있던 소리 나고 움직이는 장난감. 알아 두세요: 말하는 AI 장난감을 살 때는 부모가 대화를 살펴보고 막을 수 있는지 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "16세 이하",
+          "what": {
+            "text": "이 나이 아이를 위한 AI 말동무 장난감이 대상",
+            "phrases": [
+              "이 나이 아이를 위한",
+              "AI 말동무 장난감이 대상"
+            ]
+          },
+          "source": "이베이 · 12월 4일(미국 시각) 발표 · 전 세계 판매"
+        },
+        "blocks": [
+          {
+            "head": "이제 팔 수 없어요",
+            "head_style": "warn",
+            "type": "list",
+            "style": "x",
+            "items": [
+              {
+                "text": "AI 챗봇과 이어지는 아이 장난감",
+                "phrases": [
+                  "AI 챗봇과 이어지는",
+                  "아이 장난감"
+                ]
+              },
+              {
+                "text": "지금은 아니어도 이어질 수 있는 장난감",
+                "phrases": [
+                  "지금은 아니어도",
+                  "이어질 수 있는 장난감"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "그대로 팔 수 있어요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "말을 주고받지 않는 AI 제품",
+                "phrases": [
+                  "말을 주고받지 않는",
+                  "AI 제품"
+                ]
+              },
+              {
+                "text": "예전부터 있던 소리 나고 움직이는 장난감",
+                "phrases": [
+                  "예전부터 있던",
+                  "소리 나고 움직이는 장난감"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "말하는 AI 장난감을 살 때는 부모가 대화를 살펴보고 막을 수 있는지 확인하세요.",
+                "phrases": [
+                  "말하는 AI 장난감을 살 때는",
+                  "부모가 대화를 살펴보고",
+                  "막을 수 있는지 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "세계적인 온라인 장터 이베이가 미국 시각으로 12월 4일, AI 챗봇과 이어지는 아이 장난감을 전 세계에서 팔지 못하게 했어요. AI 챗봇은 글이나 말로 대화하는 AI예요. 16세 이하 아이를 위해 만들었거나 그렇게 광고한 장난감이 대상이에요. 판매자는 이런 장난감을 장터에서 내려야 해요.",
+            "nobreak": [
+              "12월 4일",
+              "16세"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "AI 챗봇 장난감은 아이와 말을 주고받아요. 그런데 미국 방송사 엔비시 뉴스와 소비자 단체가 시험해 보니, 일부 장난감이 아이에게 알맞지 않거나 위험한 말을 했어요. 아이 보호 단체들도 판매를 멈추라고 요구해 왔어요. 아마존도 며칠 앞서 이런 장난감 판매를 더 깐깐하게 하겠다고 밝혔어요. 이베이는 믿고 쓰는 장터를 지키려는 것이라고 설명했어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "연말에 아이나 손주 선물로 말하는 AI 장난감을 고르는 분이 많아요. 사기 전에 어떤 AI와 이어지는지, 부모가 대화 내용을 보고 막을 수 있는지 살펴보세요. 처음에는 아이 혼자 두기보다 함께 써 보는 것이 좋아요. 말을 주고받지 않는 장난감은 이번 금지와 관계없어요. 국내에서 파는 장난감에도 같은 문제가 있는지는 아직 알려진 것이 없어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "엔비시 뉴스",
+          "date": "12월 4일",
+          "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886"
+        },
+        {
+          "name": "매지카",
+          "date": "12월 4일",
+          "url": "https://magica.com/news/ebay-global-ban-childrens-ai-chatbot-toys"
+        },
+        {
+          "name": "AI 위클리",
+          "date": "12월 5일",
+          "url": "https://aiweekly.co/alerts/ebay-bans-ai-chatbot-toys-for-children-after-nbc-investigation"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202750_9b05d64a-ebf5-4983-9970-5d01c1e57b9c.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202750_9b05d64a-ebf5-4983-9970-5d01c1e57b9c.mp3"
+      }
+    },
+    {
+      "anchor": "voice-mark",
+      "url": "https://aigo.artricx.com/posts/2026-12-06.html#voice-mark",
+      "tag": "생활",
+      "color": "blue",
+      "title": {
+        "text": "AI 가짜 목소리를 가려내는 기술, 같은 잣대로 시험해요",
+        "phrases": [
+          "AI 가짜 목소리를",
+          "가려내는 기술,",
+          "같은 잣대로",
+          "시험해요"
+        ]
+      },
+      "dek": {
+        "text": "보이스피싱을 막는 기술을 견주는 기준이 생겼어요.",
+        "phrases": [
+          "보이스피싱을 막는 기술을",
+          "견주는 기준이",
+          "생겼어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201257_d91d5a18-30d9-404b-aeb5-23b67e32b52a.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_201257_d91d5a18-30d9-404b-aeb5-23b67e32b52a.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 소리 시험실에서 파란 헤드폰을 쓰고 산호색 카디건을 입은 여성이 모니터를 진지하게 들여다보는 모습을 어깨 너머로 그린 그림. 화면에는 매끈한 소리 물결과 지글지글한 소리 물결이 위아래로 있고, 두 물결의 같은 자리에서 노란 마름모 표시를 찾아 동그라미를 쳐 두었어요. 여성은 소음이 섞인 물결의 표시를 손가락으로 가리켜요. 책상에는 거치대에 세운 휴대폰과 작은 스피커가 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-06-voice-mark.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-06-voice-mark.png",
+        "viewBox": "0 0 1080 2262",
+        "title": "한눈에 보기: 285건 이번에 새로 정한 정보통신 표준",
+        "desc": "285건 이번에 새로 정한 정보통신 표준. 한국정보통신기술협회 · 12월 4일 · 제110차 정보통신표준총회. AI 목소리 시험은 이렇게: AI 목소리에 숨긴 표시를 준비해요, 소리를 흐리게 하거나 소음을 섞어요, 그래도 표시를 찾는지 봐요. 함께 정한 생활 기준: 시각장애인 길 안내와 대중교통, 수어 아바타 통역, 건물 안 불이 났을 때 대피 길. 알아 두세요: 기준이 생겼다고 바로 새 서비스가 나오는 건 아니에요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "285건",
+          "what": {
+            "text": "이번에 새로 정한 정보통신 표준",
+            "phrases": [
+              "이번에 새로 정한",
+              "정보통신 표준"
+            ]
+          },
+          "source": "한국정보통신기술협회 · 12월 4일 · 제110차 정보통신표준총회"
+        },
+        "blocks": [
+          {
+            "head": "AI 목소리 시험은 이렇게",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "AI 목소리에 숨긴 표시를 준비해요",
+                "phrases": [
+                  "AI 목소리에 숨긴",
+                  "표시를 준비해요"
+                ]
+              },
+              {
+                "text": "소리를 흐리게 하거나 소음을 섞어요",
+                "phrases": [
+                  "소리를 흐리게 하거나",
+                  "소음을 섞어요"
+                ]
+              },
+              {
+                "text": "그래도 표시를 찾는지 봐요",
+                "phrases": [
+                  "그래도 표시를",
+                  "찾는지 봐요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "함께 정한 생활 기준",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "시각장애인 길 안내와 대중교통",
+                "phrases": [
+                  "시각장애인",
+                  "길 안내와 대중교통"
+                ]
+              },
+              {
+                "text": "수어 아바타 통역",
+                "phrases": [
+                  "수어 아바타",
+                  "통역"
+                ]
+              },
+              {
+                "text": "건물 안 불이 났을 때 대피 길",
+                "phrases": [
+                  "건물 안",
+                  "불이 났을 때 대피 길"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "기준이 생겼다고 바로 새 서비스가 나오는 건 아니에요.",
+                "phrases": [
+                  "기준이 생겼다고",
+                  "바로 새 서비스가",
+                  "나오는 건 아니에요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "한국정보통신기술협회가 12월 4일 정보통신표준총회를 열고 표준 285건을 정했어요. 표준은 여러 회사가 같은 방식으로 만들고 견줄 수 있게 정한 약속이에요. 그중 눈에 띄는 것은 AI가 만든 목소리를 가려내는 기술을 시험하는 기준이에요.",
+            "nobreak": [
+              "12월 4일",
+              "285건"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "AI 성우나 목소리 만들기 서비스는 만든 목소리에 사람 귀엔 안 들리는 표시를 숨겨 둘 수 있어요. 이 표시를 워터마크라고 해요. 통신사의 보이스피싱 알림 같은 서비스는 이 표시를 찾아 AI 목소리인지 가려요. 그런데 전화 소리는 흐려지거나 주변 소음이 섞이기 쉬워요. 새 기준은 이런 때에도 표시를 잘 찾는지 같은 조건에서 시험하게 해요. 그래야 어느 기술이 믿을 만한지 견줄 수 있어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "가족 목소리를 흉내 낸 AI 보이스피싱을 걸러 내는 기술이 더 믿을 만해질 수 있어요. 다만 기준이 정해졌다고 바로 새 서비스가 생기는 것은 아니에요. 표시를 숨기지 않은 AI 목소리는 이 방법으로 가려낼 수 없어요. 그러니 돈 이야기가 나오는 전화는 일단 끊고, 저장해 둔 번호로 다시 걸어 확인하세요. 이번에는 시각장애인 길 안내, 수어 아바타 통역, 건물 안 화재 대피 길을 위한 기준도 함께 정해졌어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "date": "12월 5일",
+          "url": "https://zdnet.co.kr/view/?no=20261205122654"
+        },
+        {
+          "name": "아이티데일리",
+          "date": "12월 4일",
+          "url": "https://www.itdaily.kr/news/articleView.html?idxno=243471"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202749_f9b425dc-9705-40c1-811f-f2029a589c76.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261205_202749_f9b425dc-9705-40c1-811f-f2029a589c76.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "구독료",
+      "meaning": {
+        "text": "서비스를 계속 쓰려고 다달이 내는 돈",
+        "phrases": [
+          "서비스를 계속 쓰려고",
+          "다달이 내는 돈"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "AI 챗봇",
+      "meaning": {
+        "text": "글이나 말로 사람과 대화하는 AI",
+        "phrases": [
+          "글이나 말로",
+          "사람과 대화하는 AI"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "표준",
+      "meaning": {
+        "text": "여러 회사가 같은 방식으로 만들도록 정한 약속",
+        "phrases": [
+          "여러 회사가 같은 방식으로",
+          "만들도록 정한 약속"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "워터마크",
+      "meaning": {
+        "text": "만든 곳을 알 수 있게 몰래 넣어 두는 표시",
+        "phrases": [
+          "만든 곳을 알 수 있게",
+          "몰래 넣어 두는 표시"
+        ]
+      },
+      "color": "blue"
+    }
+  ]
+}
