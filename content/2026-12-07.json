@@ -1,0 +1,591 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "weekday": "월",
+  "url": "https://aigo.artricx.com/posts/2026-12-07.html",
+  "minutes": 5,
+  "title": {
+    "text": "대피 문자 미리 읽는 AI, AI 판별 프로그램의 실수, 엣시 판매자들의 반발",
+    "phrases": [
+      "대피 문자",
+      "미리 읽는 AI,",
+      "AI 판별 프로그램의",
+      "실수,",
+      "엣시 판매자들의",
+      "반발"
+    ]
+  },
+  "share": {
+    "title": "대피 문자, AI 가상 주민이 먼저 읽어 봐요 외 2건 · 아이고 12월 7일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 7일 월요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-07.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "evac-text",
+      "tag": "안전",
+      "color": "blue",
+      "label": "대피 문자 AI"
+    },
+    {
+      "anchor": "ai-detector",
+      "tag": "학교",
+      "color": "green",
+      "label": "AI 판별 실수"
+    },
+    {
+      "anchor": "etsy-ai",
+      "tag": "일",
+      "color": "pink",
+      "label": "엣시 약관"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "evac-text",
+      "url": "https://aigo.artricx.com/posts/2026-12-07.html#evac-text",
+      "tag": "안전",
+      "color": "blue",
+      "title": {
+        "text": "대피 문자, AI 가상 주민이 먼저 읽어 봐요",
+        "phrases": [
+          "대피 문자,",
+          "AI 가상 주민이",
+          "먼저 읽어 봐요"
+        ]
+      },
+      "dek": {
+        "text": "정부의 재난안전 AI 대회에서 대상을 받았어요.",
+        "phrases": [
+          "정부의 재난안전 AI 대회에서",
+          "대상을 받았어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200228_933f532a-baa3-4cb0-b52f-48d141d9a394.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200228_933f532a-baa3-4cb0-b52f-48d141d9a394.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 재난 상황실에서 안경을 쓰고 하늘색 셔츠에 남색 조끼를 입은 회색 머리 남성을 어깨 너머로 그린 그림. 남성은 대피 문자 초안이 적힌 종이를 들고 턱에 손을 댄 채 걱정스럽게 큰 화면을 봐요. 화면 지도에는 노란 점선 동그라미 안의 작은 주민 표시들이 화살표를 따라 가운데 대피소로 모이는데, 동그라미 밖 가장자리의 주민 셋은 산호색으로 반짝이며 그 자리에 서 있어요. 책상에는 노란 안전모가 놓여 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-07-evac-text.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-07-evac-text.png",
+        "viewBox": "0 0 1080 2127",
+        "title": "한눈에 보기: 77건 재난안전 AI 대회에 들어온 아이디어",
+        "desc": "77건 재난안전 AI 대회에 들어온 아이디어. 행정안전부 · 12월 6일 발표 · 결선 5개 팀. 문자 리허설은 이렇게: 같은 대피 문자를 AI 가상 주민들이 읽어요, 주민마다 대피할지, 어디로 갈지 정해요, 실제 대피 구역과 견줘 빠진 사람을 찾아요. 함께 상을 받았어요: 대피 판단의 근거를 기록하는 AI, 폭설 때 지붕이 무너질 위험 지도. 알아 두세요: 대회에서 나온 생각이라 실제 재난 문자에 언제 쓰일지는 정해지지 않았어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "77건",
+          "what": {
+            "text": "재난안전 AI 대회에 들어온 아이디어",
+            "phrases": [
+              "재난안전 AI 대회에",
+              "들어온 아이디어"
+            ]
+          },
+          "source": "행정안전부 · 12월 6일 발표 · 결선 5개 팀"
+        },
+        "blocks": [
+          {
+            "head": "문자 리허설은 이렇게",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "같은 대피 문자를 AI 가상 주민들이 읽어요",
+                "phrases": [
+                  "같은 대피 문자를",
+                  "AI 가상 주민들이 읽어요"
+                ]
+              },
+              {
+                "text": "주민마다 대피할지, 어디로 갈지 정해요",
+                "phrases": [
+                  "주민마다 대피할지,",
+                  "어디로 갈지 정해요"
+                ]
+              },
+              {
+                "text": "실제 대피 구역과 견줘 빠진 사람을 찾아요",
+                "phrases": [
+                  "실제 대피 구역과 견줘",
+                  "빠진 사람을 찾아요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "함께 상을 받았어요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "대피 판단의 근거를 기록하는 AI",
+                "phrases": [
+                  "대피 판단의 근거를",
+                  "기록하는 AI"
+                ]
+              },
+              {
+                "text": "폭설 때 지붕이 무너질 위험 지도",
+                "phrases": [
+                  "폭설 때 지붕이 무너질",
+                  "위험 지도"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "대회에서 나온 생각이라 실제 재난 문자에 언제 쓰일지는 정해지지 않았어요.",
+                "phrases": [
+                  "대회에서 나온 생각이라",
+                  "실제 재난 문자에 언제 쓰일지는",
+                  "정해지지 않았어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "행정안전부가 12월 6일 재난안전 AI 대회 결과를 알렸어요. 짧은 기간 동안 팀을 이뤄 서비스를 만들어 겨루는 대회로, 이런 대회를 해커톤이라고 해요. 아이디어 77건이 들어왔고, 그중 5개 팀이 결선에 올랐어요. 가장 큰 상인 대상은 '문자 리허설'이라는 서비스가 받았어요.",
+            "nobreak": [
+              "12월 6일",
+              "77건",
+              "5개 팀"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "대피 명령 문자에는 '어디 인근', '어디 일대' 같은 말이 자주 들어가요. 이런 말은 범위가 흐려서, 대피해야 할 사람이 우리 동네는 아니라고 여기고 넘길 수 있어요. 문자 리허설은 같은 문자를 사는 곳이 서로 다른 AI 가상 주민들에게 먼저 읽혀요. 가상 주민마다 대피할지, 어디로 갈지 정하면 실제 대피 구역과 견줘 봐요. 그러면 문자를 보내기 전에 빠질 수 있는 사람을 찾을 수 있어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "앞으로 대피 문자가 더 또렷하게 바뀌는 데 도움이 될 수 있어요. 다만 아직은 대회에서 나온 생각이라, 실제 재난 문자에 언제 쓰일지는 정해지지 않았어요. 함께 상을 받은 서비스 중에는 폭설 때 지붕이 무너질 위험이 큰 곳을 지도에 표시하는 것도 있어요. 대피 문자를 받았는데 우리 동네가 들어가는지 헷갈리면, 시청이나 구청의 안내 방송을 함께 확인하세요. 그래도 모르겠으면 먼저 안전한 곳으로 움직이는 것이 좋아요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "date": "12월 6일",
+          "url": "https://zdnet.co.kr/view/?no=20261206154617"
+        },
+        {
+          "name": "데일리안",
+          "date": "12월 6일",
+          "url": "https://www.dailian.co.kr/news/view/1723631/%EB%88%84%EB%9D%BD%EB%90%9C-%EB%8C%80%ED%94%BC%EC%9E%90-%EC%B0%BE%EA%B3%A0-%EB%8C%80%EC%84%A4-%EB%B6%95%EA%B4%B4%EC%9C%84%ED%97%98-%EC%A7%80-2026"
+        },
+        {
+          "name": "퍼블릭타임스",
+          "date": "12월 6일",
+          "url": "https://www.public25.com/news/articleView.html?idxno=59756"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200751_0fb213c8-83ac-4d8c-ae3b-ae22198f7541.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200751_0fb213c8-83ac-4d8c-ae3b-ae22198f7541.mp3"
+      }
+    },
+    {
+      "anchor": "ai-detector",
+      "url": "https://aigo.artricx.com/posts/2026-12-07.html#ai-detector",
+      "tag": "학교",
+      "color": "green",
+      "title": {
+        "text": "AI가 쓴 글인지 가려내는 프로그램도 틀릴 수 있어요",
+        "phrases": [
+          "AI가 쓴 글인지",
+          "가려내는 프로그램도",
+          "틀릴 수 있어요"
+        ]
+      },
+      "dek": {
+        "text": "만든 회사 대표가 너무 믿지 말라고 알렸어요.",
+        "phrases": [
+          "만든 회사 대표가",
+          "너무 믿지 말라고",
+          "알렸어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_3bc23595-2982-42d7-8727-d1f59ad82013.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_3bc23595-2982-42d7-8727-d1f59ad82013.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 교실 책상에서 크림색 스웨터에 파란 목도리를 두른 단발머리 선생님을 어깨 너머로 그린 그림. 선생님은 턱에 손을 대고 한쪽 눈썹을 올린 채 노트북 화면을 봐요. 화면에는 초록과 노랑과 산호색으로 나뉜 반달 모양 눈금판이 있고, 바늘이 가운데에서 흔들려요. 선생님은 다른 손에 지우고 줄 그은 손글씨 초안이 가득한 학생 공책을 들고 화면과 견줘 봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-07-ai-detector.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-07-ai-detector.png",
+        "viewBox": "0 0 1080 2145",
+        "title": "한눈에 보기: 약 65% 사람과 AI가 섞어 쓴 글을 섞였다고 맞힌 비율",
+        "desc": "약 65% 사람과 AI가 섞어 쓴 글을 섞였다고 맞힌 비율. 팽그램 · 회사 자체 시험 · 12월 6일 보도. 1만 건에 1건 사람이 혼자 쓴 글을 AI 글로 잘못 보는 정도. 섞어 쓴 글을 이렇게 봤어요: 섞였다고 맞힘 65%, 사람이 썼다고 봄 28%, AI가 썼다고 봄 7%. 사람과 AI가 함께 쓴 글의 판정 결과예요. 단위는 %, 어림값이에요. 알아 두세요: 판별 점수 하나만 보고 누가 AI를 썼다고 단정하면 안 돼요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "약 65%",
+          "what": {
+            "text": "사람과 AI가 섞어 쓴 글을 섞였다고 맞힌 비율",
+            "phrases": [
+              "사람과 AI가 섞어 쓴 글을",
+              "섞였다고 맞힌 비율"
+            ]
+          },
+          "source": "팽그램 · 회사 자체 시험 · 12월 6일 보도"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "1만 건에 1건",
+            "text": {
+              "text": "사람이 혼자 쓴 글을 AI 글로 잘못 보는 정도",
+              "phrases": [
+                "사람이 혼자 쓴 글을",
+                "AI 글로 잘못 보는 정도"
+              ]
+            }
+          },
+          {
+            "head": "섞어 쓴 글을 이렇게 봤어요",
+            "head_style": "",
+            "type": "bars",
+            "items": [
+              {
+                "label": "섞였다고 맞힘",
+                "value": "65%",
+                "ratio": 1.0,
+                "main": true
+              },
+              {
+                "label": "사람이 썼다고 봄",
+                "value": "28%",
+                "ratio": 0.43,
+                "main": false
+              },
+              {
+                "label": "AI가 썼다고 봄",
+                "value": "7%",
+                "ratio": 0.11,
+                "main": false
+              }
+            ],
+            "note": "사람과 AI가 함께 쓴 글의 판정 결과예요. 단위는 %, 어림값이에요."
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "판별 점수 하나만 보고 누가 AI를 썼다고 단정하면 안 돼요.",
+                "phrases": [
+                  "판별 점수 하나만 보고",
+                  "누가 AI를 썼다고",
+                  "단정하면 안 돼요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "팽그램은 글을 AI가 썼는지 가려내는 프로그램을 만드는 미국 회사예요. 12월 6일 보도에 따르면, 이 회사 대표가 누리소통망에 글을 올렸어요. 많은 사람이 이 프로그램이 늘 맞는다고 믿지만 그렇지 않다는 내용이에요. 특히 사람이 쓰고 AI가 고친 글처럼 둘이 섞인 글은 가려내기 어렵다고 밝혔어요.",
+            "nobreak": [
+              "12월 6일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "회사가 스스로 시험해 보니, 사람과 AI가 섞어 쓴 글 가운데 섞였다고 맞힌 것은 약 65%였어요. 약 28%는 사람이 다 썼다고, 약 7%는 AI가 다 썼다고 잘못 봤어요. 사람이 혼자 쓴 글을 AI 글로 잘못 보는 일은 1만 건에 1건쯤으로 드물다고 해요. 그런데 판별 결과만 보고 남을 탓하거나 망신을 주는 일이 생기자, 대표가 직접 조심하라고 알린 거예요.",
+            "nobreak": [
+              "65%",
+              "28%",
+              "7%",
+              "1만 건에 1건"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "학교와 회사 가운데도 이런 판별 프로그램을 쓰는 곳이 있어요. 판별 점수 하나만 보고 누가 AI를 썼다고 단정하면 안 돼요. 숙제나 보고서를 쓸 때 초안과 메모를 남겨 두면, 내가 직접 썼다는 것을 보여 주기 쉬워요. AI의 도움을 받았다면 어디에 도움을 받았는지 솔직하게 밝히는 것이 가장 좋아요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "더 디코더",
+          "date": "12월 6일",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        },
+        {
+          "name": "테크크런치",
+          "date": "12월 6일",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "name": "테크크런치",
+          "date": "7월 29일, 회사 소개",
+          "url": "https://techcrunch.com/?p=3147680"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200748_efd9a8ff-ee07-4940-aab6-9b50f2cb6dd1.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200748_efd9a8ff-ee07-4940-aab6-9b50f2cb6dd1.mp3"
+      }
+    },
+    {
+      "anchor": "etsy-ai",
+      "url": "https://aigo.artricx.com/posts/2026-12-07.html#etsy-ai",
+      "tag": "일",
+      "color": "pink",
+      "title": {
+        "text": "내 작품을 AI 학습에 쓴다는 약관, 엣시 판매자들이 가게를 닫아요",
+        "phrases": [
+          "내 작품을",
+          "AI 학습에 쓴다는 약관,",
+          "엣시 판매자들이",
+          "가게를 닫아요"
+        ]
+      },
+      "dek": {
+        "text": "새 약관은 12월 16일부터 적용돼요.",
+        "phrases": [
+          "새 약관은",
+          "12월 16일부터",
+          "적용돼요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_74a950e8-af7f-4856-9e1c-918a5f2231fd.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_74a950e8-af7f-4856-9e1c-918a5f2231fd.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 작업실에서 주황 스웨터를 입고 둥근 안경을 쓴 남성을 어깨 너머로 그린 그림. 남성은 직접 그린 파랑새 엽서를 가슴에 꼭 안은 채 얼굴을 찡그리고 노트북 화면을 들여다봐요. 화면에는 깨알 같은 약관 글줄이 길게 이어지고 한 부분에 노란 표시가 칠해져 있어요. 벽에는 새와 꽃을 그린 엽서들이 붙어 있고, 책상에는 털실 뭉치와 뜨개질감, 찻잔이 놓여 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-07-etsy-ai.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-07-etsy-ai.png",
+        "viewBox": "0 0 1080 2541",
+        "title": "한눈에 보기: 12월 16일 판매자의 글과 사진을 AI 학습에 쓰는 약관이 적용되는 날",
+        "desc": "12월 16일 판매자의 글과 사진을 AI 학습에 쓰는 약관이 적용되는 날. 엣시 · 11월 발표 · 미국 장터 약관. 580만 명 엣시에서 물건을 파는 판매자 (올해 3분기). 새 약관에 들어간 것: 판매자의 글과 사진으로 AI를 만들고 가르쳐요, 협력하는 다른 회사도 쓸 수 있어요, 판매자에게 따로 돈을 주지 않아요. 엣시의 약속: 판매자를 대신할 AI에는 쓰지 않아요, 물건을 베끼는 데 쓰지 않아요, 작품의 주인은 그대로 판매자예요. 알아 두세요: 온라인 장터에 올린 사진과 글이 어디에 쓰이는지 약관을 한번 살펴보세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "12월 16일",
+          "what": {
+            "text": "판매자의 글과 사진을 AI 학습에 쓰는 약관이 적용되는 날",
+            "phrases": [
+              "판매자의 글과 사진을",
+              "AI 학습에 쓰는 약관이",
+              "적용되는 날"
+            ]
+          },
+          "source": "엣시 · 11월 발표 · 미국 장터 약관"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "580만 명",
+            "text": {
+              "text": "엣시에서 물건을 파는 판매자 (올해 3분기)",
+              "phrases": [
+                "엣시에서 물건을 파는",
+                "판매자 (올해 3분기)"
+              ]
+            }
+          },
+          {
+            "head": "새 약관에 들어간 것",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "판매자의 글과 사진으로 AI를 만들고 가르쳐요",
+                "phrases": [
+                  "판매자의 글과 사진으로",
+                  "AI를 만들고 가르쳐요"
+                ]
+              },
+              {
+                "text": "협력하는 다른 회사도 쓸 수 있어요",
+                "phrases": [
+                  "협력하는 다른 회사도",
+                  "쓸 수 있어요"
+                ]
+              },
+              {
+                "text": "판매자에게 따로 돈을 주지 않아요",
+                "phrases": [
+                  "판매자에게",
+                  "따로 돈을 주지 않아요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "엣시의 약속",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "판매자를 대신할 AI에는 쓰지 않아요",
+                "phrases": [
+                  "판매자를 대신할 AI에는",
+                  "쓰지 않아요"
+                ]
+              },
+              {
+                "text": "물건을 베끼는 데 쓰지 않아요",
+                "phrases": [
+                  "물건을 베끼는 데",
+                  "쓰지 않아요"
+                ]
+              },
+              {
+                "text": "작품의 주인은 그대로 판매자예요",
+                "phrases": [
+                  "작품의 주인은",
+                  "그대로 판매자예요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "온라인 장터에 올린 사진과 글이 어디에 쓰이는지 약관을 한번 살펴보세요.",
+                "phrases": [
+                  "온라인 장터에 올린 사진과 글이",
+                  "어디에 쓰이는지",
+                  "약관을 한번 살펴보세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "엣시는 손으로 만든 물건을 사고파는 세계적인 온라인 장터예요. 엣시는 11월에 새 약관을 내놓았어요. 약관은 서비스를 쓸 때 지켜야 할 약속을 적은 글이에요. 새 약관에는 판매자가 올린 글과 사진을 AI를 만들고 가르치는 데 쓸 수 있다는 내용이 들어 있어요. 영국 신문 가디언은 12월 6일, 이 약관에 반대해 가게를 닫는 판매자들이 나오고 있다고 전했어요.",
+            "nobreak": [
+              "11월",
+              "12월 6일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "판매자들은 자기 작품이 AI 학습에 쓰이면, AI가 비슷한 물건을 흉내 내 만들 수 있다고 걱정해요. 약관에는 협력하는 다른 회사도 쓸 수 있고, 판매자에게 따로 돈을 주지 않는다는 내용도 있어요. 엣시는 판매자를 대신하거나 물건을 베끼는 AI에는 쓰지 않겠다고 밝혔어요. 광고, 판매를 돕는 도구, 사기 찾기, 검색을 더 낫게 하는 데 쓴다고 설명했어요. 그래도 한 해 중 가장 많이 팔리는 연말에 가게를 닫는 판매자가 생길 만큼 반발이 커요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "손으로 만든 물건을 온라인에서 파는 분이라면, 내가 올린 사진과 글을 장터가 어디에 쓰는지 약관을 한번 살펴보세요. 일부 판매자는 자기 누리집이나 다른 장터로 옮기고 있어요. 엣시에서 물건을 사는 분이라면, 즐겨 찾던 가게가 문을 닫았을 수 있어요. 국내 온라인 장터들의 약관이 어떤지는 이번 소식에서 알려진 것이 없어요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "가디언",
+          "date": "12월 6일",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        },
+        {
+          "name": "브릿브리프",
+          "date": "12월 6일",
+          "url": "https://britbrief.co.uk/business/smes/etsy-sellers-close-shops-over-ai-policy-before-christmas.html"
+        },
+        {
+          "name": "아티버스",
+          "date": "12월 6일",
+          "url": "https://www.artiverse.ca/etsy-sellers-shut-their-shops-as-ai-terms-spark-christmas-backlash/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200748_50c0c019-c18d-497f-8e61-b808a1b0f810.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200748_50c0c019-c18d-497f-8e61-b808a1b0f810.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "해커톤",
+      "meaning": {
+        "text": "짧은 기간 팀을 이뤄 서비스를 만들어 겨루는 대회",
+        "phrases": [
+          "짧은 기간 팀을 이뤄",
+          "서비스를 만들어 겨루는 대회"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "가상 주민",
+      "meaning": {
+        "text": "컴퓨터 안에서 사람처럼 판단하게 만든 AI",
+        "phrases": [
+          "컴퓨터 안에서",
+          "사람처럼 판단하게 만든 AI"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "판별",
+      "meaning": {
+        "text": "무엇이 맞는지 가려서 판단하는 것",
+        "phrases": [
+          "무엇이 맞는지",
+          "가려서 판단하는 것"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "약관",
+      "meaning": {
+        "text": "서비스를 쓸 때 지킬 약속을 적어 둔 글",
+        "phrases": [
+          "서비스를 쓸 때 지킬 약속을",
+          "적어 둔 글"
+        ]
+      },
+      "color": "pink"
+    }
+  ]
+}

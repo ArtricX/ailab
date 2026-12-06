@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-07",
+      "title": "대피 문자 미리 읽는 AI, AI 판별 프로그램의 실수, 엣시 판매자들의 반발",
+      "file": "content/2026-12-07.json",
+      "stories": [
+        {
+          "anchor": "evac-text",
+          "tag": "안전",
+          "color": "blue",
+          "title": "대피 문자, AI 가상 주민이 먼저 읽어 봐요"
+        },
+        {
+          "anchor": "ai-detector",
+          "tag": "학교",
+          "color": "green",
+          "title": "AI가 쓴 글인지 가려내는 프로그램도 틀릴 수 있어요"
+        },
+        {
+          "anchor": "etsy-ai",
+          "tag": "일",
+          "color": "pink",
+          "title": "내 작품을 AI 학습에 쓴다는 약관, 엣시 판매자들이 가게를 닫아요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "title": "AI 노래와 구독료, AI 장난감 판매 금지, 가짜 목소리 가려내기",
       "file": "content/2026-12-06.json",

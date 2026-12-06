@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "대피 문자|미리 읽는 AI,|AI 판별 프로그램의|실수,|엣시 판매자들의|반발",
+    "summary": "AI 가상 주민이|대피 문자를 먼저 읽어 보는 서비스가|재난안전 AI 대회에서|대상을 받았어요.|AI가 쓴 글을 가려내는 프로그램도|틀릴 수 있다는 알림이 나왔고,|엣시 판매자들은|AI 학습 약관에 반대해|가게를 닫고 있어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "evac-text",
+        "title": "대피 문자,|AI 가상 주민이|먼저 읽어 봐요",
+        "dek": "정부의 재난안전 AI 대회에서|대상을 받았어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200228_933f532a-baa3-4cb0-b52f-48d141d9a394.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200228_933f532a-baa3-4cb0-b52f-48d141d9a394_min.webp"
+      },
+      {
+        "tag": "학교",
+        "color": "green",
+        "anchor": "ai-detector",
+        "title": "AI가 쓴 글인지|가려내는 프로그램도|틀릴 수 있어요",
+        "dek": "만든 회사 대표가|너무 믿지 말라고|알렸어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_3bc23595-2982-42d7-8727-d1f59ad82013.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_3bc23595-2982-42d7-8727-d1f59ad82013_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "pink",
+        "anchor": "etsy-ai",
+        "title": "내 작품을|AI 학습에 쓴다는 약관,|엣시 판매자들이|가게를 닫아요",
+        "dek": "새 약관은|12월 16일부터|적용돼요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_74a950e8-af7f-4856-9e1c-918a5f2231fd.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261206_200229_74a950e8-af7f-4856-9e1c-918a5f2231fd_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "해커톤",
+        "meaning": "짧은 기간 팀을 이뤄|서비스를 만들어 겨루는 대회"
+      },
+      {
+        "word": "가상 주민",
+        "meaning": "컴퓨터 안에서|사람처럼 판단하게 만든 AI"
+      },
+      {
+        "word": "판별",
+        "meaning": "무엇이 맞는지|가려서 판단하는 것"
+      },
+      {
+        "word": "약관",
+        "meaning": "서비스를 쓸 때 지킬 약속을|적어 둔 글"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "AI 노래와|구독료,|AI 장난감|판매 금지,|가짜 목소리|가려내기",
     "summary": "유튜브가|AI로만 만든 노래를|구독료 몫에서 뺐어요.|이베이는|AI와 말하는 아이 장난감을|팔지 못하게 했고,|AI 가짜 목소리를 가려내는 기술을|같은 잣대로 시험하는|기준도 생겼어요.",
