@@ -36,22 +36,38 @@
    - 모델과 설정(고정): `gpt_image_2_5`, `quality: high`, `resolution: 2k`, `aspect_ratio: 4:3`(기본값이 low·1k라 꼭 적어요). 장당 약 2.75크레딧, 하루 약 16.5크레딧.
    - **참고 그림 2장(고정)**: 요청마다 `medias`에 `{"role": "image_references", "value": <job id>}` 두 개를 넣습니다. 공통 `bc17be8d-9cd5-48d9-9d90-d35187cf1350` + 실내·생활 장면이면 `8b23404b-3c13-42fa-bee9-f02f7f04305f`, 그 밖이면 `99f4f530-e6e6-417e-b5ef-bab1def12dcb`.
    - **그림체(고정)**: 친근하고 세련된 색연필 손그림. 연필 결이 보이는 질감, 깨끗한 검은 연필 윤곽선, 단순한 둥근 얼굴과 점 눈. 그날 소식 색을 넓은 배경 면(실내면 벽)으로 쓰고 코발트 파랑·노랑·코랄·크림을 포인트로 씁니다(green #2E9E62 · blue #2348D6 · yellow #F6C93B · pink #F29AA6).
-   - **주인공**: 40~60대 한국인, 옛날 세대 느낌이 아닌 단정하고 세련된 옷차림, 허리 위로 크게. 브랜드 마스코트·까치는 넣지 않습니다. 예전의 '동그란 사람과 작은 흰 로봇' 고정 등장인물은 쓰지 않아요.
+   - **주인공**: 40~60대 한국인, 옛날 세대 느낌이 아닌 단정하고 세련된 옷차림. 크기와 위치는 아래 '구도 돌려 쓰기'에서 정한 구도를 따릅니다. 브랜드 마스코트·까치는 넣지 않습니다. 예전의 '동그란 사람과 작은 흰 로봇' 고정 등장인물은 쓰지 않아요.
    - **연출**: 소식의 핵심을 한 문장으로 줄여 '상황' 하나로 보여 줍니다(사물만 늘어놓지 않기). 독자가 AI 덕을 보는 생활 장면으로(AI와 겨루거나 지는 구도 ✕). 공감 웃음 포인트 하나(과장·반전·대비·시큰둥한 반응). 화면 속 기능이면 화면으로, AI가 사람처럼 움직이면 로봇으로(사람과 같은 색연필 선·크기, 반질반질한 3D 금지), 결과만으로 충분하면 사람만. 회사 힌트는 옷·소품 색 하나로만. 소식의 '단, ~해요'도 되도록 소품으로(예: AI 화면은 실제와 다를 수 있음 → 진짜 작은 키위와 비교). 제목 없이 3초 안에 무슨 소식인지 짐작되면 통과.
    - **표정과 소품은 현실적으로 (2026-12-01, 운영자 지적)**: 인물 표정은 소식 분위기에 맞춥니다. 산불·재난·사기·위험 소식이면 걱정하거나 긴장한 얼굴로 그리고, 평화로운 미소는 쓰지 않아요. 이런 소식에는 웃음 포인트를 억지로 넣지 않습니다. 웃음 포인트를 넣는 소식이라도 실제 생활에서 볼 법한 장면 안에서만 만들어요. 과일 바구니에 올린 휴대폰처럼 있을 법하지 않은 소품 배치·이상한 설정은 쓰지 않습니다. 고르기 전 확인 항목에 '표정이 소식과 맞는지', '어색한 설정이 없는지'도 넣어요.
-   - **화면 방향(2026-11-25, 여러 번 지적된 문제)**: 휴대폰·태블릿·모니터 화면은 반드시 그 기기를 보는 사람 쪽을 향해야 해요. 사람이 기기를 보는데 화면이 독자 쪽을 향하면(= 사람에게는 뒷면) 탈락이에요. 화면 내용을 보여 주려면 **어깨 너머 시점**(사람 등 뒤에서 화면을 함께 보는 구도)으로 쓰고, 프롬프트에 'the screen faces her face … we look over her shoulder', 'The back of the device faces away from the viewer'처럼 적어요. 옆모습 시점은 화면이 독자 쪽으로 돌아가기 쉬우니 피해요. 통화하듯 귀에 댄 휴대폰에는 화면 그림을 넣지 않아요.
+   - **화면 방향(2026-11-25, 여러 번 지적된 문제)**: 휴대폰·태블릿·모니터 화면은 반드시 그 기기를 보는 사람 쪽을 향해야 해요. 사람이 기기를 보는데 화면이 독자 쪽을 향하면(= 사람에게는 뒷면) 탈락이에요. 화면 내용을 꼭 보여 줘야 할 때만 **어깨 너머 시점**(사람 등 뒤에서 화면을 함께 보는 구도)을 쓰고(하루 한 장까지, 아래 '구도 돌려 쓰기'), 프롬프트에 'the screen faces her face … we look over her shoulder', 'The back of the device faces away from the viewer'처럼 적어요. 옆모습 시점은 화면이 독자 쪽으로 돌아가기 쉬우니 피해요. 통화하듯 귀에 댄 휴대폰에는 화면 그림을 넣지 않아요.
+   - **구도 돌려 쓰기 (2026-12-07, 운영자 지적)**: 그림이 매번 '왼쪽에 등 돌린 사람 + 오른쪽 화면·사물' 구도로 굳어 지루해졌어요. 그림체는 고정, **구도는 날마다 달라야** 합니다.
+     - 구도 목록(코드):
+       - `정면` 사람이 화면 가운데에서 독자를 보고, 반응·표정이 주인공 (기기는 들지 않거나 뒷면만 보임)
+       - `둘이서` 두 사람(부부·부모와 자식·이웃·손님과 점원)이 마주 보거나 나란히, 둘 사이에 소식의 사물
+       - `여럿` 세 명 이상(가족·교실·동네 사람들)이 한 장면에서 각자 다르게 반응
+       - `넓게` 거리·매장·마을·사무실 같은 공간이 주인공, 사람은 작게(화면의 1/4 이하) 여러 곳에
+       - `위에서` 위에서 내려다본 탁자·바닥(손과 물건이 놓인 모습, 정리·비교·차례)
+       - `손 가까이` 손과 사물만 크게(얼굴 없음 또는 화면 밖), 결정적 순간 하나
+       - `오른쪽` 사람이 오른쪽, 사물·상황이 왼쪽 (거울 배치)
+       - `기기 너머` 기기 뒤쪽에서 사람 얼굴을 봄(기기 뒷면이 독자 쪽, 화면 빛이 얼굴에 비침) — 화면 내용 대신 표정으로 보여 줘요
+       - `어깨 너머` 사람 등 뒤에서 화면을 함께 봄(지금까지 쓰던 구도) — 화면 내용이 꼭 필요할 때만
+     - 규칙: 하루 세 그림은 **서로 다른 구도 세 가지**. `어깨 너머`와 '왼쪽에 사람, 오른쪽에 사물' 배치는 **하루 한 장까지**. **어제 쓴 구도는 오늘 되도록 쓰지 않습니다**. 소식마다 2장 만들 때 두 장을 서로 다른 구도로 보내 고를 폭을 넓혀도 좋아요.
+     - 고르기 전에 `logs/illust-compositions.md`에서 지난 사흘 구도를 보고 정하고, 고른 뒤 오늘 줄을 맨 위에 더합니다(날짜 · 앵커 · 구도 코드 · 한 줄 장면). PR 설명 점검 결과에도 소식마다 구도 코드를 적어요.
+     - 참고 그림은 **그림체(선·질감·색)만** 따라 하게 합니다. 참고 그림의 구도·시점·인물 위치를 따라 하지 않도록 프롬프트에 `COMPOSITION:` 줄과 참고 그림 문장을 꼭 넣어요.
+     - 확인 항목에 '오늘 세 그림의 구도가 서로 다른지', '구도 코드대로 그려졌는지'를 더합니다. 구도대로 안 나온 그림은 탈락이에요.
    - **프롬프트 뼈대(고정)**:
      ```
-     Colored-pencil hand-drawn editorial illustration in exactly the same style as the reference images: visible pencil grain on paper, matte crayon-like fill, clean black pencil outlines of even weight, simple rounded faces with small black dot eyes, flat bold color fields, limited palette.
+     Colored-pencil hand-drawn editorial illustration in exactly the same drawing style as the reference images (copy ONLY their line, texture and color; do NOT copy their composition, camera angle or character placement): visible pencil grain on paper, matte crayon-like fill, clean black pencil outlines of even weight, simple rounded faces with small black dot eyes, flat bold color fields, limited palette.
      Palette: <소식 색 이름> wall/background (<HEX>), cobalt blue, warm yellow, coral red, cream.
 
-     SCENE: <장소>. <주인공: Korean person in their 40s-60s, neat modern clothes, position, large from the waist up>. <행동과 표정>. <소품>.
+     COMPOSITION: <구도 코드를 영어로 구체적으로. 예: front view, the person faces the viewer in the center, large from the chest up / two people facing each other across a table / wide shot, a busy street, people small / top-down view of a table, only hands and objects / close-up of hands only / the person on the RIGHT side, the situation on the LEFT / seen from behind the device, its back faces the viewer, screen light on her face>.
+     SCENE: <장소>. <주인공: Korean person in their 40s-60s, neat modern clothes, position as in COMPOSITION>. <행동과 표정>. <소품>.
      Humor: <웃음 포인트 한 줄>.
 
-     Rules: 4:3 landscape, characters large, uncluttered. Any phone, tablet or monitor screen must face the person using it, never the viewer from behind the device; the user sees the screen side, the device back faces away from the user. Correct natural anatomy: exactly five fingers on each hand, natural joints, no extra limbs or hands, objects with correct shapes. No text, letters, numbers or logos anywhere.
+     Rules: 4:3 landscape, follow the COMPOSITION exactly, uncluttered. Any phone, tablet or monitor screen must face the person using it, never the viewer from behind the device; the user sees the screen side, the device back faces away from the user. Correct natural anatomy: exactly five fingers on each hand, natural joints, no extra limbs or hands, objects with correct shapes. No text, letters, numbers or logos anywhere.
      ```
    - 특정 작가의 이름이나 캐릭터를 프롬프트에 넣지 않습니다. 실제 인물·실제 로고·글자·회사 캐릭터·실제 작품은 넣지 않습니다(그림 안 글자는 깨져요. 달력은 빈 칸 + 동그라미 하나).
-   - **고르기 전에 직접 확인**: 두 장을 모두 열어 손가락 다섯 개·팔다리 개수·관절, 사물 모양, 화면 방향(기기 화면이 보는 사람 쪽인지), 글자·숫자·로고, 그림체 이탈(3D·사진풍), 인물 나이를 봅니다. 통과한 것 중 3초 테스트가 더 잘 되는 1장을 고르고, 둘 다 탈락이면 그 소식만 장면을 새로 써서 한 번 더 2장 만듭니다(그래도 안 되면 덜 나쁜 것을 쓰고 PR 설명에 적어요). 결함 있는 그림을 참고 그림으로 넣어 고치지 않습니다.
+   - **고르기 전에 직접 확인**: 두 장을 모두 열어 손가락 다섯 개·팔다리 개수·관절, 사물 모양, 화면 방향(기기 화면이 보는 사람 쪽인지), 구도(정한 구도대로인지, 세 그림이 서로 다른지), 글자·숫자·로고, 그림체 이탈(3D·사진풍), 인물 나이를 봅니다. 통과한 것 중 3초 테스트가 더 잘 되는 1장을 고르고, 둘 다 탈락이면 그 소식만 장면을 새로 써서 한 번 더 2장 만듭니다(그래도 안 되면 덜 나쁜 것을 쓰고 PR 설명에 적어요). 결함 있는 그림을 참고 그림으로 넣어 고치지 않습니다.
    - 고른 결과의 원본 주소(`.png`)를 글 페이지의 `story-art` 이미지와 `posts.json`의 `illust`에, `_min.webp` 주소를 `thumb`에 넣습니다. 저장소에 올라가면 GitHub Actions(`fetch-images.yml`)가 그림을 `assets/img/`에 저장하고 주소를 바꿉니다. 이미지 설명(alt)은 장면을 한국어로 적습니다. PR 설명 점검 결과에 소식마다 고른 그림과 고른 까닭을 한 줄씩 적어요.
    - 크레딧이 부족하거나 생성이 실패하면 올리지 말고 PR 설명에 그 사실을 적습니다.
    **인포그래픽 = '한눈에 보기' 카드** (2026-11-18부터. 피그마 '아이고 시안' ⑤ 인포그래픽 v2): 소식마다 `aside.glance` 카드 하나를 `story-top` 다음, `story-body` 앞에 둡니다(예전 `figure.figure` 자리). SVG로 그리지 않습니다. 틀로 삼은 글에 SVG 인포그래픽이 있어도 따라 그리지 않고, 예약 작업 지시문의 '인라인 SVG 인포그래픽을 그린다'도 2026-11-18부터는 이 카드를 만든다는 뜻이에요.
