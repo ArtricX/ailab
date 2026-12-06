@@ -393,6 +393,21 @@ function phrases_(obj, sep) {
   return list.map(function (p) { return '<span style="display:inline-block;max-width:100%;">' + esc_(p) + '</span>'; }).join(sep || ' ');
 }
 
+/**
+ * 큰 제목: 쉼표(,)로 끝나는 구절에서만 줄을 바꿔 소식 하나가 한 덩어리로 읽혀요.
+ * 덩어리 안에서는 구절이 이어 흐르다가, 폭이 모자랄 때만 구절 사이에서 줄이 바뀌어요.
+ */
+function headline_(obj) {
+  var list = (obj && obj.phrases && obj.phrases.length) ? obj.phrases : [obj && obj.text || ''];
+  var lines = [], cur = [];
+  list.forEach(function (p) {
+    cur.push(p);
+    if (/[,，]\s*$/.test(p)) { lines.push(cur); cur = []; }
+  });
+  if (cur.length) lines.push(cur);
+  return lines.map(function (l) { return phrases_({ phrases: l }); }).join('<br>');
+}
+
 /** 본문: 숫자·단위 묶음(nobreak)이 두 줄로 갈라지지 않게 해요 */
 function bodyText_(obj) {
   var html = esc_(obj && obj.text || '');
@@ -452,10 +467,10 @@ function buildMail_(post, opts) {
   if (opts.noticeHtml) { gap(20); row(opts.noticeHtml); }
   gap(32, 'g32');
 
-  // 날짜 → 큰 제목(구절마다 줄 바꿈) → 인사
+  // 날짜 → 큰 제목(소식마다 줄 바꿈) → 인사
   row('<div style="font-size:15px;line-height:20px;color:' + SUB + ';">' + esc_(dateShort) + ' 아침 · 읽는 데 약 ' + minutes + '분</div>');
   gap(12);
-  row('<div class="h1" style="font-size:34px;line-height:1.28;font-weight:800;letter-spacing:-0.5px;color:' + INK + ';">' + phrases_(post.title, '<br>') + '</div>');
+  row('<div class="h1" style="font-size:34px;line-height:1.28;font-weight:800;letter-spacing:-0.5px;color:' + INK + ';">' + headline_(post.title) + '</div>');
   gap(14);
   var greeting = opts.greeting || '좋은 아침이에요.';
   // 두 문장을 따로 묶어서, 넓은 화면은 한 줄, 좁은 화면은 '좋은 아침이에요.' 뒤에서 줄이 바뀌어요.
@@ -479,7 +494,7 @@ function buildMail_(post, opts) {
       '<td style="padding-left:8px;font-size:14px;line-height:17px;color:' + MUTED + ';white-space:nowrap;">' + (ORDINALS[i] || (i + 1) + '번째') + ' 소식</td>' +
       '</tr></table>');
     gap(16);
-    row('<div class="st" style="font-size:30px;line-height:1.35;font-weight:800;letter-spacing:-0.3px;color:' + INK + ';"><a href="' + esc_(s.url) + '" style="color:' + INK + ';text-decoration:none;">' + phrases_(s.title, '<br>') + '</a></div>');
+    row('<div class="st" style="font-size:30px;line-height:1.35;font-weight:800;letter-spacing:-0.3px;color:' + INK + ';"><a href="' + esc_(s.url) + '" style="color:' + INK + ';text-decoration:none;">' + phrases_(s.title) + '</a></div>');
     gap(16);
     row('<div style="font-size:17px;line-height:1.5;color:' + SUB + ';">' + phrases_(s.dek) + '</div>');
     if (mine) {
