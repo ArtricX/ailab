@@ -390,7 +390,8 @@ function mailColors_(names) {
 /** 구절 묶음: 구절 안에서는 줄이 바뀌지 않아요. sep을 '<br>'로 주면 구절마다 줄을 바꿔요. */
 function phrases_(obj, sep) {
   var list = (obj && obj.phrases && obj.phrases.length) ? obj.phrases : [obj && obj.text || ''];
-  return list.map(function (p) { return '<span style="display:inline-block;max-width:100%;">' + esc_(p) + '</span>'; }).join(sep || ' ');
+  // inline-block을 쓰면 Gmail 앱이 구절마다 줄을 바꿔 버려요(2026-12-08 확인). 그냥 글줄 안의 nowrap 묶음으로 둬요.
+  return list.map(function (p) { return '<span style="white-space:nowrap;">' + esc_(p) + '</span>'; }).join(sep || ' ');
 }
 
 /**
@@ -470,7 +471,7 @@ function buildMail_(post, opts) {
   // 날짜 → 큰 제목(소식마다 줄 바꿈) → 인사
   row('<div style="font-size:15px;line-height:20px;color:' + SUB + ';">' + esc_(dateShort) + ' 아침 · 읽는 데 약 ' + minutes + '분</div>');
   gap(12);
-  row('<div class="h1" style="font-size:34px;line-height:1.28;font-weight:800;letter-spacing:-0.5px;color:' + INK + ';">' + headline_(post.title) + '</div>');
+  row('<div class="h1" style="word-break:keep-all;font-size:34px;line-height:1.28;font-weight:800;letter-spacing:-0.5px;color:' + INK + ';">' + headline_(post.title) + '</div>');
   gap(14);
   var greeting = opts.greeting || '좋은 아침이에요.';
   // 두 문장을 따로 묶어서, 넓은 화면은 한 줄, 좁은 화면은 '좋은 아침이에요.' 뒤에서 줄이 바뀌어요.
@@ -494,7 +495,7 @@ function buildMail_(post, opts) {
       '<td style="padding-left:8px;font-size:14px;line-height:17px;color:' + MUTED + ';white-space:nowrap;">' + (ORDINALS[i] || (i + 1) + '번째') + ' 소식</td>' +
       '</tr></table>');
     gap(16);
-    row('<div class="st" style="font-size:30px;line-height:1.35;font-weight:800;letter-spacing:-0.3px;color:' + INK + ';"><a href="' + esc_(s.url) + '" style="color:' + INK + ';text-decoration:none;">' + phrases_(s.title) + '</a></div>');
+    row('<div class="st" style="word-break:keep-all;font-size:30px;line-height:1.35;font-weight:800;letter-spacing:-0.3px;color:' + INK + ';"><a href="' + esc_(s.url) + '" style="color:' + INK + ';text-decoration:none;">' + phrases_(s.title) + '</a></div>');
     gap(16);
     row('<div style="font-size:17px;line-height:1.5;color:' + SUB + ';">' + phrases_(s.dek) + '</div>');
     if (mine) {
