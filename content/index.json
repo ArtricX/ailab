@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-08",
+      "title": "대학생 AI 구독 지원, 쪽수까지 알려 주는 AI 서울시 백과, 요양원에 간 로봇 강아지",
+      "file": "content/2026-12-08.json",
+      "stories": [
+        {
+          "anchor": "ai-subscribe",
+          "tag": "학교",
+          "color": "yellow",
+          "title": "대학생 AI 유료 구독, 내년 3월부터 나라와 학교가 함께 내요"
+        },
+        {
+          "anchor": "seoul-ai",
+          "tag": "생활",
+          "color": "green",
+          "title": "서울시 70년 자료, AI에게 물으면 쪽수까지 알려 줘요"
+        },
+        {
+          "anchor": "robot-dog",
+          "tag": "건강",
+          "color": "pink",
+          "title": "강아지 모양 AI 로봇, 요양원에서 어르신과 지내 봐요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "대피 문자 미리 읽는 AI, AI 판별 프로그램의 실수, 엣시 판매자들의 반발",
       "file": "content/2026-12-07.json",

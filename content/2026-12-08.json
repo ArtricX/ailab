@@ -1,0 +1,672 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "weekday": "화",
+  "url": "https://aigo.artricx.com/posts/2026-12-08.html",
+  "minutes": 5,
+  "title": {
+    "text": "대학생 AI 구독 지원, 쪽수까지 알려 주는 AI 서울시 백과, 요양원에 간 로봇 강아지",
+    "phrases": [
+      "대학생 AI 구독 지원,",
+      "쪽수까지 알려 주는",
+      "AI 서울시 백과,",
+      "요양원에 간",
+      "로봇 강아지"
+    ]
+  },
+  "share": {
+    "title": "대학생 AI 유료 구독, 나라와 학교가 함께 내요 외 2건 · 아이고 12월 8일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 8일 화요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-08.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "ai-subscribe",
+      "tag": "학교",
+      "color": "yellow",
+      "label": "대학생 AI 구독"
+    },
+    {
+      "anchor": "seoul-ai",
+      "tag": "생활",
+      "color": "green",
+      "label": "AI 서울시 백과"
+    },
+    {
+      "anchor": "robot-dog",
+      "tag": "건강",
+      "color": "pink",
+      "label": "요양원 로봇"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "ai-subscribe",
+      "url": "https://aigo.artricx.com/posts/2026-12-08.html#ai-subscribe",
+      "tag": "학교",
+      "color": "yellow",
+      "title": {
+        "text": "대학생 AI 유료 구독, 내년 3월부터 나라와 학교가 함께 내요",
+        "phrases": [
+          "대학생 AI 유료 구독,",
+          "내년 3월부터",
+          "나라와 학교가",
+          "함께 내요"
+        ]
+      },
+      "dek": {
+        "text": "대학 167곳이 함께하고 싶다고 답했어요.",
+        "phrases": [
+          "대학 167곳이",
+          "함께하고 싶다고",
+          "답했어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200248_367e06ca-dfe3-4be4-9607-5ad6b55506fc.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200248_367e06ca-dfe3-4be4-9607-5ad6b55506fc.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 부엌의 둥근 식탁에서 엄마와 대학생 아들이 마주 앉은 그림. 크림색 카디건을 입은 단발머리 엄마는 파란 지갑을 열다가 놀란 얼굴로 아들을 봐요. 파란 후드티를 입은 아들은 웃으며 손바닥을 들어 괜찮다고 해요. 식탁 위에는 닫힌 노트북과 학생증 목걸이, 찻잔, 한 칸에 동그라미를 친 탁상 달력이 놓여 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-08-ai-subscribe.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-08-ai-subscribe.png",
+        "viewBox": "0 0 1080 2343",
+        "title": "한눈에 보기: 167곳 공동 구독에 함께하고 싶다고 한 대학",
+        "desc": "167곳 공동 구독에 함께하고 싶다고 한 대학. 교육부 · 12월 7일 발표 · 응답한 대학 203곳 기준. 200억 원 나라가 내는 돈. 이렇게 진행돼요: 12월에 함께할 대학을 모아요, 1~2월에 대학들이 함께 AI 회사와 계약해요, 3월 새 학기부터 학생이 써요. 누가 받나요: 일반대학, 교육대학, 전문대학, 산업대학, 원격대학, 기술대학 등은 빠져요. 알아 두세요: 어떤 AI 서비스를 쓸지는 아직 정해지지 않았어요. 우리 학교가 참여하는지 확인해 보세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "167곳",
+          "what": {
+            "text": "공동 구독에 함께하고 싶다고 한 대학",
+            "phrases": [
+              "공동 구독에",
+              "함께하고 싶다고 한 대학"
+            ]
+          },
+          "source": "교육부 · 12월 7일 발표 · 응답한 대학 203곳 기준"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "200억 원",
+            "text": {
+              "text": "나라가 내는 돈",
+              "phrases": [
+                "나라가",
+                "내는 돈"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 진행돼요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "12월에 함께할 대학을 모아요",
+                "phrases": [
+                  "12월에",
+                  "함께할 대학을 모아요"
+                ]
+              },
+              {
+                "text": "1~2월에 대학들이 함께 AI 회사와 계약해요",
+                "phrases": [
+                  "1~2월에 대학들이 함께",
+                  "AI 회사와 계약해요"
+                ]
+              },
+              {
+                "text": "3월 새 학기부터 학생이 써요",
+                "phrases": [
+                  "3월 새 학기부터",
+                  "학생이 써요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "누가 받나요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "일반대학, 교육대학, 전문대학, 산업대학",
+                "phrases": [
+                  "일반대학, 교육대학,",
+                  "전문대학, 산업대학"
+                ]
+              },
+              {
+                "text": "원격대학, 기술대학 등은 빠져요",
+                "phrases": [
+                  "원격대학, 기술대학 등은",
+                  "빠져요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "어떤 AI 서비스를 쓸지는 아직 정해지지 않았어요. 우리 학교가 참여하는지 확인해 보세요.",
+                "phrases": [
+                  "어떤 AI 서비스를 쓸지는",
+                  "아직 정해지지 않았어요.",
+                  "우리 학교가 참여하는지",
+                  "확인해 보세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "교육부가 12월 7일 '대학생 AI 공동 구독 지원 사업'을 알렸어요. 대학생이 돈을 내고 쓰는 AI 서비스의 구독료를 나라와 대학이 나눠 내는 사업이에요. 나라는 200억 원을 쓰고, 여기에 대학이 낼 몫을 더해요. 내년 3월 새 학기부터 학생들이 쓸 수 있게 할 계획이에요.",
+            "nobreak": [
+              "12월 7일",
+              "200억 원",
+              "내년 3월"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "교육부가 지난달 대학에 물어보니, 답한 203곳 가운데 146곳이 이미 학교 돈으로 학생들의 AI 구독을 돕고 있었어요. 학교마다 평균 1억 3천300만 원쯤 썼어요. 그런데 학교 형편에 따라 돕는 정도가 달라요. 그래서 여러 대학이 모임을 만들어 AI 회사와 함께 계약하기로 했어요. 한꺼번에 계약하면 한 사람당 값이 내려가요. 형편이 어려운 지방의 작은 사립대학은 나라가 더 많이 내 줘요.",
+            "nobreak": [
+              "203곳",
+              "146곳",
+              "1억 3천300만 원"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "참여하는 대학의 학생이라면, 따로 돈을 내지 않고 AI의 유료 기능을 쓸 수 있게 돼요. 지금 개인 돈으로 AI를 구독하고 있다면, 새 학기 전에 학교 안내를 살펴보세요. 다만 어떤 회사의 어떤 AI를 쓸지는 계약 과정에서 정해져요. 원격대학처럼 대상에서 빠지는 학교도 있어요. 대학생 자녀를 둔 가족이라면 함께 알아 두면 좋아요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "메트로신문",
+          "date": "12월 7일",
+          "url": "https://www.metroseoul.co.kr/article/20261207500356"
+        },
+        {
+          "name": "남도일보",
+          "date": "12월 7일",
+          "url": "https://www.namdonews.com/news/articleView.html?idxno=931497"
+        },
+        {
+          "name": "게임톡",
+          "date": "12월 7일",
+          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113802"
+        },
+        {
+          "name": "경기신문",
+          "date": "12월 7일",
+          "url": "https://kgnews.co.kr/news/article.html?no=922604"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201216_e2f481ce-92ee-499b-b146-adee17cc2f9f.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201216_e2f481ce-92ee-499b-b146-adee17cc2f9f.mp3"
+      }
+    },
+    {
+      "anchor": "seoul-ai",
+      "url": "https://aigo.artricx.com/posts/2026-12-08.html#seoul-ai",
+      "tag": "생활",
+      "color": "green",
+      "title": {
+        "text": "서울시 70년 자료, AI에게 물으면 쪽수까지 알려 줘요",
+        "phrases": [
+          "서울시 70년 자료,",
+          "AI에게 물으면",
+          "쪽수까지 알려 줘요"
+        ]
+      },
+      "dek": {
+        "text": "'AI 서울시 백과'가 12월 8일부터 시범 운영을 시작해요.",
+        "phrases": [
+          "'AI 서울시 백과'가",
+          "12월 8일부터",
+          "시범 운영을 시작해요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200252_da759865-b273-480c-a720-e96931f4b503.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200252_da759865-b273-480c-a720-e96931f4b503.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 도서관에서 안경을 쓰고 남색 코트에 산호색 목도리를 두른 회색 머리 남성이 오른쪽에 서 있는 그림. 남성은 한 손에 든 휴대폰을 보며 반가운 얼굴로, 다른 손으로 왼쪽 독서대에 펼쳐진 오래된 두꺼운 책의 한 쪽을 가리켜요. 그 쪽에는 노란 책갈피가 꽂혀 있고, 뒤쪽 책장에는 크림색과 파란색 표지의 오래된 자료집이 빼곡해요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-08-seoul-ai.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-08-seoul-ai.png",
+        "viewBox": "0 0 1080 2379",
+        "title": "한눈에 보기: 280만 쪽 AI가 찾아 읽는 서울시 자료의 양",
+        "desc": "280만 쪽 AI가 찾아 읽는 서울시 자료의 양. 서울도서관 · 12월 7일 발표 · 1952~2026년 자료. 30개 물어볼 수 있는 언어 수. 이렇게 답해요: 답 문장마다 출처 번호를 붙여요, 원문 쪽과 옮긴 구절을 보여 줘요, 표와 그래프의 숫자도 읽어요. 쓰는 법: 언제 12월 8일부터 시범 운영, 어디서 서울도서관 누리집, 휴대폰 앱 없이 누리집으로. 알아 두세요: 중요한 내용은 AI가 보여 준 원문을 직접 한 번 더 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "280만 쪽",
+          "what": {
+            "text": "AI가 찾아 읽는 서울시 자료의 양",
+            "phrases": [
+              "AI가 찾아 읽는",
+              "서울시 자료의 양"
+            ]
+          },
+          "source": "서울도서관 · 12월 7일 발표 · 1952~2026년 자료"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "30개",
+            "text": {
+              "text": "물어볼 수 있는 언어 수",
+              "phrases": [
+                "물어볼 수 있는",
+                "언어 수"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 답해요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "답 문장마다 출처 번호를 붙여요",
+                "phrases": [
+                  "답 문장마다",
+                  "출처 번호를 붙여요"
+                ]
+              },
+              {
+                "text": "원문 쪽과 옮긴 구절을 보여 줘요",
+                "phrases": [
+                  "원문 쪽과",
+                  "옮긴 구절을 보여 줘요"
+                ]
+              },
+              {
+                "text": "표와 그래프의 숫자도 읽어요",
+                "phrases": [
+                  "표와 그래프의",
+                  "숫자도 읽어요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "쓰는 법",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "언제",
+                "text": {
+                  "text": "12월 8일부터 시범 운영",
+                  "phrases": [
+                    "12월 8일부터 시범 운영"
+                  ]
+                }
+              },
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "서울도서관 누리집",
+                  "phrases": [
+                    "서울도서관 누리집"
+                  ]
+                }
+              },
+              {
+                "label": "휴대폰",
+                "text": {
+                  "text": "앱 없이 누리집으로",
+                  "phrases": [
+                    "앱 없이 누리집으로"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "중요한 내용은 AI가 보여 준 원문을 직접 한 번 더 확인하세요.",
+                "phrases": [
+                  "중요한 내용은",
+                  "AI가 보여 준 원문을",
+                  "직접 한 번 더 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "서울도서관이 'AI 서울시 백과'를 12월 8일부터 시범 운영해요. 서울시 정책을 평소 말투로 물으면 AI가 서울시 자료를 찾아 답해 줘요. 1952년부터 2026년까지 서울시가 펴낸 행정·정책·통계 자료 약 2만 6천 권, 약 280만 쪽을 담았어요. 도시 계획, 문화, 환경 같은 12개 분야를 찾을 수 있어요.",
+            "nobreak": [
+              "12월 8일",
+              "1952년",
+              "2026년",
+              "약 2만 6천 권",
+              "약 280만 쪽",
+              "12개 분야"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "오래된 자료집은 두껍고 양이 많아서, 필요한 내용을 찾기가 어려웠어요. AI 서울시 백과는 답의 문장마다 번호를 붙이고, 그 내용이 나온 원문 쪽과 구절을 함께 보여 줘요. 근거 자료가 없으면 원문을 내놓지 않아, 없는 내용을 지어내지 않게 했어요. 바깥 회사의 AI가 아니라 서울시 안의 컴퓨터에서 돌아가고, 질문 기록은 30일 뒤 저절로 지워져요.",
+            "nobreak": [
+              "30일"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "우리 동네 개발 계획이나 서울시 지원 제도가 궁금할 때 물어볼 수 있어요. 휴대폰에서는 따로 앱을 받지 않고 서울도서관 누리집으로 쓰면 돼요. 영어, 중국어, 일본어 등 30개 언어로도 물을 수 있어요. 다만 아직 시범 운영이라 바뀔 수 있어요. 신청 날짜나 지원 금액처럼 중요한 내용은 AI가 보여 준 원문과 담당 부서 안내를 꼭 함께 확인하세요.",
+            "nobreak": [
+              "30개 언어"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "뉴스1",
+          "date": "12월 7일",
+          "url": "https://www.news1.kr/local/seoul/6377825"
+        },
+        {
+          "name": "아주경제",
+          "date": "12월 7일",
+          "url": "https://www.ajunews.com/view/20261207112221165"
+        },
+        {
+          "name": "웹이코노미",
+          "date": "12월 7일",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2405872"
+        },
+        {
+          "name": "아시아투데이",
+          "date": "12월 7일",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002518"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201214_cc0fa3b4-f018-4fb4-b732-6bb20e9e5cc3.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201214_cc0fa3b4-f018-4fb4-b732-6bb20e9e5cc3.mp3"
+      }
+    },
+    {
+      "anchor": "robot-dog",
+      "url": "https://aigo.artricx.com/posts/2026-12-08.html#robot-dog",
+      "tag": "건강",
+      "color": "pink",
+      "title": {
+        "text": "강아지 모양 AI 로봇, 요양원에서 어르신과 지내 봐요",
+        "phrases": [
+          "강아지 모양 AI 로봇,",
+          "요양원에서",
+          "어르신과 지내 봐요"
+        ]
+      },
+      "dek": {
+        "text": "일본 가와사키중공업이 5일 동안 시험해요.",
+        "phrases": [
+          "일본 가와사키중공업이",
+          "5일 동안 시험해요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200253_587fb58c-3c37-4313-bdf3-5aa9e2519cce.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_200253_587fb58c-3c37-4313-bdf3-5aa9e2519cce.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 요양원 복도에서 지팡이를 짚은 할아버지가 하얀 강아지 모양 로봇과 나란히 걸으며 웃으며 말을 거는 그림. 뒤에서는 휠체어에 앉은 할머니가 손뼉을 치며 웃고, 왼쪽에는 산호색 스웨터를 입은 직원이 쪼그려 앉아 수첩에 적어요. 오른쪽에는 파란 옷을 입은 돌봄 직원이 턱에 손을 대고 호기심 어린 얼굴로 지켜봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-08-robot-dog.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-08-robot-dog.png",
+        "viewBox": "0 0 1080 2163",
+        "title": "한눈에 보기: 5일 요양원에서 로봇을 시험하는 기간",
+        "desc": "5일 요양원에서 로봇을 시험하는 기간. 가와사키중공업 · 12월 7일 발표 · 12월 7~11일. 시험해 보는 일: 어르신과 이야기 나누기, 움직임을 알아채고 곁에서 함께하기, 하루 생활을 저절로 기록하기. 로봇 홈 레오: 누가 일본 가와사키중공업, 어디서 일본 고베의 노인 요양 시설, 판매 2028년도 목표. 알아 두세요: 아직 시험 단계라 어르신 돌봄을 로봇에게 맡길 수는 없어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "5일",
+          "what": {
+            "text": "요양원에서 로봇을 시험하는 기간",
+            "phrases": [
+              "요양원에서",
+              "로봇을 시험하는 기간"
+            ]
+          },
+          "source": "가와사키중공업 · 12월 7일 발표 · 12월 7~11일"
+        },
+        "blocks": [
+          {
+            "head": "시험해 보는 일",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "어르신과 이야기 나누기",
+                "phrases": [
+                  "어르신과",
+                  "이야기 나누기"
+                ]
+              },
+              {
+                "text": "움직임을 알아채고 곁에서 함께하기",
+                "phrases": [
+                  "움직임을 알아채고",
+                  "곁에서 함께하기"
+                ]
+              },
+              {
+                "text": "하루 생활을 저절로 기록하기",
+                "phrases": [
+                  "하루 생활을",
+                  "저절로 기록하기"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "로봇 홈 레오",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "누가",
+                "text": {
+                  "text": "일본 가와사키중공업",
+                  "phrases": [
+                    "일본 가와사키중공업"
+                  ]
+                }
+              },
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "일본 고베의 노인 요양 시설",
+                  "phrases": [
+                    "일본 고베의 노인 요양 시설"
+                  ]
+                }
+              },
+              {
+                "label": "판매",
+                "text": {
+                  "text": "2028년도 목표",
+                  "phrases": [
+                    "2028년도 목표"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "아직 시험 단계라 어르신 돌봄을 로봇에게 맡길 수는 없어요.",
+                "phrases": [
+                  "아직 시험 단계라",
+                  "어르신 돌봄을",
+                  "로봇에게 맡길 수는 없어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "일본 회사 가와사키중공업이 강아지 모양 AI 로봇 '홈 레오'를 요양원에서 시험하기 시작했어요. 장소는 일본 고베에 있는 노인 요양 시설이고, 12월 7일부터 11일까지 5일 동안이에요. 로봇은 어르신과 이야기를 나누고, 움직임을 알아채 곁에서 함께하고, 하루 생활을 저절로 기록해요.",
+            "nobreak": [
+              "12월 7일",
+              "11일",
+              "5일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "일본은 어르신이 빠르게 늘고, 돌보는 사람은 모자라요. 가와사키중공업은 로봇이 어르신을 살피고 기록을 쓰는 일을 덜어 줄 수 있는지 알아보려고 해요. 대화에는 인터넷 없이도 기기 안에서 판단하는 AI와 생성형 AI를 함께 써요. 이번 시험에서 직원과 어르신의 의견을 모아 로봇을 더 고칠 계획이에요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "홈 레오는 아직 팔지 않아요. 회사는 2028년도에 내놓는 것을 목표로 하고 있어요. 어르신을 알아보고 지난 대화를 기억하는 기능, 위험할 때 가족이나 직원에게 알리는 기능은 아직 만드는 중이에요. 그래서 지금은 로봇에게 어르신의 안전을 맡길 수 없어요. 앞으로 혼자 지내는 부모님 곁에 이런 로봇 말동무가 생길 수 있다는 정도로 알아 두면 좋아요.",
+            "nobreak": [
+              "2028년도"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "가와사키중공업 발표",
+          "date": "10월 6일, 로봇 소개",
+          "url": "https://digitalpr.jp/r/145121"
+        },
+        {
+          "name": "AI 워치",
+          "date": "12월 7일",
+          "url": "https://ai.watch.impress.co.jp/docs/news/2162593.html"
+        },
+        {
+          "name": "고베경제뉴스",
+          "date": "12월 8일",
+          "url": "https://news.kobekeizai.jp/blog-entry-24107.html"
+        },
+        {
+          "name": "IB타임스 재팬",
+          "date": "12월 7일",
+          "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201215_2eefe947-1990-4793-9582-f2a57c98398b.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261207_201215_2eefe947-1990-4793-9582-f2a57c98398b.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "구독",
+      "meaning": {
+        "text": "돈을 내고 서비스를 정해진 기간 동안 쓰는 것",
+        "phrases": [
+          "돈을 내고 서비스를",
+          "정해진 기간 동안 쓰는 것"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "공동 구독",
+      "meaning": {
+        "text": "여럿이 함께 계약해 값을 낮춰 쓰는 것",
+        "phrases": [
+          "여럿이 함께 계약해",
+          "값을 낮춰 쓰는 것"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "출처",
+      "meaning": {
+        "text": "어떤 내용이 처음 나온 곳",
+        "phrases": [
+          "어떤 내용이",
+          "처음 나온 곳"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "시범 운영",
+      "meaning": {
+        "text": "정식으로 열기 전에 먼저 써 보게 하는 것",
+        "phrases": [
+          "정식으로 열기 전에",
+          "먼저 써 보게 하는 것"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "요양 시설",
+      "meaning": {
+        "text": "어르신이 지내며 돌봄을 받는 곳",
+        "phrases": [
+          "어르신이 지내며",
+          "돌봄을 받는 곳"
+        ]
+      },
+      "color": "pink"
+    }
+  ]
+}
