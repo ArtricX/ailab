@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-09",
+      "title": "구글 검색 속 사진 고치기, 홈쇼핑의 AI 쇼핑 도우미, AI 비서 이사 약속",
+      "file": "content/2026-12-09.json",
+      "stories": [
+        {
+          "anchor": "photo-edit",
+          "tag": "창작",
+          "color": "yellow",
+          "title": "구글 검색에서 사진을 만들고 고칠 수 있어요"
+        },
+        {
+          "anchor": "ai-shop",
+          "tag": "돈",
+          "color": "pink",
+          "title": "홈쇼핑 AI 도우미가 후기를 요약하고 비슷한 상품도 견줘 줘요"
+        },
+        {
+          "anchor": "ai-move",
+          "tag": "일",
+          "color": "blue",
+          "title": "AI 비서를 바꿔도 맡긴 일과 자료를 옮길 수 있게 해요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "대학생 AI 구독 지원, 쪽수까지 알려 주는 AI 서울시 백과, 요양원에 간 로봇 강아지",
       "file": "content/2026-12-08.json",
