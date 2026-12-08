@@ -2,7 +2,7 @@
   {
     "date": "2026-12-09",
     "title": "구글 검색 속|사진 고치기,|홈쇼핑의|AI 쇼핑 도우미,|AI 비서|이사 약속",
-    "summary": "구글 검색에서 말로 사진을 만들고 고칠 수 있게 됐어요. 현대H몰에는 후기를 줄이고 비슷한 상품을 견줘 주는 AI 도우미가 생겼고, 네 회사는 AI 비서를 바꿔도 맡긴 일과 자료를 옮길 수 있게 하자고 약속했어요.",
+    "summary": "구글 검색에서 말로 사진을 만들고 고칠 수 있게 됐어요. 현대H몰에는 후기를 요약하고 비슷한 상품을 견줘 주는 AI 도우미가 생겼고, 네 회사는 AI 비서를 바꿔도 맡긴 일과 자료를 옮길 수 있게 하자고 약속했어요.",
     "minutes": 5,
     "stories": [
       {
@@ -11,14 +11,14 @@
         "anchor": "photo-edit",
         "title": "구글 검색에서|사진을 만들고|고칠 수 있어요",
         "dek": "새 그림 AI|'나노 바나나 3'이|들어왔어요.",
-        "illust": "assets/img/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc.webp",
-        "thumb": "assets/img/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc_min.webp"
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_210537_f433b0a5-a048-49f5-b379-3e2b6d157616.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_210537_f433b0a5-a048-49f5-b379-3e2b6d157616_min.webp"
       },
       {
         "tag": "돈",
         "color": "pink",
         "anchor": "ai-shop",
-        "title": "홈쇼핑 AI 도우미가|후기를 줄이고|비슷한 상품도 견줘 줘요",
+        "title": "홈쇼핑 AI 도우미가|후기를 요약하고|비슷한 상품도 견줘 줘요",
         "dek": "현대H몰에서|12월 9일부터|쓸 수 있어요.",
         "illust": "assets/img/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21.webp",
         "thumb": "assets/img/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21_min.webp"
