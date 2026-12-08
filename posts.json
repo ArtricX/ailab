@@ -11,8 +11,8 @@
         "anchor": "photo-edit",
         "title": "구글 검색에서|사진을 만들고|고칠 수 있어요",
         "dek": "새 그림 AI|'나노 바나나 3'이|들어왔어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc_min.webp"
+        "illust": "assets/img/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc.webp",
+        "thumb": "assets/img/hf_20261208_200751_4c9bfc2a-5c1f-4cbd-8987-1b94d1e85dfc_min.webp"
       },
       {
         "tag": "돈",
@@ -20,8 +20,8 @@
         "anchor": "ai-shop",
         "title": "홈쇼핑 AI 도우미가|후기를 줄이고|비슷한 상품도 견줘 줘요",
         "dek": "현대H몰에서|12월 9일부터|쓸 수 있어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21_min.webp"
+        "illust": "assets/img/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21.webp",
+        "thumb": "assets/img/hf_20261208_200751_0907a65a-2b31-46f1-abc0-ec868be44b21_min.webp"
       },
       {
         "tag": "일",
@@ -29,8 +29,8 @@
         "anchor": "ai-move",
         "title": "AI 비서를 바꿔도|맡긴 일과 자료를|옮길 수 있게 해요",
         "dek": "오픈AI와 마이크로소프트 등|네 회사가|약속했어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200754_0f8c1a60-cf9c-4379-8b31-69ce06444e89.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261208_200754_0f8c1a60-cf9c-4379-8b31-69ce06444e89_min.webp"
+        "illust": "assets/img/hf_20261208_200754_0f8c1a60-cf9c-4379-8b31-69ce06444e89.webp",
+        "thumb": "assets/img/hf_20261208_200754_0f8c1a60-cf9c-4379-8b31-69ce06444e89_min.webp"
       }
     ],
     "keywords": [
