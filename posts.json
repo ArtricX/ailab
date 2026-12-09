@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "무료 AI 비서|첫선,|AI 공부 앱|광고 금지,|구글의|AI 동료 '미니'",
+    "summary": "정부의 무료 AI 비서 '모두의 AI'가 14일 처음 공개되고 15일 문을 열어요. 영국은 하룻밤에 성적이 오른다는 AI 공부 앱 광고 9개를 금지했고, 구글은 회사 일을 나눠 맡는 AI 동료 '미니'를 선보였어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "green",
+        "anchor": "modu-ai",
+        "title": "카톡·전화·TV로 쓰는|무료 AI 비서,|14일 첫선 보여요",
+        "dek": "'모두의 AI'는|15일에|문을 열어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200309_1a356901-716c-450e-b32e-8b50d05dbcc4.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200309_1a356901-716c-450e-b32e-8b50d05dbcc4_min.webp"
+      },
+      {
+        "tag": "학교",
+        "color": "yellow",
+        "anchor": "study-ads",
+        "title": "하룻밤에 성적이 오른다는|AI 공부 앱 광고,|영국이 막았어요",
+        "dek": "광고라는 표시도|없었어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200308_ee76d1e8-f8e2-4439-b2a3-5bdff127a4a0.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200308_ee76d1e8-f8e2-4439-b2a3-5bdff127a4a0_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "blue",
+        "anchor": "gemini-minis",
+        "title": "회사 일을 나눠 맡는|AI 동료 '미니',|구글이 선보였어요",
+        "dek": "전 세계 기업에서|미리 써 볼 수 있어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200312_3a2491e5-256f-4c56-9ae5-ab9b878d194d.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261209_200312_3a2491e5-256f-4c56-9ae5-ab9b878d194d_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "AI 비서",
+        "meaning": "말로 부탁하면|정보를 찾고 일을 대신 해 주는 AI"
+      },
+      {
+        "word": "정식 출시",
+        "meaning": "시험을 마치고|누구나 쓰도록 여는 것"
+      },
+      {
+        "word": "인플루언서",
+        "meaning": "SNS에서|따르는 사람이 많은 사람"
+      },
+      {
+        "word": "광고 표시",
+        "meaning": "돈을 받고 만든 글·영상이라고|알리는 표시"
+      },
+      {
+        "word": "업무 계정",
+        "meaning": "회사 일을 할 때 쓰는|아이디와 메일함"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "구글 검색 속|사진 고치기,|홈쇼핑의|AI 쇼핑 도우미,|AI 비서|이사 약속",
     "summary": "구글 검색에서 말로 사진을 만들고 고칠 수 있게 됐어요. 현대H몰에는 후기를 요약하고 비슷한 상품을 견줘 주는 AI 도우미가 생겼고, 네 회사는 AI 비서를 바꿔도 맡긴 일과 자료를 옮길 수 있게 하자고 약속했어요.",

@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-10",
+      "title": "무료 AI 비서 첫선, AI 공부 앱 광고 금지, 구글의 AI 동료 '미니'",
+      "file": "content/2026-12-10.json",
+      "stories": [
+        {
+          "anchor": "modu-ai",
+          "tag": "생활",
+          "color": "green",
+          "title": "카톡·전화·TV로 쓰는 무료 AI 비서, 14일 첫선 보여요"
+        },
+        {
+          "anchor": "study-ads",
+          "tag": "학교",
+          "color": "yellow",
+          "title": "하룻밤에 성적이 오른다는 AI 공부 앱 광고, 영국이 막았어요"
+        },
+        {
+          "anchor": "gemini-minis",
+          "tag": "일",
+          "color": "blue",
+          "title": "회사 일을 나눠 맡는 AI 동료 '미니', 구글이 선보였어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "title": "구글 검색 속 사진 고치기, 홈쇼핑의 AI 쇼핑 도우미, AI 비서 이사 약속",
       "file": "content/2026-12-09.json",
