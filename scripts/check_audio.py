@@ -43,9 +43,12 @@ def transcribe_tail(path):
     if _model is None:
         from faster_whisper import WhisperModel
         _model = WhisperModel("small", device="cpu", compute_type="int8")
-    tail = pathlib.Path(tempfile.mkdtemp()) / "tail.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-sseof", f"-{TAIL_SEC}", "-i", path, "-ac", "1", "-ar", "16000", str(tail)], check=True)
-    segs, _ = _model.transcribe(str(tail), language="ko", beam_size=5, vad_filter=False)
+    import numpy as np
+    # 소리는 ffmpeg로 직접 풀어서 넘겨요(faster-whisper의 파일 열기 부품과 버전이 엇갈려 멈추는 일을 피해요)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-sseof", f"-{TAIL_SEC}", "-i", path, "-ac", "1", "-ar", "16000",
+                          "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    segs, _ = _model.transcribe(audio, language="ko", beam_size=5, vad_filter=False)
     return " ".join(s.text for s in segs)
 
 
