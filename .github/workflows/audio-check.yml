@@ -1,0 +1,57 @@
+name: 녹음 끝까지 읽기 검사
+
+# 녹음 엔진이 글을 끝까지 읽지 않고 끝낼 때가 있어요(2026-12-10). 브랜치에 글이 올라오면
+# 바뀐 글의 녹음마다 마지막 30초를 무료 음성 인식으로 받아 적어, 마지막 문장이 들어 있는지 봐요.
+# 끊긴 녹음이 있으면 이 검사가 실패(빨간 X)로 끝나요. 그 소식 녹음만 다시 만들면 돼요.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - "posts/**"
+      - "scripts/check_audio.py"
+      - ".github/workflows/audio-check.yml"
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "검사할 날짜(띄어쓰기로 여러 개, 예: 2026-12-10 2026-12-11)"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audio-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 도구 설치
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install faster-whisper beautifulsoup4
+      - name: 받아 적기 모델 캐시
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+      - name: 검사 도구 자체 점검
+        if: github.event_name == 'push'
+        run: python3 scripts/check_audio.py --test
+      - name: 녹음 검사
+        run: |
+          if [ -n "${{ github.event.inputs.dates }}" ]; then
+            DATES="${{ github.event.inputs.dates }}"
+          else
+            DATES=$(git diff --name-only origin/main...HEAD -- 'posts/*.html' | sed -n 's#posts/\(20[0-9-]*\)\.html#\1#p' | sort -u | tr '\n' ' ')
+          fi
+          if [ -z "$DATES" ]; then echo "바뀐 글 없음"; exit 0; fi
+          echo "검사할 날짜: $DATES"
+          python3 scripts/check_audio.py $DATES
