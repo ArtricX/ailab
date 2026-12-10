@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "AI가 알아챈|뇌졸중 신호,|메타 AI 비서|한국 출시,|칩이 모자라|오를 차값",
+    "summary": "컴퓨터 문제를 묻던 남성의 뒤섞인 글자를 보고 챗GPT가 병원에 가라고 했고, 미니 뇌졸중이었어요. 메타의 AI 비서 '뮤즈'가 한국에 나왔고, AI 데이터센터가 칩을 사들여 새 차값이 오를 수 있다는 추산도 나왔어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "건강",
+        "color": "green",
+        "anchor": "stroke-chat",
+        "title": "컴퓨터를 물어보다가,|AI가|뇌졸중 신호를|알아챘어요",
+        "dek": "뒤섞인 글자를 보고|병원에 가라고 했어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201904_e8532c96-46e4-4dfc-9b73-c4199cd83176.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201904_e8532c96-46e4-4dfc-9b73-c4199cd83176_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "pink",
+        "anchor": "muse",
+        "title": "말로 맡기면|일을 대신 하는|메타 AI 비서 '뮤즈',|한국에 나왔어요",
+        "dek": "결제와 메일 보내기는|먼저 물어봐요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201904_b611e1e4-fff0-4a27-8ee4-208896f2d8cc.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201904_b611e1e4-fff0-4a27-8ee4-208896f2d8cc_min.webp"
+      },
+      {
+        "tag": "돈",
+        "color": "yellow",
+        "anchor": "car-chips",
+        "title": "AI 데이터센터가|칩을 사들여,|새 차값이|오를 수 있어요",
+        "dek": "평균 300달러쯤|오른다는 추산이에요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201905_ef5c8ad3-569a-48dd-8142-bd33ea343e8a.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261210_201905_ef5c8ad3-569a-48dd-8142-bd33ea343e8a_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "뇌졸중",
+        "meaning": "뇌로 가는 혈관이|막히거나 터지는 병"
+      },
+      {
+        "word": "일과성 허혈 발작",
+        "meaning": "뇌로 가는 피가|잠깐 막혔다 풀리는 일.|'미니 뇌졸중'이라고도 해요"
+      },
+      {
+        "word": "AI 에이전트",
+        "meaning": "말로 맡기면|계획을 세워|일을 대신 해 주는 AI"
+      },
+      {
+        "word": "데이터센터",
+        "meaning": "컴퓨터 수만 대를 모아|AI와 인터넷 서비스를|돌리는 건물"
+      },
+      {
+        "word": "메모리 칩",
+        "meaning": "컴퓨터가 자료를|담아 두는 반도체"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "무료 AI 비서|첫선,|AI 공부 앱|광고 금지,|구글의|AI 동료 '미니'",
     "summary": "정부의 무료 AI 비서 '모두의 AI'가 14일 처음 공개되고 15일 문을 열어요. 영국은 하룻밤에 성적이 오른다는 AI 공부 앱 광고 9개를 금지했고, 구글은 회사 일을 나눠 맡는 AI 동료 '미니'를 선보였어요.",

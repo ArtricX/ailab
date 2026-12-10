@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-11",
+      "title": "AI가 알아챈 뇌졸중 신호, 메타 AI 비서 한국 출시, 칩이 모자라 오를 차값",
+      "file": "content/2026-12-11.json",
+      "stories": [
+        {
+          "anchor": "stroke-chat",
+          "tag": "건강",
+          "color": "green",
+          "title": "컴퓨터를 물어보다가, AI가 뇌졸중 신호를 알아챘어요"
+        },
+        {
+          "anchor": "muse",
+          "tag": "생활",
+          "color": "pink",
+          "title": "말로 맡기면 일을 대신 하는 메타 AI 비서 '뮤즈', 한국에 나왔어요"
+        },
+        {
+          "anchor": "car-chips",
+          "tag": "돈",
+          "color": "yellow",
+          "title": "AI 데이터센터가 칩을 사들여, 새 차값이 오를 수 있어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "title": "무료 AI 비서 첫선, AI 공부 앱 광고 금지, 구글의 AI 동료 '미니'",
       "file": "content/2026-12-10.json",
