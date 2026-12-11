@@ -11,8 +11,8 @@
         "anchor": "captions",
         "title": "유튜브 자동 자막,|새 AI로|더 정확해져요",
         "dek": "말을 글로 바꾸는|구글의 받아쓰기 AI예요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8_min.webp"
+        "illust": "assets/img/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8.webp",
+        "thumb": "assets/img/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8_min.webp"
       },
       {
         "tag": "안전",
@@ -20,8 +20,8 @@
         "anchor": "ai-check",
         "title": "AI가 만든 사진인지,|구글 검사기가|더 넓게 알아봐요",
         "dek": "누가 어떻게 만들고|고쳤는지도 읽어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52_min.webp"
+        "illust": "assets/img/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52.webp",
+        "thumb": "assets/img/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52_min.webp"
       },
       {
         "tag": "일",
@@ -29,8 +29,8 @@
         "anchor": "power-grid",
         "title": "전깃길 막힘,|AI가|눈 깜짝할 새|풀어요",
         "dek": "아직은 컴퓨터 속|시험 단계예요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2_min.webp"
+        "illust": "assets/img/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2.webp",
+        "thumb": "assets/img/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2_min.webp"
       }
     ],
     "keywords": [
