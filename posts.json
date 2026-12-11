@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "더 정확해진|유튜브 자막,|AI 사진 검사기,|전깃길 막힘|푸는 AI",
+    "summary": "구글의 새 받아쓰기 AI로 유튜브 자동 자막이 더 정확해져요. 구글 검사기는 AI가 만든 사진·영상·소리인지 더 넓게 알아보고, 딥마인드는 전깃길 막힘을 눈 깜짝할 새 푸는 AI를 컴퓨터 속에서 시험했어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "captions",
+        "title": "유튜브 자동 자막,|새 AI로|더 정확해져요",
+        "dek": "말을 글로 바꾸는|구글의 받아쓰기 AI예요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "pink",
+        "anchor": "ai-check",
+        "title": "AI가 만든 사진인지,|구글 검사기가|더 넓게 알아봐요",
+        "dek": "누가 어떻게 만들고|고쳤는지도 읽어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "green",
+        "anchor": "power-grid",
+        "title": "전깃길 막힘,|AI가|눈 깜짝할 새|풀어요",
+        "dek": "아직은 컴퓨터 속|시험 단계예요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "자동 자막",
+        "meaning": "AI가 영상 속 말을 듣고|받아 적어 보여 주는 글"
+      },
+      {
+        "word": "신스ID",
+        "meaning": "구글이 AI로 만든 사진·영상·소리에|심어 두는 보이지 않는 표시"
+      },
+      {
+        "word": "콘텐츠 자격 증명",
+        "meaning": "누가, 어떤 도구로 만들고|고쳤는지 파일에 담긴 기록"
+      },
+      {
+        "word": "전력망",
+        "meaning": "발전소에서 집까지|전기를 실어 나르는|전깃줄과 시설 전체"
+      },
+      {
+        "word": "변전소",
+        "meaning": "전기의 세기를 바꾸고|길을 나누는 시설"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "AI가 알아챈|뇌졸중 신호,|메타 AI 비서|한국 출시,|칩이 모자라|오를 차값",
     "summary": "컴퓨터 문제를 묻던 남성의 뒤섞인 글자를 보고 챗GPT가 병원에 가라고 했고, 미니 뇌졸중이었어요. 메타의 AI 비서 '뮤즈'가 한국에 나왔고, AI 데이터센터가 칩을 사들여 새 차값이 오를 수 있다는 추산도 나왔어요.",

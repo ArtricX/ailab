@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-12",
+      "title": "더 정확해진 유튜브 자막, AI 사진 검사기, 전깃길 막힘 푸는 AI",
+      "file": "content/2026-12-12.json",
+      "stories": [
+        {
+          "anchor": "captions",
+          "tag": "생활",
+          "color": "blue",
+          "title": "유튜브 자동 자막, 새 AI로 더 정확해져요"
+        },
+        {
+          "anchor": "ai-check",
+          "tag": "안전",
+          "color": "pink",
+          "title": "AI가 만든 사진인지, 구글 검사기가 더 넓게 알아봐요"
+        },
+        {
+          "anchor": "power-grid",
+          "tag": "일",
+          "color": "green",
+          "title": "전깃길 막힘, AI가 눈 깜짝할 새 풀어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "title": "AI가 알아챈 뇌졸중 신호, 메타 AI 비서 한국 출시, 칩이 모자라 오를 차값",
       "file": "content/2026-12-11.json",

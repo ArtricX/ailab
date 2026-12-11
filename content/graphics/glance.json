@@ -358,5 +358,20 @@
     "hash": "725a6333345a8f0f",
     "width": 1080,
     "height": 2463
+  },
+  "2026-12-12-ai-check.png": {
+    "hash": "399f893e9f23bb08",
+    "width": 1080,
+    "height": 2313
+  },
+  "2026-12-12-captions.png": {
+    "hash": "82a19405eff0a722",
+    "width": 1080,
+    "height": 2454
+  },
+  "2026-12-12-power-grid.png": {
+    "hash": "8feb0c8b4566b645",
+    "width": 1080,
+    "height": 2196
   }
 }

@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "weekday": "토",
+  "url": "https://aigo.artricx.com/posts/2026-12-12.html",
+  "minutes": 5,
+  "title": {
+    "text": "더 정확해진 유튜브 자막, AI 사진 검사기, 전깃길 막힘 푸는 AI",
+    "phrases": [
+      "더 정확해진",
+      "유튜브 자막,",
+      "AI 사진 검사기,",
+      "전깃길 막힘",
+      "푸는 AI"
+    ]
+  },
+  "share": {
+    "title": "유튜브 자동 자막, 새 AI로 더 정확해져요 외 2건 · 아이고 12월 12일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 12일 토요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-12.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "captions",
+      "tag": "생활",
+      "color": "blue",
+      "label": "더 정확한 자막"
+    },
+    {
+      "anchor": "ai-check",
+      "tag": "안전",
+      "color": "pink",
+      "label": "AI 사진 검사기"
+    },
+    {
+      "anchor": "power-grid",
+      "tag": "일",
+      "color": "green",
+      "label": "전깃길 푸는 AI"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "captions",
+      "url": "https://aigo.artricx.com/posts/2026-12-12.html#captions",
+      "tag": "생활",
+      "color": "blue",
+      "title": {
+        "text": "유튜브 자동 자막, 새 AI로 더 정확해져요",
+        "phrases": [
+          "유튜브 자동 자막,",
+          "새 AI로",
+          "더 정확해져요"
+        ]
+      },
+      "dek": {
+        "text": "말을 글로 바꾸는 구글의 받아쓰기 AI예요.",
+        "phrases": [
+          "말을 글로 바꾸는",
+          "구글의 받아쓰기 AI예요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_2b9deb55-e418-42ef-af4a-d2475f2c8ba8.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 거실의 크림색 소파에 가족 셋이 나란히 앉아 왼쪽의 텔레비전을 보는 그림. 텔레비전에는 요리 방송과 아래쪽 자막 띠가 나와요. 노란 스웨터의 딸은 잠든 아기를 안고 손가락을 입술에 대고 있고, 가운데 안경 쓴 할아버지는 자막을 읽으며 크게 웃어요. 오른쪽 산호색 옷의 할머니는 리모컨의 소리 끄기 버튼을 누르며 흐뭇하게 웃어요. 창밖에는 초승달이 떠 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-12-captions.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-12-captions.png",
+        "viewBox": "0 0 1080 2454",
+        "title": "한눈에 보기: 2.6% 실시간 받아쓰기에서 틀린 낱말의 비율",
+        "desc": "2.6% 실시간 받아쓰기에서 틀린 낱말의 비율. 구글 · 12월 10일(미국 시각) 발표 · 외부 평가 기준. 88개 실시간으로 알아듣는 언어. 어디에 쓰여요: 유튜브 자동 자막 (쇼츠 포함), 제미나이 앱, 크롬 음성 입력과 실시간 자막 (차례로). 녹음 받아쓰기는: 길이 최대 8시간, 사람 8명까지 구분 (15분 이하 녹음), 낱말 어려운 낱말 1,000개까지 미리 알려 줘요. 알아 두세요: 자막도 틀릴 수 있어요. 약 이름이나 숫자처럼 중요한 말은 소리로 다시 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "2.6%",
+          "what": {
+            "text": "실시간 받아쓰기에서 틀린 낱말의 비율",
+            "phrases": [
+              "실시간 받아쓰기에서",
+              "틀린 낱말의 비율"
+            ]
+          },
+          "source": "구글 · 12월 10일(미국 시각) 발표 · 외부 평가 기준"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "88개",
+            "text": {
+              "text": "실시간으로 알아듣는 언어",
+              "phrases": [
+                "실시간으로",
+                "알아듣는 언어"
+              ]
+            }
+          },
+          {
+            "head": "어디에 쓰여요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "유튜브 자동 자막 (쇼츠 포함)",
+                "phrases": [
+                  "유튜브 자동 자막",
+                  "(쇼츠 포함)"
+                ]
+              },
+              {
+                "text": "제미나이 앱",
+                "phrases": [
+                  "제미나이 앱"
+                ]
+              },
+              {
+                "text": "크롬 음성 입력과 실시간 자막 (차례로)",
+                "phrases": [
+                  "크롬 음성 입력과",
+                  "실시간 자막 (차례로)"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "녹음 받아쓰기는",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "길이",
+                "text": {
+                  "text": "최대 8시간",
+                  "phrases": [
+                    "최대 8시간"
+                  ]
+                }
+              },
+              {
+                "label": "사람",
+                "text": {
+                  "text": "8명까지 구분 (15분 이하 녹음)",
+                  "phrases": [
+                    "8명까지 구분",
+                    "(15분 이하 녹음)"
+                  ]
+                }
+              },
+              {
+                "label": "낱말",
+                "text": {
+                  "text": "어려운 낱말 1,000개까지 미리 알려 줘요",
+                  "phrases": [
+                    "어려운 낱말",
+                    "1,000개까지 미리 알려 줘요"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "자막도 틀릴 수 있어요. 약 이름이나 숫자처럼 중요한 말은 소리로 다시 확인하세요.",
+                "phrases": [
+                  "자막도 틀릴 수 있어요.",
+                  "약 이름이나 숫자처럼",
+                  "중요한 말은",
+                  "소리로 다시 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글이 12월 10일(미국 시각) 말을 글로 바꿔 주는 새 AI 두 가지를 내놨어요. 하나는 말하는 즉시 글로 옮기고, 다른 하나는 긴 녹음 파일을 글로 바꿔요. 이 AI는 벌써 유튜브 자동 자막과 제미나이 앱에 들어갔어요. 짧은 영상인 쇼츠의 자막도 더 정확해진다고 해요. 크롬 브라우저의 음성 입력과 실시간 자막에도 차례로 들어갈 예정이에요.",
+            "nobreak": [
+              "12월 10일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "자동 자막은 AI가 영상 속 말을 듣고 받아 적은 글이에요. 그래서 AI가 잘못 들으면 엉뚱한 글자가 나와요. 새 AI는 외부 평가에서 실시간 받아쓰기의 틀린 낱말 비율이 2.6%였어요. 낱말 100개를 받아 적으면 두세 개쯤 틀린다는 뜻이에요. 실시간으로는 88개 언어를, 녹음 파일은 93개 언어를 알아듣고, 무슨 말인지 스스로 알아내요.",
+            "nobreak": [
+              "2.6%",
+              "100개",
+              "88개",
+              "93개"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "귀가 어두운 분이나, 소리를 켜기 어려운 곳에서 영상을 보는 분에게 도움이 돼요. 외국어 영상을 볼 때도 자막을 믿을 수 있게 돼요. 다만 이번 발표에는 어떤 언어가 들어가는지 목록이 없어서, 우리말 자막이 얼마나 나아질지는 아직 알 수 없어요. 자막은 여전히 틀릴 수 있어요. 약 이름, 숫자, 주소처럼 중요한 말은 소리로 한 번 더 확인하세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 블로그",
+          "date": "12월 10일",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        },
+        {
+          "name": "안드로이드 어소리티",
+          "date": "12월 10일",
+          "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/"
+        },
+        {
+          "name": "더 뉴런",
+          "date": "12월 11일",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_9950d970-f5d7-4fb6-99f4-14eeb8b4ba08.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_9950d970-f5d7-4fb6-99f4-14eeb8b4ba08.mp3"
+      }
+    },
+    {
+      "anchor": "ai-check",
+      "url": "https://aigo.artricx.com/posts/2026-12-12.html#ai-check",
+      "tag": "안전",
+      "color": "pink",
+      "title": {
+        "text": "AI가 만든 사진인지, 구글 검사기가 더 넓게 알아봐요",
+        "phrases": [
+          "AI가 만든 사진인지,",
+          "구글 검사기가",
+          "더 넓게 알아봐요"
+        ]
+      },
+      "dek": {
+        "text": "누가 어떻게 만들고 고쳤는지도 읽어요.",
+        "phrases": [
+          "누가 어떻게 만들고",
+          "고쳤는지도 읽어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200619_ba84fb4d-004a-498d-8bfc-2fd986a50e52.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 바탕 앞에서 두 손만 크게 보이는 그림. 왼손에 든 휴대폰 화면에는 작은 배 위의 낚시꾼이 배보다 큰 물고기를 들어 올린 사진이 있고, 오른손에 든 돋보기로 비춰 보니 물고기 머리 부분이 뭉개지고 녹아내린 듯 이상하게 보여요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-12-ai-check.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-12-ai-check.png",
+        "viewBox": "0 0 1080 2313",
+        "title": "한눈에 보기: 6곳 구글의 보이지 않는 표시 '신스ID'를 함께 쓰는 회사",
+        "desc": "6곳 구글의 보이지 않는 표시 '신스ID'를 함께 쓰는 회사. 구글 · 12월 10일(미국 시각) 발표 기준. 함께 쓰는 회사: 구글, 오픈AI, 엔비디아, 카카오, 애플, 헤이젠 (이번에 새로 함께해요). 이제 검사기가 읽는 것: 신스ID 표시 (원래 하던 일), 만든 곳과 고친 기록 (콘텐츠 자격 증명, 새로), 사진, 영상, 소리 모두. 알아 두세요: 표시가 없다고 진짜라는 뜻은 아니에요. 출처를 꼭 함께 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "6곳",
+          "what": {
+            "text": "구글의 보이지 않는 표시 '신스ID'를 함께 쓰는 회사",
+            "phrases": [
+              "구글의 보이지 않는 표시",
+              "'신스ID'를 함께 쓰는 회사"
+            ]
+          },
+          "source": "구글 · 12월 10일(미국 시각) 발표 기준"
+        },
+        "blocks": [
+          {
+            "head": "함께 쓰는 회사",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "구글, 오픈AI, 엔비디아",
+                "phrases": [
+                  "구글, 오픈AI, 엔비디아"
+                ]
+              },
+              {
+                "text": "카카오, 애플",
+                "phrases": [
+                  "카카오, 애플"
+                ]
+              },
+              {
+                "text": "헤이젠 (이번에 새로 함께해요)",
+                "phrases": [
+                  "헤이젠",
+                  "(이번에 새로 함께해요)"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "이제 검사기가 읽는 것",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "신스ID 표시 (원래 하던 일)",
+                "phrases": [
+                  "신스ID 표시",
+                  "(원래 하던 일)"
+                ]
+              },
+              {
+                "text": "만든 곳과 고친 기록 (콘텐츠 자격 증명, 새로)",
+                "phrases": [
+                  "만든 곳과 고친 기록",
+                  "(콘텐츠 자격 증명, 새로)"
+                ]
+              },
+              {
+                "text": "사진, 영상, 소리 모두",
+                "phrases": [
+                  "사진, 영상, 소리 모두"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "표시가 없다고 진짜라는 뜻은 아니에요. 출처를 꼭 함께 확인하세요.",
+                "phrases": [
+                  "표시가 없다고",
+                  "진짜라는 뜻은 아니에요.",
+                  "출처를 꼭 함께 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글이 12월 10일(미국 시각) 'AI로 만든 것인지' 알아보는 검사기 '신스ID 디텍터'를 더 좋게 바꿨어요. 이 검사기에 사진, 영상, 소리 파일을 올리면 AI로 만든 흔적이 있는지 살펴봐요. 지금까지는 구글이 심어 둔 보이지 않는 표시만 찾았어요. 이제는 파일에 담긴 '콘텐츠 자격 증명'도 함께 읽어요. 누가, 어떤 도구로 만들고, 어떻게 고쳤는지 적힌 기록이에요.",
+            "nobreak": [
+              "12월 10일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "AI로 만든 사진과 영상이 진짜와 거의 구별되지 않을 만큼 좋아졌어요. 그래서 만든 회사마다 눈에 보이지 않는 표시나 기록을 남기고 있어요. 구글의 표시는 오픈AI, 엔비디아, 카카오, 애플도 함께 써요. 이번에 영상 회사 헤이젠이 더해져 구글까지 6곳이 됐어요. 기업들은 구글 클라우드의 검사 기능으로 사진을 한꺼번에 살펴볼 수도 있게 됐어요.",
+            "nobreak": [
+              "6곳"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "믿기 어려운 사진이나 영상을 받으면, 이런 검사기로 AI 흔적을 확인해 볼 수 있어요. 다만 표시나 기록이 없다고 해서 진짜라는 뜻은 아니에요. 표시를 남기지 않는 AI 도구도 많기 때문이에요. 그러니 검사 결과만 믿지 말고, 처음 올린 곳이 어디인지, 믿을 만한 언론도 같은 내용을 전했는지 함께 확인하세요. 돈을 보내라거나 급하다고 재촉하는 영상이라면 더 조심하세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 블로그",
+          "date": "12월 10일",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "name": "안드로이드 어소리티",
+          "date": "12월 10일",
+          "url": "https://www.androidauthority.com/google-synthid-detector-c2pa-update-3745435/"
+        },
+        {
+          "name": "MLQ",
+          "date": "12월 11일",
+          "url": "https://mlq.ai/news/googles-synthid-detector-now-checks-c2pa-credentials-as-heygen-joins/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_b9ec6a31-7271-4674-87e2-5e4ee93ada3f.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_b9ec6a31-7271-4674-87e2-5e4ee93ada3f.mp3"
+      }
+    },
+    {
+      "anchor": "power-grid",
+      "url": "https://aigo.artricx.com/posts/2026-12-12.html#power-grid",
+      "tag": "일",
+      "color": "green",
+      "title": {
+        "text": "전깃길 막힘, AI가 눈 깜짝할 새 풀어요",
+        "phrases": [
+          "전깃길 막힘,",
+          "AI가",
+          "눈 깜짝할 새",
+          "풀어요"
+        ]
+      },
+      "dek": {
+        "text": "아직은 컴퓨터 속 시험 단계예요.",
+        "phrases": [
+          "아직은 컴퓨터 속",
+          "시험 단계예요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200616_f9dbc30e-f24c-42d1-a82d-be0d387cd5d2.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 전력 관제실 그림. 왼쪽 큰 상황판에는 집, 풍력 발전기, 태양광 판을 잇는 전깃줄 지도가 있고, 그중 두 줄이 빨갛게 막혀 있어요. 그 아래 노란 조종대에서 작은 로봇이 스위치를 재빨리 내려 전기를 노란 길로 돌려요. 오른쪽에서는 파란 재킷에 출입증을 건 중년 여성 기술자가 커피잔을 입에 대려다 말고 놀란 얼굴로 상황판을 봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-12-power-grid.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-12-power-grid.png",
+        "viewBox": "0 0 1080 2196",
+        "title": "한눈에 보기: 31% 전깃줄에 넘치던 전기를 줄인 정도",
+        "desc": "31% 전깃줄에 넘치던 전기를 줄인 정도. 구글 딥마인드 · 12월 11일 발표 · 가상 전력망 시험 기준. 21% 스위치를 켜고 끄는 두 번째 AI의 결과. 이렇게 풀어요: 전기가 한 전깃줄에 너무 몰려요, AI가 장치 설정과 스위치를 골라요, 전기가 다른 길로 나뉘어 흘러요. 아직 남은 일: 실제 전력망에서는 쓰지 않았어요, 전문가 검토와 시험이 더 필요해요. 알아 두세요: 우리 집 전기에 당장 달라지는 것은 없어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "31%",
+          "what": {
+            "text": "전깃줄에 넘치던 전기를 줄인 정도",
+            "phrases": [
+              "전깃줄에 넘치던 전기를",
+              "줄인 정도"
+            ]
+          },
+          "source": "구글 딥마인드 · 12월 11일 발표 · 가상 전력망 시험 기준"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "21%",
+            "text": {
+              "text": "스위치를 켜고 끄는 두 번째 AI의 결과",
+              "phrases": [
+                "스위치를 켜고 끄는",
+                "두 번째 AI의 결과"
+              ]
+            }
+          },
+          {
+            "head": "이렇게 풀어요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "전기가 한 전깃줄에 너무 몰려요",
+                "phrases": [
+                  "전기가 한 전깃줄에",
+                  "너무 몰려요"
+                ]
+              },
+              {
+                "text": "AI가 장치 설정과 스위치를 골라요",
+                "phrases": [
+                  "AI가 장치 설정과",
+                  "스위치를 골라요"
+                ]
+              },
+              {
+                "text": "전기가 다른 길로 나뉘어 흘러요",
+                "phrases": [
+                  "전기가",
+                  "다른 길로 나뉘어 흘러요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "아직 남은 일",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "실제 전력망에서는 쓰지 않았어요",
+                "phrases": [
+                  "실제 전력망에서는",
+                  "쓰지 않았어요"
+                ]
+              },
+              {
+                "text": "전문가 검토와 시험이 더 필요해요",
+                "phrases": [
+                  "전문가 검토와",
+                  "시험이 더 필요해요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "우리 집 전기에 당장 달라지는 것은 없어요.",
+                "phrases": [
+                  "우리 집 전기에",
+                  "당장 달라지는 것은",
+                  "없어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글의 AI 연구소 딥마인드가 12월 11일 전기가 다니는 길의 막힘을 푸는 AI 두 가지를 공개했어요. 하나는 전기 흐름을 나누는 장치의 설정을 정하고, 다른 하나는 변전소의 스위치를 켜고 끌지 골라요. 미국 전력망을 본떠 만든 가상 전력망에서 시험했더니, 전깃줄에 넘치던 전기가 31% 줄었어요. 스위치를 고르는 AI는 21%를 줄였어요.",
+            "nobreak": [
+              "12월 11일",
+              "31%",
+              "21%"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "전기는 넉넉해도, 전깃줄이 한곳으로 몰리면 길이 막혀요. 그러면 바람이나 햇빛으로 만든 전기를 버리고, 다른 발전소를 더 돌려야 해서 돈이 많이 들어요. 사람이 쓰는 기존 계산 방법은 경우의 수가 많아 시간이 오래 걸려요. 새 AI는 비슷한 답을 훨씬 빨리 내놨어요. 다만 실제 전력망에서 쓴 것은 아니고, 컴퓨터 속 시험 결과예요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "당장 우리 집 전기가 달라지는 것은 없어요. 딥마인드는 전력망을 운영하는 곳과 함께 더 시험하고 싶다고 밝혔어요. 실제로 쓰이려면 전문가 검토와 긴 시험이 필요해요. 그래도 AI가 글이나 그림을 넘어 전기처럼 생활의 바탕이 되는 시설에도 쓰이기 시작했다는 점은 눈여겨볼 만해요. 전기, 교통, 물류 같은 일을 한다면 이런 흐름을 살펴 두면 좋아요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 딥마인드 블로그",
+          "date": "12월 11일",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        },
+        {
+          "name": "알파시그널",
+          "date": "12월 11일",
+          "url": "https://alphasignal.ai/news/google-deepmind-s-canos-models-cut-power-grid-overloads-31-in-milliseconds"
+        },
+        {
+          "name": "i10x",
+          "date": "12월 11일",
+          "url": "https://i10x.ai/news/deepmind-canos-grid-congestion-ai-phase-shifting-transformers-switches"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_bd846a40-efa9-4402-a0ca-608d672c5492.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261211_200856_bd846a40-efa9-4402-a0ca-608d672c5492.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "자동 자막",
+      "meaning": {
+        "text": "AI가 영상 속 말을 듣고 받아 적어 보여 주는 글",
+        "phrases": [
+          "AI가 영상 속 말을 듣고",
+          "받아 적어 보여 주는 글"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "신스ID",
+      "meaning": {
+        "text": "구글이 AI로 만든 사진·영상·소리에 심어 두는 보이지 않는 표시",
+        "phrases": [
+          "구글이 AI로 만든 사진·영상·소리에",
+          "심어 두는 보이지 않는 표시"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "콘텐츠 자격 증명",
+      "meaning": {
+        "text": "누가, 어떤 도구로 만들고 고쳤는지 파일에 담긴 기록",
+        "phrases": [
+          "누가, 어떤 도구로 만들고",
+          "고쳤는지 파일에 담긴 기록"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "전력망",
+      "meaning": {
+        "text": "발전소에서 집까지 전기를 실어 나르는 전깃줄과 시설 전체",
+        "phrases": [
+          "발전소에서 집까지",
+          "전기를 실어 나르는",
+          "전깃줄과 시설 전체"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "변전소",
+      "meaning": {
+        "text": "전기의 세기를 바꾸고 길을 나누는 시설",
+        "phrases": [
+          "전기의 세기를 바꾸고",
+          "길을 나누는 시설"
+        ]
+      },
+      "color": "green"
+    }
+  ]
+}
