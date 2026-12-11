@@ -67,7 +67,7 @@
      Rules: 4:3 landscape, follow the COMPOSITION exactly, uncluttered. Any phone, tablet or monitor screen must face the person using it, never the viewer from behind the device; the user sees the screen side, the device back faces away from the user. Correct natural anatomy: exactly five fingers on each hand, natural joints, no extra limbs or hands, objects with correct shapes. No text, letters, numbers or logos anywhere.
      ```
    - 특정 작가의 이름이나 캐릭터를 프롬프트에 넣지 않습니다. 실제 인물·실제 로고·글자·회사 캐릭터·실제 작품은 넣지 않습니다(그림 안 글자는 깨져요. 달력은 빈 칸 + 동그라미 하나).
-   - **고르기 전에 직접 확인**: 두 장을 모두 열어 손가락 다섯 개·팔다리 개수·관절, 사물 모양, 화면 방향(기기 화면이 보는 사람 쪽인지), 구도(정한 구도대로인지, 세 그림이 서로 다른지), 글자·숫자·로고, 그림체 이탈(3D·사진풍), 인물 나이를 봅니다. 통과한 것 중 3초 테스트가 더 잘 되는 1장을 고르고, 둘 다 탈락이면 그 소식만 장면을 새로 써서 한 번 더 2장 만듭니다(그래도 안 되면 덜 나쁜 것을 쓰고 PR 설명에 적어요). 결함 있는 그림을 참고 그림으로 넣어 고치지 않습니다.
+   - **고르기 전에 직접 확인**: 두 장을 모두 열어 손가락 다섯 개·팔다리 개수·관절, 사물 모양, 손에 든 작은 물건이 한눈에 무엇인지 알아보이는지(2026-12-12, 운영자 지적: 리모컨이 리모컨으로 안 보임), 화면 방향(기기 화면이 보는 사람 쪽인지), 구도(정한 구도대로인지, 세 그림이 서로 다른지), 글자·숫자·로고, 그림체 이탈(3D·사진풍), 인물 나이를 봅니다. 통과한 것 중 3초 테스트가 더 잘 되는 1장을 고르고, 둘 다 탈락이면 그 소식만 장면을 새로 써서 한 번 더 2장 만듭니다(그래도 안 되면 덜 나쁜 것을 쓰고 PR 설명에 적어요). 결함 있는 그림을 참고 그림으로 넣어 고치지 않습니다.
    - 고른 결과의 원본 주소(`.png`)를 글 페이지의 `story-art` 이미지와 `posts.json`의 `illust`에, `_min.webp` 주소를 `thumb`에 넣습니다. 저장소에 올라가면 GitHub Actions(`fetch-images.yml`)가 그림을 `assets/img/`에 저장하고 주소를 바꿉니다. 이미지 설명(alt)은 장면을 한국어로 적습니다. PR 설명 점검 결과에 소식마다 고른 그림과 고른 까닭을 한 줄씩 적어요.
    - 크레딧이 부족하거나 생성이 실패하면 올리지 말고 PR 설명에 그 사실을 적습니다.
    **인포그래픽 = '한눈에 보기' 카드** (2026-11-18부터. 피그마 '아이고 시안' ⑤ 인포그래픽 v2): 소식마다 `aside.glance` 카드 하나를 `story-top` 다음, `story-body` 앞에 둡니다(예전 `figure.figure` 자리). SVG로 그리지 않습니다. 틀로 삼은 글에 SVG 인포그래픽이 있어도 따라 그리지 않고, 예약 작업 지시문의 '인라인 SVG 인포그래픽을 그린다'도 2026-11-18부터는 이 카드를 만든다는 뜻이에요.
