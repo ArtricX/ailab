@@ -11,8 +11,8 @@
         "anchor": "astra",
         "title": "챗GPT 새 AI,|영상의 소리와 움직임까지|알아들어요",
         "dek": "유료 이용자부터|차례로 들어가요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb_min.webp"
+        "illust": "assets/img/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb.webp",
+        "thumb": "assets/img/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb_min.webp"
       },
       {
         "tag": "생활",
@@ -20,8 +20,8 @@
         "anchor": "gemini-live",
         "title": "제미나이와 말하다가,|글로도|물어볼 수 있어요",
         "dek": "대화를 끊지 않고|바꿔 쓸 수 있대요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201701_d05176f4-7846-4c67-a91d-d5b95570513c.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201701_d05176f4-7846-4c67-a91d-d5b95570513c_min.webp"
+        "illust": "assets/img/hf_20261212_201701_d05176f4-7846-4c67-a91d-d5b95570513c.webp",
+        "thumb": "assets/img/hf_20261212_201701_d05176f4-7846-4c67-a91d-d5b95570513c_min.webp"
       },
       {
         "tag": "생활",
@@ -29,8 +29,8 @@
         "anchor": "trip-plugin",
         "title": "비자 확인부터 예약까지,|제미나이에|여행 도우미가 생겼어요",
         "dek": "필요할 때|골라서 붙여 써요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851_min.webp"
+        "illust": "assets/img/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851.webp",
+        "thumb": "assets/img/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851_min.webp"
       }
     ],
     "keywords": [
