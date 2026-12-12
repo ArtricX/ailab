@@ -1,0 +1,632 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "weekday": "일",
+  "url": "https://aigo.artricx.com/posts/2026-12-13.html",
+  "minutes": 5,
+  "title": {
+    "text": "영상 보는 챗GPT, 글로도 묻는 제미나이, 여행 챙기는 AI",
+    "phrases": [
+      "영상 보는 챗GPT,",
+      "글로도 묻는 제미나이,",
+      "여행 챙기는 AI"
+    ]
+  },
+  "share": {
+    "title": "챗GPT 새 AI, 영상의 소리와 움직임까지 알아들어요 외 2건 · 아이고 12월 13일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 13일 일요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-13.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "astra",
+      "tag": "일",
+      "color": "yellow",
+      "label": "영상 알아듣는 챗GPT"
+    },
+    {
+      "anchor": "gemini-live",
+      "tag": "생활",
+      "color": "blue",
+      "label": "말하다 글로 묻기"
+    },
+    {
+      "anchor": "trip-plugin",
+      "tag": "생활",
+      "color": "green",
+      "label": "여행 도우미"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "astra",
+      "url": "https://aigo.artricx.com/posts/2026-12-13.html#astra",
+      "tag": "일",
+      "color": "yellow",
+      "title": {
+        "text": "챗GPT 새 AI, 영상의 소리와 움직임까지 알아들어요",
+        "phrases": [
+          "챗GPT 새 AI,",
+          "영상의 소리와 움직임까지",
+          "알아들어요"
+        ]
+      },
+      "dek": {
+        "text": "유료 이용자부터 차례로 들어가요.",
+        "phrases": [
+          "유료 이용자부터",
+          "차례로 들어가요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261212_201701_4d56756d-8d37-491b-aec3-8f4c827139fb.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 세탁실 그림. 가운데 흰 드럼 세탁기가 덜덜 흔들리고, 위에 놓인 수건이 미끄러져요. 왼쪽에서 남색 카디건에 안경 쓴 남성이 휴대폰으로 세탁기를 차분하게 찍고 있고, 오른쪽에서 산호색 스웨터의 여성이 두 손으로 귀를 막고 얼굴을 찡그려요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-13-astra.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-13-astra.png",
+        "viewBox": "0 0 1080 2388",
+        "title": "한눈에 보기: 3배 유료 이용자가 새 AI를 쓸 수 있는 양",
+        "desc": "3배 유료 이용자가 새 AI를 쓸 수 있는 양. 오픈AI · 12월 11일(미국 시각) 발표 · 이전 모델과 비교. 24시간 개발자용 도구에서 혼자 일하는 최대 시간. 달라진 점: 말소리, 주변 소리, 움직임을 함께 이해, 이전보다 25% 빨라요, 어려운 일을 오래 붙잡고 풀어요. 누가 먼저 써요: 플러스, 프로, 비즈니스 이용자, 학교와 회사용 요금제 이용자, 무료 이용자는 일정이 아직 없어요. 알아 두세요: 똑똑해져도 틀린 답을 낼 수 있어요. 중요한 내용은 직접 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "3배",
+          "what": {
+            "text": "유료 이용자가 새 AI를 쓸 수 있는 양",
+            "phrases": [
+              "유료 이용자가",
+              "새 AI를 쓸 수 있는 양"
+            ]
+          },
+          "source": "오픈AI · 12월 11일(미국 시각) 발표 · 이전 모델과 비교"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "24시간",
+            "text": {
+              "text": "개발자용 도구에서 혼자 일하는 최대 시간",
+              "phrases": [
+                "개발자용 도구에서",
+                "혼자 일하는",
+                "최대 시간"
+              ]
+            }
+          },
+          {
+            "head": "달라진 점",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "말소리, 주변 소리, 움직임을 함께 이해",
+                "phrases": [
+                  "말소리, 주변 소리,",
+                  "움직임을 함께 이해"
+                ]
+              },
+              {
+                "text": "이전보다 25% 빨라요",
+                "phrases": [
+                  "이전보다",
+                  "25% 빨라요"
+                ]
+              },
+              {
+                "text": "어려운 일을 오래 붙잡고 풀어요",
+                "phrases": [
+                  "어려운 일을",
+                  "오래 붙잡고 풀어요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "누가 먼저 써요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "플러스, 프로, 비즈니스 이용자",
+                "phrases": [
+                  "플러스, 프로,",
+                  "비즈니스 이용자"
+                ]
+              },
+              {
+                "text": "학교와 회사용 요금제 이용자",
+                "phrases": [
+                  "학교와 회사용",
+                  "요금제 이용자"
+                ]
+              },
+              {
+                "text": "무료 이용자는 일정이 아직 없어요",
+                "phrases": [
+                  "무료 이용자는",
+                  "일정이 아직 없어요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "똑똑해져도 틀린 답을 낼 수 있어요. 중요한 내용은 직접 확인하세요.",
+                "phrases": [
+                  "똑똑해져도",
+                  "틀린 답을 낼 수 있어요.",
+                  "중요한 내용은",
+                  "직접 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "오픈AI가 12월 11일(미국 시각) 새 AI 'GPT-6.3 아스트라'를 내놨어요. 이전 모델을 낸 지 24일 만이에요. 이 AI는 영상 속 소리와 움직임을 직접 알아들어요. 챗GPT 유료 이용자에게 차례로 들어가고 있어요. 플러스, 프로, 비즈니스 이용자는 이전보다 3배 많이 쓸 수 있어요.",
+            "nobreak": [
+              "12월 11일",
+              "24일",
+              "3배"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "지금까지 AI는 영상을 볼 때 말을 글로 옮기거나, 사진 몇 장을 뽑아서 봤어요. 그러면 말투나 주변 소리, 작은 움직임을 놓치기 쉬웠어요. 새 AI는 소리와 움직임을 한꺼번에 받아들여서, 누가 어떤 말을 하며 무엇을 하는지 함께 알아봐요. 개발자용 도구에서는 어려운 일을 최대 하루 가까이 혼자 붙잡고 풀 수도 있어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "앞으로는 고장 난 세탁기 소리를 찍어 보여 주고 무엇이 문제인지 묻는 일이 더 쉬워질 수 있어요. 다만 소리와 영상을 알아듣는 기능은 개발자용으로 먼저 열렸고, 챗GPT에는 차례로 들어가요. 무료 이용자가 언제 쓸 수 있는지는 아직 발표되지 않았어요. 똑똑해진 AI도 틀린 답을 낼 수 있으니, 건강이나 돈처럼 중요한 일은 꼭 다시 확인하세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "오픈AI 개발자 커뮤니티 공지",
+          "date": "12월 11일",
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+        },
+        {
+          "name": "9to5맥",
+          "date": "12월 11일",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        },
+        {
+          "name": "더 디코더",
+          "date": "12월 11일",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        },
+        {
+          "name": "이데일리",
+          "date": "12월 12일",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01741686645677864"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261212_201917_107379ef-4fdd-44eb-9e6b-c01b3b6002e1.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261212_201917_107379ef-4fdd-44eb-9e6b-c01b3b6002e1.mp3"
+      }
+    },
+    {
+      "anchor": "gemini-live",
+      "url": "https://aigo.artricx.com/posts/2026-12-13.html#gemini-live",
+      "tag": "생활",
+      "color": "blue",
+      "title": {
+        "text": "제미나이와 말하다가, 글로도 물어볼 수 있어요",
+        "phrases": [
+          "제미나이와 말하다가,",
+          "글로도",
+          "물어볼 수 있어요"
+        ]
+      },
+      "dek": {
+        "text": "대화를 끊지 않고 바꿔 쓸 수 있대요.",
+        "phrases": [
+          "대화를 끊지 않고",
+          "바꿔 쓸 수 있대요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261212_215947_4464fc99-9b56-4854-81a2-e65bfe11b8b6.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261212_215947_4464fc99-9b56-4854-81a2-e65bfe11b8b6.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 밤 거실 그림. 노란 스웨터를 입은 안경 쓴 남성의 어깨 너머로 휴대폰 화면이 보여요. 화면 위쪽에는 AI가 듣고 있다는 동그란 표시가 있고, 아래쪽에는 자판이 올라와 있어 남성이 손가락으로 막 누르려고 해요. 뒤쪽 소파에서는 산호색 카디건의 여성이 잠든 아기를 안고 손가락을 입술에 대며 쉿 해요. 창밖에는 초승달이 떠 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-13-gemini-live.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-13-gemini-live.png",
+        "viewBox": "0 0 1080 2130",
+        "title": "한눈에 보기: 2가지 한 대화 안에서 섞어 쓰는 방법 (말과 글)",
+        "desc": "2가지 한 대화 안에서 섞어 쓰는 방법 (말과 글). 9to5구글 등 보도 · 12월 12일(미국 시각) 기준. 이렇게 써요: 제미나이 앱 첫 화면에서 라이브를 켜요, 말로 묻다가 'Ask Gemini'를 눌러요, 열린 글 칸에 질문을 적어요. 알려진 내용: 기기 안드로이드폰과 아이폰, 대답 글로 물어도 소리로 읽어 줘요, 발표 구글 공식 발표는 아직 없어요. 알아 두세요: 아직 안 보이면 앱을 최신으로 바꿔 보세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "2가지",
+          "what": {
+            "text": "한 대화 안에서 섞어 쓰는 방법 (말과 글)",
+            "phrases": [
+              "한 대화 안에서",
+              "섞어 쓰는 방법 (말과 글)"
+            ]
+          },
+          "source": "9to5구글 등 보도 · 12월 12일(미국 시각) 기준"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 써요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "제미나이 앱 첫 화면에서 라이브를 켜요",
+                "phrases": [
+                  "제미나이 앱 첫 화면에서",
+                  "라이브를 켜요"
+                ]
+              },
+              {
+                "text": "말로 묻다가 'Ask Gemini'를 눌러요",
+                "phrases": [
+                  "말로 묻다가",
+                  "'Ask Gemini'를 눌러요"
+                ]
+              },
+              {
+                "text": "열린 글 칸에 질문을 적어요",
+                "phrases": [
+                  "열린 글 칸에",
+                  "질문을 적어요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "알려진 내용",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "기기",
+                "text": {
+                  "text": "안드로이드폰과 아이폰",
+                  "phrases": [
+                    "안드로이드폰과",
+                    "아이폰"
+                  ]
+                }
+              },
+              {
+                "label": "대답",
+                "text": {
+                  "text": "글로 물어도 소리로 읽어 줘요",
+                  "phrases": [
+                    "글로 물어도",
+                    "소리로 읽어 줘요"
+                  ]
+                }
+              },
+              {
+                "label": "발표",
+                "text": {
+                  "text": "구글 공식 발표는 아직 없어요",
+                  "phrases": [
+                    "구글 공식 발표는",
+                    "아직 없어요"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "아직 안 보이면 앱을 최신으로 바꿔 보세요.",
+                "phrases": [
+                  "아직 안 보이면",
+                  "앱을 최신으로",
+                  "바꿔 보세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글 제미나이 앱의 '제미나이 라이브'가 새 모습으로 바뀌고 있다는 보도가 12월 12일(미국 시각) 나왔어요. 라이브는 AI와 전화하듯 말로 대화하는 기능이에요. 이제 말로 대화하다가 'Ask Gemini' 버튼을 누르면 글 칸이 열려요. 대화를 끝내지 않고 글로 질문을 적을 수 있어요. 아직 구글의 공식 발표는 없어요.",
+            "nobreak": [
+              "12월 12일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "예전에는 말로 묻다가 글로 바꾸려면 라이브를 끄고 다시 시작해야 했어요. 주소나 이름처럼 말로 하기 어려운 것을 적고 싶을 때 불편했어요. 보도에 따르면 새 화면에서는 글로 물어도 AI가 대답을 소리로 읽어 줘요. 말로 끼어들어 대답을 멈추게 할 수도 있어요. 안드로이드폰과 아이폰 모두에서 보였다고 해요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "가족이 자는 밤이나 조용한 곳에서도 말 대신 글로 이어서 물어볼 수 있어요. 어려운 낱말은 적어서 물으니 잘못 알아들을 일도 줄어요. 다만 제미나이 앱 첫 화면에서 라이브를 켤 때만 새 모습이 나오고, 다른 곳에서 켜면 예전 화면이 나온다고 해요. 아직 안 보이면 앱을 최신으로 바꾸고 기다려 보세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5구글",
+          "date": "12월 12일",
+          "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+        },
+        {
+          "name": "렛츠 데이터 사이언스",
+          "date": "12월 12일",
+          "url": "https://letsdatascience.com/news/google-rolls-out-gemini-live-redesign-mixing-typing-and-voic-f9d7d9d0"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261212_201921_c8a3797d-47e9-4602-81fa-5ae20ef38fe1.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261212_201921_c8a3797d-47e9-4602-81fa-5ae20ef38fe1.mp3"
+      }
+    },
+    {
+      "anchor": "trip-plugin",
+      "url": "https://aigo.artricx.com/posts/2026-12-13.html#trip-plugin",
+      "tag": "생활",
+      "color": "green",
+      "title": {
+        "text": "비자 확인부터 예약까지, 제미나이에 여행 도우미가 생겼어요",
+        "phrases": [
+          "비자 확인부터 예약까지,",
+          "제미나이에",
+          "여행 도우미가 생겼어요"
+        ]
+      },
+      "dek": {
+        "text": "필요할 때 골라서 붙여 써요.",
+        "phrases": [
+          "필요할 때",
+          "골라서 붙여 써요."
+        ]
+      },
+      "illustration": {
+        "src": "assets/img/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851.webp",
+        "url": "https://aigo.artricx.com/assets/img/hf_20261212_201659_3b7eea42-085f-40d9-96fd-3d4d0d770851.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 식탁 그림. 앞쪽에 세워 둔 태블릿의 뒷면이 보이고, 그 뒤에 나란히 앉은 부부가 화면을 봐요. 파란 블라우스의 아내는 화면을 가리키며 웃고, 노란 스웨터에 안경 쓴 남편은 파란 여권을 들고 깜짝 놀란 얼굴이에요. 식탁에는 찻잔 두 개, 펼친 지도, 산호색 짐 꼬리표가 놓여 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-13-trip-plugin.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-13-trip-plugin.png",
+        "viewBox": "0 0 1080 2436",
+        "title": "한눈에 보기: 3가지 처음 나온 제미나이 플러그인",
+        "desc": "3가지 처음 나온 제미나이 플러그인. 구글 워크스페이스 블로그 · 12월 10일(미국 시각) 발표 기준. 18세 이 나이 이상만 쓸 수 있어요. 여행 도우미가 하는 일: 갈 곳 추천, 날짜별 일정 짜기, 비행기·숙소 찾기, 가격 알림, 식당과 체험 예약, 짐 목록, 비자·여권 확인. 함께 나온 도우미: 일정·메일 정리 (업무 도우미), 우리 가게 가격 비교 (가게 도우미). 알아 두세요: 비자와 입국 규칙은 대사관 안내로 꼭 다시 확인하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "3가지",
+          "what": {
+            "text": "처음 나온 제미나이 플러그인",
+            "phrases": [
+              "처음 나온",
+              "제미나이 플러그인"
+            ]
+          },
+          "source": "구글 워크스페이스 블로그 · 12월 10일(미국 시각) 발표 기준"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "18세",
+            "text": {
+              "text": "이 나이 이상만 쓸 수 있어요",
+              "phrases": [
+                "이 나이 이상만",
+                "쓸 수 있어요"
+              ]
+            }
+          },
+          {
+            "head": "여행 도우미가 하는 일",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "갈 곳 추천, 날짜별 일정 짜기",
+                "phrases": [
+                  "갈 곳 추천,",
+                  "날짜별 일정 짜기"
+                ]
+              },
+              {
+                "text": "비행기·숙소 찾기, 가격 알림",
+                "phrases": [
+                  "비행기·숙소 찾기,",
+                  "가격 알림"
+                ]
+              },
+              {
+                "text": "식당과 체험 예약",
+                "phrases": [
+                  "식당과",
+                  "체험 예약"
+                ]
+              },
+              {
+                "text": "짐 목록, 비자·여권 확인",
+                "phrases": [
+                  "짐 목록,",
+                  "비자·여권 확인"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "함께 나온 도우미",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "일정·메일 정리 (업무 도우미)",
+                "phrases": [
+                  "일정·메일 정리",
+                  "(업무 도우미)"
+                ]
+              },
+              {
+                "text": "우리 가게 가격 비교 (가게 도우미)",
+                "phrases": [
+                  "우리 가게 가격 비교",
+                  "(가게 도우미)"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "비자와 입국 규칙은 대사관 안내로 꼭 다시 확인하세요.",
+                "phrases": [
+                  "비자와 입국 규칙은",
+                  "대사관 안내로",
+                  "꼭 다시 확인하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글이 12월 10일(미국 시각) 제미나이 앱에 '플러그인'을 내놨어요. 플러그인은 한 가지 일에 필요한 기능을 한데 묶은 도우미예요. 처음 나온 것은 업무, 여행, 가게 도우미 3가지예요. 그중 여행 도우미는 갈 곳을 추천하고, 비행기와 숙소를 찾고, 날짜별 일정을 짜 줘요. 비자와 여권 확인, 짐 목록도 챙겨 줘요.",
+            "nobreak": [
+              "12월 10일",
+              "3가지"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "여행 하나를 준비하려면 여러 앱과 누리집을 오가야 해서 번거로워요. 플러그인은 필요한 기능을 미리 묶어 둬서, 대화창에서 한 번에 부를 수 있게 했어요. 쓰려면 직접 켜야 해요. 앱의 맞춤 설정에서 플러그인을 찾아 더한 뒤, 대화창에 골뱅이(@)와 이름을 적어 불러요. 18세 이상만 쓸 수 있어요.",
+            "nobreak": [
+              "18세"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "여행 계획을 짤 때 일정, 가격 알림, 짐 목록을 한곳에서 챙길 수 있어요. 다만 구글은 어느 나라와 어떤 언어에서 쓸 수 있는지 밝히지 않았어요. 우리나라에서 언제 쓸 수 있을지는 아직 알 수 없어요. 그리고 비자와 입국 규칙은 자주 바뀌어요. AI의 답만 믿지 말고, 대사관이나 외교부 같은 공식 안내로 꼭 다시 확인하세요. 예약과 결제 전에는 날짜와 금액을 직접 살펴보세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 워크스페이스 블로그",
+          "date": "12월 10일",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+        },
+        {
+          "name": "프로파키스타니",
+          "date": "12월 12일",
+          "url": "https://propakistani.pk/2026/12/12/googles-gemini-can-now-check-visa-rules-book-trips-and-compare-your-prices-with-rivals/"
+        },
+        {
+          "name": "우르두포인트",
+          "date": "",
+          "url": "https://www.urdupoint.com/technology/en/detail/artificial-intelligence/gemini-app-gets-plugins-for-travel-planning-visa-checks-and-business-8173.html"
+        }
+      ],
+      "audio": {
+        "src": "assets/audio/hf_20261212_201918_04c1b5df-702c-4538-b366-f7f2b9a1913c.mp3",
+        "url": "https://aigo.artricx.com/assets/audio/hf_20261212_201918_04c1b5df-702c-4538-b366-f7f2b9a1913c.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "지속 작업 모드",
+      "meaning": {
+        "text": "AI가 어려운 일을 몇 시간에서 하루까지 혼자 붙잡고 푸는 방식",
+        "phrases": [
+          "AI가 어려운 일을",
+          "몇 시간에서 하루까지",
+          "혼자 붙잡고 푸는 방식"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "제미나이 라이브",
+      "meaning": {
+        "text": "구글 AI와 전화하듯 말로 대화하는 기능",
+        "phrases": [
+          "구글 AI와",
+          "전화하듯 말로",
+          "대화하는 기능"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "플러그인",
+      "meaning": {
+        "text": "한 가지 일에 필요한 기능을 묶어서 붙여 쓰는 도우미",
+        "phrases": [
+          "한 가지 일에 필요한 기능을",
+          "묶어서 붙여 쓰는 도우미"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "비자",
+      "meaning": {
+        "text": "다른 나라에 들어가도 된다고 그 나라가 내주는 허가",
+        "phrases": [
+          "다른 나라에 들어가도 된다고",
+          "그 나라가 내주는 허가"
+        ]
+      },
+      "color": "green"
+    }
+  ]
+}
