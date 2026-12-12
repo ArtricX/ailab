@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-13",
+      "title": "영상 알아듣는 챗GPT, 말하다 글로 묻는 제미나이, 여행 챙기는 AI",
+      "file": "content/2026-12-13.json",
+      "stories": [
+        {
+          "anchor": "astra",
+          "tag": "일",
+          "color": "yellow",
+          "title": "챗GPT 새 AI, 영상의 소리와 움직임까지 알아들어요"
+        },
+        {
+          "anchor": "gemini-live",
+          "tag": "생활",
+          "color": "blue",
+          "title": "제미나이와 말하다가, 글로도 물어볼 수 있어요"
+        },
+        {
+          "anchor": "trip-plugin",
+          "tag": "생활",
+          "color": "green",
+          "title": "비자 확인부터 예약까지, 제미나이에 여행 도우미가 생겼어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "title": "더 정확해진 유튜브 자막, AI 사진 검사기, 전깃길 막힘 푸는 AI",
       "file": "content/2026-12-12.json",
