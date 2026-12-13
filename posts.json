@@ -11,8 +11,8 @@
         "anchor": "robotaxi",
         "title": "운전석 없는 택시,|15일부터 상암에서|앱으로 불러요",
         "dek": "문 열기부터 내리기까지|앱 하나로 해요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c_min.webp"
+        "illust": "assets/img/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c.webp",
+        "thumb": "assets/img/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c_min.webp"
       },
       {
         "tag": "생활",
@@ -20,8 +20,8 @@
         "anchor": "ai-call",
         "title": "AI가 대신 거는 전화,|내 휴대폰 번호로|뜬대요",
         "dek": "모르는 번호라서|안 받는 일이 줄어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f_min.webp"
+        "illust": "assets/img/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f.webp",
+        "thumb": "assets/img/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f_min.webp"
       },
       {
         "tag": "안전",
@@ -29,8 +29,8 @@
         "anchor": "av-safety",
         "title": "자율주행차,|다친 사람 보험 청구가|95% 적었어요",
         "dek": "미국 도시에서|사람 운전과 견줬어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d_min.webp"
+        "illust": "assets/img/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d.webp",
+        "thumb": "assets/img/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d_min.webp"
       }
     ],
     "keywords": [
