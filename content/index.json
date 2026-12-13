@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-14",
+      "title": "빈 운전석 택시, 내 번호로 거는 AI 전화, 자율주행 안전 성적표",
+      "file": "content/2026-12-14.json",
+      "stories": [
+        {
+          "anchor": "robotaxi",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "운전석 없는 택시, 15일부터 상암에서 앱으로 불러요"
+        },
+        {
+          "anchor": "ai-call",
+          "tag": "생활",
+          "color": "pink",
+          "title": "AI가 대신 거는 전화, 내 휴대폰 번호로 뜬대요"
+        },
+        {
+          "anchor": "av-safety",
+          "tag": "안전",
+          "color": "green",
+          "title": "자율주행차, 다친 사람 보험 청구가 95% 적었어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "title": "영상 보는 챗GPT, 글로도 묻는 제미나이, 여행 챙기는 AI",
       "file": "content/2026-12-13.json",

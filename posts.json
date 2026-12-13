@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "빈 운전석 택시,|내 번호로 거는|AI 전화,|자율주행 안전 성적표",
+    "summary": "서울 상암에서 운전석이 빈 자율주행 택시를 앱으로 부를 수 있어요. AI 비서가 내 010 번호로 대신 전화를 건다는 보도가 있고, 자율주행차가 사람보다 보험 사고 청구가 훨씬 적었다는 연구도 나왔어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "robotaxi",
+        "title": "운전석 없는 택시,|15일부터 상암에서|앱으로 불러요",
+        "dek": "문 열기부터 내리기까지|앱 하나로 해요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_caa7ce43-2248-4d1b-b6d5-9f089e43162c_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "pink",
+        "anchor": "ai-call",
+        "title": "AI가 대신 거는 전화,|내 휴대폰 번호로|뜬대요",
+        "dek": "모르는 번호라서|안 받는 일이 줄어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200348_3dc92e65-3c88-4439-b12b-08f54d6bec6f_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "green",
+        "anchor": "av-safety",
+        "title": "자율주행차,|다친 사람 보험 청구가|95% 적었어요",
+        "dek": "미국 도시에서|사람 운전과 견줬어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261213_200349_de8a54d3-23de-4dea-840f-fd74d897ab4d_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "레벨 4 자율주행",
+        "meaning": "정해진 곳에서는|사람 없이 차가|알아서 달리는 단계"
+      },
+      {
+        "word": "관제 시스템",
+        "meaning": "멀리서 차의 위치와 상태를|한눈에 지켜보는 장치"
+      },
+      {
+        "word": "발신 번호",
+        "meaning": "전화를 건 사람이 누구인지|화면에 보여 주는 번호"
+      },
+      {
+        "word": "보험 청구",
+        "meaning": "사고로 생긴 피해를|보험 회사에|물어 달라고 하는 일"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "영상 보는 챗GPT,|글로도 묻는 제미나이,|여행 챙기는 AI",
     "summary": "오픈AI의 새 AI는 영상 속 소리와 움직임을 직접 알아들어요. 제미나이 라이브에서는 말하다가 글로도 물을 수 있다는 보도가 있고, 제미나이 앱에는 비자 확인부터 예약까지 돕는 여행 도우미가 생겼어요.",
