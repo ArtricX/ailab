@@ -94,9 +94,30 @@ def transcribe_full(path):
     return " ".join(s.text for s in segs)
 
 
+def _ae(s):
+    """음성 인식이 자주 헷갈리는 ㅐ·ㅒ·ㅖ를 ㅔ로 맞춰요(제/재, 새/세, 예요/에요)."""
+    out = []
+    for ch in s:
+        c = ord(ch) - 0xAC00
+        if 0 <= c < 11172:
+            jung = (c % 588) // 28
+            if jung in (1, 3, 7):          # ㅐ ㅒ ㅖ → ㅔ
+                c += (5 - jung) * 28
+            ch = chr(0xAC00 + c)
+        out.append(ch)
+    return "".join(out)
+
+
+def spoken(heard):
+    """받아 적은 글의 숫자·영어(12월, AI)를 녹음 글과 같은 규칙으로 바꿔요."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from tts_text import normalize
+    return normalize(re.sub(r"\b[a-z]{1,6}\b", lambda m: m.group(0).upper(), heard))
+
+
 def best_match(sentence, heard):
     """문장(한글만)과 가장 비슷한 받아 적기 구간을 찾아 (비슷한 정도 0~1, 구간, 다른 곳 목록)."""
-    e, h = hangul(sentence), hangul(heard)
+    e, h = _ae(hangul(sentence)), _ae(hangul(heard))
     if not e:
         return 1.0, "", []
     best = (0.0, "", None)
@@ -120,7 +141,7 @@ def full(dates):
             label = f"{d} {t['anchor']}"
             if not src:
                 lines.append(f"✗ {label}: 녹음이 없어요"); bad += 1; continue
-            heard = transcribe_full(local(src))
+            heard = spoken(transcribe_full(local(src)))
             sents = [p for p in re.split(r"(?<=[.?!])\s+", t["text"].strip()) if hangul(p)]
             low = []
             for s_ in sents:
