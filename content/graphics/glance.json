@@ -403,5 +403,20 @@
     "hash": "fe17baa8d2e1823a",
     "width": 1080,
     "height": 2202
+  },
+  "2026-12-15-air-virus.png": {
+    "hash": "bdb768f964d097f2",
+    "width": 1080,
+    "height": 2349
+  },
+  "2026-12-15-fake-notice.png": {
+    "hash": "2ddf6d979cf1cbd2",
+    "width": 1080,
+    "height": 2346
+  },
+  "2026-12-15-gemini-agent.png": {
+    "hash": "fcc514f3af498104",
+    "width": 1080,
+    "height": 2238
   }
 }

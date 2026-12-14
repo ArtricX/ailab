@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-15",
+      "title": "무료 AI 비서 제미나이 에이전트, 병실 바이러스 찾는 AI, 'AI 감지기' 가짜 공문",
+      "file": "content/2026-12-15.json",
+      "stories": [
+        {
+          "anchor": "gemini-agent",
+          "tag": "생활",
+          "color": "blue",
+          "title": "구글 AI 비서 '제미나이 에이전트', 한국에서 무료로 써요"
+        },
+        {
+          "anchor": "air-virus",
+          "tag": "건강",
+          "color": "green",
+          "title": "병실 공기 속 바이러스, AI가 알아채는 시험을 시작했어요"
+        },
+        {
+          "anchor": "fake-notice",
+          "tag": "안전",
+          "color": "yellow",
+          "title": "'AI 화재감지기 의무' 가짜 공문, 속지 마세요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "빈 운전석 택시, 내 번호로 거는 AI 전화, 자율주행 안전 성적표",
       "file": "content/2026-12-14.json",
