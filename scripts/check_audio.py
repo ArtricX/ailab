@@ -9,6 +9,7 @@
 
 사용법:
   python3 scripts/check_audio.py YYYY-MM-DD [YYYY-MM-DD ...]   그날 글의 data-audio 녹음을 검사
+  python3 scripts/check_audio.py --full YYYY-MM-DD [...]       녹음 전체를 받아 적어 문장마다 글과 견줘요(발음이 뭉개진 곳 찾기)
   python3 scripts/check_audio.py --test                        끊긴 녹음·온전한 녹음으로 검사가 맞게 가려내는지 확인
 문제가 하나라도 있으면 종료 코드 1. 결과는 GITHUB_STEP_SUMMARY가 있으면 거기에도 적어요.
 필요한 것: ffmpeg, pip install faster-whisper
@@ -36,6 +37,14 @@ def local(src):
         urllib.request.urlretrieve(src, tmp)
         return str(tmp)
     return src
+
+
+def _load():
+    global _model
+    if _model is None:
+        from faster_whisper import WhisperModel
+        _model = WhisperModel("small", device="cpu", compute_type="int8")
+    return _model
 
 
 def transcribe_tail(path):
@@ -71,6 +80,84 @@ def check_one(label, src, text):
             + ("" if ok else f" → 끝이 잘렸어요. 이 소식 녹음만 다시 만들어요")
             + f"\n    글의 마지막 문장: {exp}\n    녹음 끝 받아 적기: …{heard.strip()[-80:]}")
     return ok, line
+
+
+FULL_PASS = 1.0    # 글자가 하나라도 다르면 표시해요(음성 인식도 틀릴 수 있어 사람이 들어 봐요)
+
+
+def transcribe_full(path):
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    segs, _ = _load().transcribe(audio, language="ko", beam_size=5, vad_filter=False)
+    return " ".join(s.text for s in segs)
+
+
+def _ae(s):
+    """음성 인식이 자주 헷갈리는 ㅐ·ㅒ·ㅖ를 ㅔ로 맞춰요(제/재, 새/세, 예요/에요)."""
+    out = []
+    for ch in s:
+        c = ord(ch) - 0xAC00
+        if 0 <= c < 11172:
+            jung = (c % 588) // 28
+            if jung in (1, 3, 7):          # ㅐ ㅒ ㅖ → ㅔ
+                c += (5 - jung) * 28
+            ch = chr(0xAC00 + c)
+        out.append(ch)
+    return "".join(out)
+
+
+def spoken(heard):
+    """받아 적은 글의 숫자·영어(12월, AI)를 녹음 글과 같은 규칙으로 바꿔요."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from tts_text import normalize
+    return normalize(re.sub(r"\b[a-z]{1,6}\b", lambda m: m.group(0).upper(), heard))
+
+
+def best_match(sentence, heard):
+    """문장(한글만)과 가장 비슷한 받아 적기 구간을 찾아 (비슷한 정도 0~1, 구간, 다른 곳 목록)."""
+    e, h = _ae(hangul(sentence)), _ae(hangul(heard))
+    if not e:
+        return 1.0, "", []
+    best = (0.0, "", None)
+    for i in range(0, max(1, len(h) - len(e) + 4)):
+        for w in range(max(1, len(e) - 3), len(e) + 4):
+            seg = h[i:i + w]
+            m = difflib.SequenceMatcher(None, e, seg, autojunk=False)
+            r = m.ratio()
+            if r > best[0]:
+                best = (r, seg, m)
+    r, seg, m = best
+    diffs = [] if m is None else [f"{e[a:b] or '∅'}→{seg[c:d] or '∅'}" for op, a, b, c, d in m.get_opcodes() if op != "equal"]
+    return r, seg, diffs
+
+
+def full(dates):
+    """녹음 전체를 받아 적어 문장마다 견줘요. 음성 인식도 틀릴 수 있으니 ✗ 문장은 사람이 들어 봐요."""
+    lines, bad = [], 0
+    for d in dates:
+        for t, src in stories(d):
+            label = f"{d} {t['anchor']}"
+            if not src:
+                lines.append(f"✗ {label}: 녹음이 없어요"); bad += 1; continue
+            heard = spoken(transcribe_full(local(src)))
+            sents = [p for p in re.split(r"(?<=[.?!])\s+", t["text"].strip()) if hangul(p)]
+            low = []
+            for s_ in sents:
+                sc, where, diffs = best_match(s_, heard)
+                if sc < FULL_PASS:
+                    low.append(f"    ✗ {sc:.0%} 글: {s_}\n           들림: {where}  (다른 곳: {', '.join(diffs)})")
+            bad += bool(low)
+            lines.append(f"{'✗' if low else '✓'} {label}: 문장 {len(sents)}개 중 {len(low)}개가 글과 달라요" + ("\n" + "\n".join(low) if low else ""))
+            lines.append(f"    전체 받아 적기: {heard.strip()}")
+    out = "\n".join(lines) + f"\n전체 받아 적기 검사 끝: 다른 문장이 있는 녹음 {bad}개"
+    print(out)
+    summ = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summ:
+        with open(summ, "a", encoding="utf-8") as f:
+            f.write("## 녹음 전체 받아 적기 (문장마다 견주기)\n\n```\n" + out + "\n```\n")
+    return 1 if bad else 0
 
 
 def stories(date):
@@ -130,4 +217,8 @@ if __name__ == "__main__":
     if not a:
         print(__doc__)
         sys.exit(1)
-    sys.exit(test() if a[0] == "--test" else main(a))
+    if a[0] == "--test":
+        sys.exit(test())
+    if a[0] == "--full":
+        sys.exit(full(a[1:]))
+    sys.exit(main(a))
