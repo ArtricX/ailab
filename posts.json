@@ -11,8 +11,8 @@
         "anchor": "gemini-agent",
         "title": "구글 AI 비서|'제미나이 에이전트',|한국에서 무료로 써요",
         "dek": "중요한 일은|내가 눌러야 해요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200241_dba225f5-1872-4f3b-acb4-4cacfec811cc.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200241_dba225f5-1872-4f3b-acb4-4cacfec811cc_min.webp"
+        "illust": "assets/img/hf_20261214_200241_dba225f5-1872-4f3b-acb4-4cacfec811cc.webp",
+        "thumb": "assets/img/hf_20261214_200241_dba225f5-1872-4f3b-acb4-4cacfec811cc_min.webp"
       },
       {
         "tag": "건강",
@@ -20,8 +20,8 @@
         "anchor": "air-virus",
         "title": "병실 공기 속 바이러스,|AI가 알아채는|시험을 시작했어요",
         "dek": "병실 공기의 흐름도|알아서 조절해요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200243_50096f78-975b-4387-8469-c9213022390b.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200243_50096f78-975b-4387-8469-c9213022390b_min.webp"
+        "illust": "assets/img/hf_20261214_200243_50096f78-975b-4387-8469-c9213022390b.webp",
+        "thumb": "assets/img/hf_20261214_200243_50096f78-975b-4387-8469-c9213022390b_min.webp"
       },
       {
         "tag": "안전",
@@ -29,8 +29,8 @@
         "anchor": "fake-notice",
         "title": "'AI 화재감지기 의무'|가짜 공문,|속지 마세요",
         "dek": "소방서는 팩스로|물건을 팔지 않아요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200242_500eb839-b97d-4169-9920-18f18db4416a.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261214_200242_500eb839-b97d-4169-9920-18f18db4416a_min.webp"
+        "illust": "assets/img/hf_20261214_200242_500eb839-b97d-4169-9920-18f18db4416a.webp",
+        "thumb": "assets/img/hf_20261214_200242_500eb839-b97d-4169-9920-18f18db4416a_min.webp"
       }
     ],
     "keywords": [
