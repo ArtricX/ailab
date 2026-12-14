@@ -55,3 +55,9 @@ jobs:
           if [ -z "$DATES" ]; then echo "바뀐 글 없음"; exit 0; fi
           echo "검사할 날짜: $DATES"
           python3 scripts/check_audio.py $DATES
+          echo "DATES=$DATES" >> "$GITHUB_ENV"
+      - name: 녹음 전체 받아 적기 (문장마다 견주기, 참고용)
+        # 음성 인식도 틀릴 수 있어 아직은 실패로 막지 않아요. ✗ 문장은 사람이 들어 봐요.
+        if: always() && env.DATES != ''
+        continue-on-error: true
+        run: python3 scripts/check_audio.py --full $DATES
