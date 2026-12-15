@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-16",
+      "title": "전화로 쓰는 무료 AI, AI 법률 상담 주의, 선생님 AI와 학생 점수",
+      "file": "content/2026-12-16.json",
+      "stories": [
+        {
+          "anchor": "modu-open",
+          "tag": "생활",
+          "color": "pink",
+          "title": "전화로도 쓰는 무료 AI '모두의 AI', 문을 열었어요"
+        },
+        {
+          "anchor": "legal-ai",
+          "tag": "안전",
+          "color": "blue",
+          "title": "AI 법률 상담, 너무 좋게만 말할 수 있어요"
+        },
+        {
+          "anchor": "teacher-ai",
+          "tag": "학교",
+          "color": "green",
+          "title": "선생님용 AI를 들인 지역, 학생 점수가 올랐어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "title": "무료 AI 비서 제미나이 에이전트, 병실 바이러스 찾는 AI, 'AI 감지기' 가짜 공문",
       "file": "content/2026-12-15.json",

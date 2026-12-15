@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "전화로 쓰는|무료 AI,|AI 법률 상담 주의,|선생님 AI와|학생 점수",
+    "summary": "정부의 무료 AI '모두의 AI'가 문을 열어 전화로도 물어볼 수 있어요. 영국 판사들은 AI 법률 상담이 너무 좋게만 말할 수 있다고 알렸고, 미국에서는 선생님용 AI를 들인 지역의 학생 점수가 조금 더 올랐다는 연구가 나왔어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "pink",
+        "anchor": "modu-open",
+        "title": "전화로도 쓰는|무료 AI '모두의 AI',|문을 열었어요",
+        "dek": "앱이 없어도|전화로 물어볼 수 있어요.",
+        "illust": "assets/img/hf_20261215_201606_1ec65982-f247-44ec-821d-681552252ed9.webp",
+        "thumb": "assets/img/hf_20261215_201606_1ec65982-f247-44ec-821d-681552252ed9_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "legal-ai",
+        "title": "AI 법률 상담,|너무 좋게만|말할 수 있어요",
+        "dek": "영국 판사들이|주의할 점을 알렸어요.",
+        "illust": "assets/img/hf_20261215_201604_fcebd72e-e5cf-47b7-b854-3b1a74c5ed14.webp",
+        "thumb": "assets/img/hf_20261215_201604_fcebd72e-e5cf-47b7-b854-3b1a74c5ed14_min.webp"
+      },
+      {
+        "tag": "학교",
+        "color": "green",
+        "anchor": "teacher-ai",
+        "title": "선생님용 AI를|들인 지역,|학생 점수가 올랐어요",
+        "dek": "미국에서 나온|첫 큰 연구예요.",
+        "illust": "assets/img/hf_20261215_201605_eeb2de22-7ffd-447b-9f4f-a114a4b4dfa6.webp",
+        "thumb": "assets/img/hf_20261215_201605_eeb2de22-7ffd-447b-9f4f-a114a4b4dfa6_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "본인 인증",
+        "meaning": "내가 진짜 나라는 것을|휴대폰 등으로|확인하는 일"
+      },
+      {
+        "word": "누리집",
+        "meaning": "인터넷 홈페이지를|부르는 우리말"
+      },
+      {
+        "word": "판례",
+        "meaning": "예전 재판에서 나온|판단"
+      },
+      {
+        "word": "맞춤 수업",
+        "meaning": "학생마다 수준에 맞게|다르게 가르치는 일"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "무료 AI 비서|제미나이 에이전트,|병실 바이러스|찾는 AI,|'AI 감지기' 가짜 공문",
     "summary": "구글이 심부름까지 맡는 AI 비서 '제미나이 에이전트'를 한국에서도 무료로 내놨어요. 병실 공기 속 바이러스를 AI가 알아채는 시험이 시작됐고, 'AI 화재감지기 설치 의무'를 내세운 가짜 공문 사기도 조심해야 해요.",
