@@ -11,8 +11,8 @@
         "anchor": "naver-bird",
         "title": "네이버 AI 비서 '버드',|쇼핑과 예약을|맡아 줘요",
         "dek": "지금은|초대받은 어른만|쓸 수 있어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda_min.webp"
+        "illust": "assets/img/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda.webp",
+        "thumb": "assets/img/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda_min.webp"
       },
       {
         "tag": "학교",
@@ -20,8 +20,8 @@
         "anchor": "school-ai",
         "title": "AI 판별기만 믿고|부정행위로|정하면 안 된대요",
         "dek": "교육부가 내놓은|새 AI 원칙의 초안이에요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975_min.webp"
+        "illust": "assets/img/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975.webp",
+        "thumb": "assets/img/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975_min.webp"
       },
       {
         "tag": "건강",
@@ -29,8 +29,8 @@
         "anchor": "clinic-ai",
         "title": "지역 공공병원 29곳에서|AI가 폐암·뇌졸중 진단을|도왔어요",
         "dek": "정부가 올해 해 본|의료 AI 결과를 알렸어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb_min.webp"
+        "illust": "assets/img/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb.webp",
+        "thumb": "assets/img/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb_min.webp"
       }
     ],
     "keywords": [
