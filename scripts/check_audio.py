@@ -10,6 +10,7 @@
 사용법:
   python3 scripts/check_audio.py YYYY-MM-DD [YYYY-MM-DD ...]   그날 글의 data-audio 녹음을 검사
   python3 scripts/check_audio.py --full YYYY-MM-DD [...]       녹음 전체를 받아 적어 문장마다 글과 견줘요(발음이 뭉개진 곳 찾기)
+  python3 scripts/check_audio.py --sound YYYY-MM-DD [...]      낱말마다 소리가 글과 맞는지 점수로 봐요(받아 적기가 알아서 고쳐 적어 놓치는 발음 찾기)
   python3 scripts/check_audio.py --test                        끊긴 녹음·온전한 녹음으로 검사가 맞게 가려내는지 확인
 문제가 하나라도 있으면 종료 코드 1. 결과는 GITHUB_STEP_SUMMARY가 있으면 거기에도 적어요.
 필요한 것: ffmpeg, pip install faster-whisper
@@ -160,6 +161,91 @@ def full(dates):
     return 1 if bad else 0
 
 
+# ---------- 소리 그대로 검사 ----------
+# 받아 적기(위스퍼)는 '서빌소스도'처럼 잘못 읽은 소리도 문맥에 맞춰 '서비스도'로 고쳐 적어요(2026-12-17 세 번째 소식).
+# 그래서 문맥을 모르는 소리 인식기(wav2vec2)로, 글의 낱말마다 실제 소리와 얼마나 맞는지 점수를 매겨요.
+SOUND_MODEL = "kresnik/wav2vec2-large-xlsr-korean"
+SOUND_LOW = -2.0   # 낱말 점수가 이보다 낮으면 표시해요
+_sound = None
+
+
+def sound_words(path, text):
+    """글의 낱말마다 (낱말, 점수, 시작 초, 끝 초, 소리 그대로 적은 글자)를 돌려줘요. 점수는 0에 가까울수록 좋아요."""
+    global _sound
+    import numpy as np, torch, torchaudio
+    from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
+    if _sound is None:
+        _sound = (Wav2Vec2Processor.from_pretrained(SOUND_MODEL), Wav2Vec2ForCTC.from_pretrained(SOUND_MODEL).eval())
+    proc, model = _sound
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    # 30초씩, 앞뒤 2초를 겹쳐 읽고 겹친 곳은 잘라요
+    sr, step, pad, hop = 16000, 30 * 16000, 2 * 16000, 320
+    outs = []
+    for i in range(0, len(audio), step):
+        a0, a1 = max(0, i - pad), min(len(audio), i + step + pad)
+        x = proc(audio[a0:a1], sampling_rate=sr, return_tensors="pt").input_values
+        with torch.no_grad():
+            lp = torch.log_softmax(model(x).logits[0], -1)
+        b0 = (i - a0) // hop
+        outs.append(lp[b0:b0 + (min(step, len(audio) - i)) // hop])
+    lp = torch.cat(outs)
+    vocab = proc.tokenizer.get_vocab()
+    blank = proc.tokenizer.pad_token_id
+    inv = {v: k for k, v in vocab.items()}
+    words, toks, owner = [], [], []
+    for w in re.findall(r"[가-힣]+", text):
+        ids = [vocab[c] for c in w if c in vocab]
+        words.append(w)
+        for t in ids:
+            toks.append(t); owner.append(len(words) - 1)
+    ali, sc = torchaudio.functional.forced_align(lp[None], torch.tensor([toks]), blank=blank)
+    spans = torchaudio.functional.merge_tokens(ali[0], sc[0], blank=blank)
+    free = lp.max(-1)
+    res = []
+    for k, w in enumerate(words):
+        sp = [s for s, o in zip(spans, owner) if o == k]
+        if not sp:
+            continue
+        a, b = sp[0].start, sp[-1].end
+        # 글자마다 (글의 글자 점수 − 그 자리에서 가장 그럴듯한 소리의 점수)
+        gaps = [float((lp[s.start:s.end, s.token] - free.values[s.start:s.end]).mean()) for s in sp]
+        out, prev = "", None
+        for t in free.indices[max(0, a - 2):b + 2].tolist():
+            if t != prev and t != blank:
+                out += inv[t].replace("|", " ")
+            prev = t
+        res.append((w, sum(gaps) / len(gaps), min(gaps), a * hop / sr, b * hop / sr, out.strip()))
+    return res
+
+
+def sound(dates):
+    lines, bad = [], 0
+    for d in dates:
+        for t, src in stories(d):
+            label = f"{d} {t['anchor']}"
+            if not src:
+                lines.append(f"✗ {label}: 녹음이 없어요"); bad += 1; continue
+            got, n = sound_lines(label, local(src), t["text"])
+            lines += got; bad += n
+    out = "\n".join(lines) + f"\n소리 검사 끝: 들어 볼 낱말 {bad}개"
+    print(out)
+    summ = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summ:
+        with open(summ, "a", encoding="utf-8") as f:
+            f.write("## 소리 그대로 검사 (낱말마다)\n\n```\n" + out + "\n```\n")
+    return 1 if bad else 0
+
+
+def sound_lines(label, path, text):
+    ws = sound_words(path, text)
+    low = sorted((w for w in ws if w[1] < SOUND_LOW), key=lambda w: w[1])
+    lines = [f"{'✗' if low else '✓'} {label}: 낱말 {len(ws)}개 중 {len(low)}개를 들어 봐요"]
+    lines += [f"    {int(a // 60)}:{a % 60:04.1f} 글 '{w}' → 들린 소리 '{h}' (점수 {m:.1f}, 최저 {lo:.1f})" for w, m, lo, a, b, h in low]
+    return lines, len(low)
+
+
 def stories(date):
     texts = json.loads(subprocess.run([sys.executable, str(ROOT / "scripts/tts_text.py"), date],
                                       capture_output=True, text=True, check=True).stdout)
@@ -221,4 +307,6 @@ if __name__ == "__main__":
         sys.exit(test())
     if a[0] == "--full":
         sys.exit(full(a[1:]))
+    if a[0] == "--sound":
+        sys.exit(sound(a[1:]))
     sys.exit(main(a))

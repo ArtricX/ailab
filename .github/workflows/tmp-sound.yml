@@ -1,0 +1,17 @@
+name: 임시 소리 검사 시험
+on:
+  push:
+    branches: [fix/audio-sound-check]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q beautifulsoup4 numpy transformers==4.51.3 && pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: |
+          sed -i 's/^SOUND_LOW = .*/SOUND_LOW = -0.8/' scripts/check_audio.py
+          python3 scripts/check_audio.py --sound 2026-12-17 2026-12-16 2026-12-15 || true
