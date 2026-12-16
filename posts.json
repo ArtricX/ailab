@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "네이버 AI 비서,|과제와 AI 판별기,|지역 병원을 돕는 AI",
+    "summary": "네이버가 쇼핑과 예약을 맡기는 AI 비서 '버드'를 내놓았어요. 교육부는 AI 판별기만 믿고 부정행위로 정하지 말자는 원칙의 초안을 공개했고, 지역 공공병원 29곳에서는 AI가 폐암과 뇌졸중 진단을 도왔어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "green",
+        "anchor": "naver-bird",
+        "title": "네이버 AI 비서 '버드',|쇼핑과 예약을|맡아 줘요",
+        "dek": "지금은|초대받은 사람만|쓸 수 있어요.",
+        "illust": "assets/img/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda.webp",
+        "thumb": "assets/img/hf_20261216_200316_0e4eba69-cf80-4a54-8b00-581c387adfda_min.webp"
+      },
+      {
+        "tag": "학교",
+        "color": "yellow",
+        "anchor": "school-ai",
+        "title": "AI 판별기만 믿고|부정행위로|정하면 안 된대요",
+        "dek": "교육부가 내놓은|새 AI 원칙의 초안이에요.",
+        "illust": "assets/img/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975.webp",
+        "thumb": "assets/img/hf_20261216_200322_d88b057d-72e8-4e37-9c27-eab119870975_min.webp"
+      },
+      {
+        "tag": "건강",
+        "color": "blue",
+        "anchor": "clinic-ai",
+        "title": "지역 공공병원 29곳에서|AI가 폐암·뇌졸중 진단을|도왔어요",
+        "dek": "정부가 올해 해 본|의료 AI 결과를 알렸어요.",
+        "illust": "assets/img/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb.webp",
+        "thumb": "assets/img/hf_20261216_200315_ace0f8c5-488b-4815-9a66-503e95bd41fb_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "AI 비서",
+        "meaning": "부탁한 일을|여러 앱을 오가며|대신하는 AI"
+      },
+      {
+        "word": "AI 판별기",
+        "meaning": "글이나 그림을|AI가 만들었는지|짐작하는 프로그램"
+      },
+      {
+        "word": "초안",
+        "meaning": "확정하기 전에|먼저 보여 주는 안"
+      },
+      {
+        "word": "지방의료원",
+        "meaning": "지역 주민을 위해|시와 도가 세운|공공병원"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "전화로 쓰는|무료 AI,|AI 법률 상담 주의,|선생님 AI와|학생 점수",
     "summary": "정부의 무료 AI '모두의 AI'가 문을 열어 전화로도 물어볼 수 있어요. 영국 판사들은 AI 법률 상담이 너무 좋게만 말할 수 있다고 알렸고, 미국에서는 선생님용 AI를 들인 지역의 학생 점수가 조금 더 올랐다는 연구가 나왔어요.",

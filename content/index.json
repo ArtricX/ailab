@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-17",
+      "title": "네이버 AI 비서, 과제와 AI 판별기, 지역 병원을 돕는 AI",
+      "file": "content/2026-12-17.json",
+      "stories": [
+        {
+          "anchor": "naver-bird",
+          "tag": "생활",
+          "color": "green",
+          "title": "네이버 AI 비서 '버드', 쇼핑과 예약을 맡아 줘요"
+        },
+        {
+          "anchor": "school-ai",
+          "tag": "학교",
+          "color": "yellow",
+          "title": "AI 판별기만 믿고 부정행위로 정하면 안 된대요"
+        },
+        {
+          "anchor": "clinic-ai",
+          "tag": "건강",
+          "color": "blue",
+          "title": "지역 공공병원 29곳에서 AI가 폐암·뇌졸중 진단을 도왔어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "title": "전화로 쓰는 무료 AI, AI 법률 상담 주의, 선생님 AI와 학생 점수",
       "file": "content/2026-12-16.json",
