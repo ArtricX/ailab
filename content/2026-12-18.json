@@ -1,0 +1,642 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "weekday": "금",
+  "url": "https://aigo.artricx.com/posts/2026-12-18.html",
+  "minutes": 5,
+  "title": {
+    "text": "서울 청년 무료 AI, AI를 끄는 구글 검색, 부산의 AI 요양원",
+    "phrases": [
+      "서울 청년 무료 AI,",
+      "AI를 끄는 구글 검색,",
+      "부산의 AI 요양원"
+    ]
+  },
+  "share": {
+    "title": "서울 청년 50만 명, 유료 AI를 1년 동안 무료로 써요 외 2건 · 아이고 12월 18일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 18일 금요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-18.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "seoul-youth-ai",
+      "tag": "돈",
+      "color": "yellow",
+      "label": "청년 무료 AI"
+    },
+    {
+      "anchor": "google-school",
+      "tag": "학교",
+      "color": "pink",
+      "label": "AI 끄는 구글"
+    },
+    {
+      "anchor": "smart-care",
+      "tag": "건강",
+      "color": "green",
+      "label": "AI 요양원"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "seoul-youth-ai",
+      "url": "https://aigo.artricx.com/posts/2026-12-18.html#seoul-youth-ai",
+      "tag": "돈",
+      "color": "yellow",
+      "title": {
+        "text": "서울 청년 50만 명, 유료 AI를 1년 동안 무료로 써요",
+        "phrases": [
+          "서울 청년 50만 명,",
+          "유료 AI를 1년 동안",
+          "무료로 써요"
+        ]
+      },
+      "dek": {
+        "text": "12월 21일부터 신청을 받아요.",
+        "phrases": [
+          "12월 21일부터",
+          "신청을 받아요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200039_11d6afa0-188f-4998-9f08-6fb65aebb70c.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200039_11d6afa0-188f-4998-9f08-6fb65aebb70c.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 부엌 식탁에 세 식구가 나란히 앉은 그림. 가운데 파란 후드 티를 입은 20대 딸이 노트북을 열자 작은 로봇이 나와 빨간 선물 상자를 건네요. 왼쪽의 안경 쓴 아버지는 나도 받을 수 있느냐는 듯 손가락으로 자기를 가리키고, 오른쪽 어머니는 손바닥을 들어 웃으며 말려요. 벽 달력에는 동그라미가 하나 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-18-seoul-youth-ai.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-18-seoul-youth-ai.png",
+        "viewBox": "0 0 1080 2238",
+        "title": "한눈에 보기: 50만 명 유료 AI를 1년 동안 무료로 쓸 서울 청년",
+        "desc": "50만 명 유료 AI를 1년 동안 무료로 쓸 서울 청년. 서울시 · 12월 17일 발표 · 19~29세. 이렇게 신청해요: 먼저 12월 21일 ~ 1월 15일 기초생활수급자 등, 모두 1월 18일 ~ 29일 서울 청년 누구나, 어디 청년몽땅정보통 누리집, 기간 내년 2월부터 1년 동안. 이용권을 거둬 갈 수 있어요: 받고 15일 안에 시작하지 않을 때, 15일 동안 한 번도 안 쓸 때. 알아 두세요: 어떤 회사의 AI인지는 아직 알려지지 않았어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "50만 명",
+          "what": {
+            "text": "유료 AI를 1년 동안 무료로 쓸 서울 청년",
+            "phrases": [
+              "유료 AI를 1년 동안",
+              "무료로 쓸 서울 청년"
+            ]
+          },
+          "source": "서울시 · 12월 17일 발표 · 19~29세"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 신청해요",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "먼저",
+                "text": {
+                  "text": "12월 21일 ~ 1월 15일 기초생활수급자 등",
+                  "phrases": [
+                    "12월 21일 ~ 1월 15일",
+                    "기초생활수급자 등"
+                  ]
+                }
+              },
+              {
+                "label": "모두",
+                "text": {
+                  "text": "1월 18일 ~ 29일 서울 청년 누구나",
+                  "phrases": [
+                    "1월 18일 ~ 29일",
+                    "서울 청년 누구나"
+                  ]
+                }
+              },
+              {
+                "label": "어디",
+                "text": {
+                  "text": "청년몽땅정보통 누리집",
+                  "phrases": [
+                    "청년몽땅정보통 누리집"
+                  ]
+                }
+              },
+              {
+                "label": "기간",
+                "text": {
+                  "text": "내년 2월부터 1년 동안",
+                  "phrases": [
+                    "내년 2월부터",
+                    "1년 동안"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "head": "이용권을 거둬 갈 수 있어요",
+            "head_style": "warn",
+            "type": "list",
+            "style": "x",
+            "items": [
+              {
+                "text": "받고 15일 안에 시작하지 않을 때",
+                "phrases": [
+                  "받고 15일 안에",
+                  "시작하지 않을 때"
+                ]
+              },
+              {
+                "text": "15일 동안 한 번도 안 쓸 때",
+                "phrases": [
+                  "15일 동안",
+                  "한 번도 안 쓸 때"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "어떤 회사의 AI인지는 아직 알려지지 않았어요.",
+                "phrases": [
+                  "어떤 회사의 AI인지는",
+                  "아직 알려지지 않았어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "서울시가 청년 50만 명에게 유료 AI 이용권을 주기로 했어요. 돈을 내야 쓸 수 있는 AI 기능을 1년 동안 무료로 쓰는 거예요. 서울에 사는 19세부터 29세까지가 대상이에요. 태어난 해로는 1998년부터 2008년까지예요. 여기에 드는 266억 원은 12월 16일 서울시의회에서 정해졌어요. AI를 배우는 온라인 수업도 함께 들을 수 있어요.",
+            "nobreak": [
+              "50만 명",
+              "1년",
+              "19세",
+              "29세",
+              "1998년",
+              "2008년",
+              "266억 원",
+              "12월 16일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "AI는 무료로도 쓸 수 있지만, 성능이 더 좋은 기능은 달마다 돈을 내야 할 때가 많아요. 그 돈이 부담스러운 청년은 공부와 취업 준비에서 뒤처질 수 있어요. 서울시는 이 차이를 줄이려고 해요. 그래서 도움이 더 필요한 청년부터 신청을 받아요. 신청이 50만 명을 넘으면 이 청년들을 먼저 뽑고, 나머지는 신청한 순서대로 뽑아요.",
+            "nobreak": [
+              "50만 명"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "집에 20대 청년이 있다면 알려 주세요. 기초생활수급자, 차상위계층, 한부모가족, 장애 청년, 국가보훈대상자는 12월 21일 오전 10시부터 신청해요. 다른 청년은 1월 18일 오전 10시부터 29일까지예요. 신청은 서울시 누리집 '청년몽땅정보통'에서 해요. 이용권을 받으면 15일 안에 꼭 시작하세요. 쓰기 전에는 온라인 윤리 교육도 들어야 해요. 돈이나 비밀번호를 달라는 신청 안내 문자는 의심하세요.",
+            "nobreak": [
+              "12월 21일 오전 10시",
+              "1월 18일 오전 10시",
+              "29일",
+              "15일"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "이투데이",
+          "date": "12월 17일",
+          "url": "https://www.etoday.co.kr/news/view/2662041"
+        },
+        {
+          "name": "경향신문",
+          "date": "12월 17일",
+          "url": "https://www.khan.co.kr/article/202612171258001/"
+        },
+        {
+          "name": "아시아경제",
+          "date": "12월 17일",
+          "url": "https://view.asiae.co.kr/article/2026121708582566515"
+        },
+        {
+          "name": "데일리안",
+          "date": "12월 17일",
+          "url": "https://www.dailian.co.kr/news/view/1713559/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200608_04efc0a2-c6dc-46d8-b87f-6a7c0c69dc4d.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200608_04efc0a2-c6dc-46d8-b87f-6a7c0c69dc4d.mp3"
+      }
+    },
+    {
+      "anchor": "google-school",
+      "url": "https://aigo.artricx.com/posts/2026-12-18.html#google-school",
+      "tag": "학교",
+      "color": "pink",
+      "title": {
+        "text": "구글 검색의 AI, 학교와 부모가 끌 수 있게 돼요",
+        "phrases": [
+          "구글 검색의 AI,",
+          "학교와 부모가",
+          "끌 수 있게 돼요"
+        ]
+      },
+      "dek": {
+        "text": "구글은 어린이 정보 문제로 10억 달러도 내기로 했어요.",
+        "phrases": [
+          "구글은 어린이 정보 문제로",
+          "10억 달러도 내기로 했어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200410_df8b4065-170a-4f64-828a-b0f2ca067110.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200410_df8b4065-170a-4f64-828a-b0f2ca067110.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 교실 그림. 오른쪽에 파란 카디건을 입은 선생님이 벽의 스위치를 눌러 끄며 살짝 웃어요. 왼쪽 작은 의자에는 종이 뭉치를 안은 로봇이 고개를 떨구고 잠들어 있어요. 그 옆에서 두 아이가 돋보기로 지구본을 살피고 고래 그림책을 넘기며 스스로 찾아봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-18-google-school.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-18-google-school.png",
+        "viewBox": "0 0 1080 2223",
+        "title": "한눈에 보기: 10억 달러 구글이 미국 정부에 내기로 한 돈",
+        "desc": "10억 달러 구글이 미국 정부에 내기로 한 돈. 미국 연방거래위원회와 합의 · 12월 16일 · 약 1조 3,500억 원. 이런 AI를 끌 수 있어요: 검색 맨 위에 뜨는 AI 요약, AI와 대화하며 찾는 AI 모드, 사진으로 찾는 구글 렌즈. AI를 꺼도 쓸 수 있어요: 웹 문서 찾기, 이미지와 동영상 찾기, 뉴스 찾기. 알아 두세요: 아직 시작하지 않았어요. 구글은 몇 달 안에 열겠다고 했어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "10억 달러",
+          "what": {
+            "text": "구글이 미국 정부에 내기로 한 돈",
+            "phrases": [
+              "구글이 미국 정부에",
+              "내기로 한 돈"
+            ]
+          },
+          "source": "미국 연방거래위원회와 합의 · 12월 16일 · 약 1조 3,500억 원"
+        },
+        "blocks": [
+          {
+            "head": "이런 AI를 끌 수 있어요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "검색 맨 위에 뜨는 AI 요약",
+                "phrases": [
+                  "검색 맨 위에 뜨는",
+                  "AI 요약"
+                ]
+              },
+              {
+                "text": "AI와 대화하며 찾는 AI 모드",
+                "phrases": [
+                  "AI와 대화하며 찾는",
+                  "AI 모드"
+                ]
+              },
+              {
+                "text": "사진으로 찾는 구글 렌즈",
+                "phrases": [
+                  "사진으로 찾는",
+                  "구글 렌즈"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "AI를 꺼도 쓸 수 있어요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "웹 문서 찾기",
+                "phrases": [
+                  "웹 문서 찾기"
+                ]
+              },
+              {
+                "text": "이미지와 동영상 찾기",
+                "phrases": [
+                  "이미지와 동영상 찾기"
+                ]
+              },
+              {
+                "text": "뉴스 찾기",
+                "phrases": [
+                  "뉴스 찾기"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "아직 시작하지 않았어요. 구글은 몇 달 안에 열겠다고 했어요.",
+                "phrases": [
+                  "아직 시작하지 않았어요.",
+                  "구글은 몇 달 안에",
+                  "열겠다고 했어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글이 검색에서 AI를 끌 수 있는 방식을 내놓기로 했어요. 전 세계 초등학교와 중학교, 고등학교가 고를 수 있어요. 부모도 집에서 자녀 계정에 똑같이 고를 수 있어요. 미국 정부 기관인 연방거래위원회와 합의하면서 나온 약속이에요. 구글은 10억 달러도 내기로 했어요. 어린이 개인정보 보호법을 어겼다는 문제로 낸 돈 가운데 가장 커요.",
+            "nobreak": [
+              "10억 달러"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "연방거래위원회는 구글이 13세보다 어린 아이들에게 AI 챗봇 제미나이를 열어 준 일을 문제 삼았어요. 부모의 허락을 제대로 받지 않았다는 거예요. 구글은 잘못을 인정하지는 않았어요. 학교의 불만도 컸어요. 지난달까지만 해도 구글은 AI를 끄려면 학생 검색까지 막아야 한다고 했거든요. 이번에 그 생각을 바꾼 거예요.",
+            "nobreak": [
+              "13세"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "우리나라 학교와 부모도 쓸 수 있을 것으로 보여요. 구글이 전 세계 학교라고 했기 때문이에요. 다만 언제부터인지는 아직 몰라요. 지금 바로 할 수 있는 일도 있어요. 자녀 계정을 구글 '패밀리 링크' 앱으로 관리한다면, 그 앱에서 제미나이를 끌 수 있어요. 아이를 고르고 관리 메뉴에서 제미나이를 찾으면 돼요. 아이와 함께 AI를 언제 쓸지도 이야기해 보세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "미국 CBS 뉴스",
+          "date": "12월 17일",
+          "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+        },
+        {
+          "name": "미국 PBS·AP",
+          "date": "12월 16일",
+          "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement"
+        },
+        {
+          "name": "포천",
+          "date": "12월 16일",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+        },
+        {
+          "name": "AI타임스",
+          "date": "12월 17일",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218542"
+        },
+        {
+          "name": "구글 도움말",
+          "date": "",
+          "url": "https://support.google.com/gemini/answer/16109150?hl=en"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200608_0bcaceb5-9342-42f6-8450-57c4fb481ebd.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200608_0bcaceb5-9342-42f6-8450-57c4fb481ebd.mp3"
+      }
+    },
+    {
+      "anchor": "smart-care",
+      "url": "https://aigo.artricx.com/posts/2026-12-18.html#smart-care",
+      "tag": "건강",
+      "color": "green",
+      "title": {
+        "text": "부산 요양원 5곳, AI가 기저귀 갈 때와 넘어질 위험을 알려 줘요",
+        "phrases": [
+          "부산 요양원 5곳,",
+          "AI가 기저귀 갈 때와",
+          "넘어질 위험을 알려 줘요"
+        ]
+      },
+      "dek": {
+        "text": "가족은 앱으로 안부를 볼 수 있어요.",
+        "phrases": [
+          "가족은 앱으로",
+          "안부를 볼 수 있어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200040_1c02e945-a182-4c8c-b734-3ed62075fb7b.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200040_1c02e945-a182-4c8c-b734-3ed62075fb7b.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 요양원 그림. 책상 위에 세워 둔 파란 태블릿 뒤에서 산호색 조끼를 입은 50대 요양보호사가 깨끗한 수건을 옆구리에 끼고 일어나 옆방을 살펴요. 열린 문 너머에는 흰머리 할머니가 파란 이불을 덮고 편히 자고, 천장의 작은 센서가 침대 쪽을 살피고 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-18-smart-care.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-18-smart-care.png",
+        "viewBox": "0 0 1080 2163",
+        "title": "한눈에 보기: 5곳 AI와 센서를 들여놓은 부산의 요양원",
+        "desc": "5곳 AI와 센서를 들여놓은 부산의 요양원. 부산시 · 12월 17일 문 연 행사 · 과학기술정보통신부 사업. AI와 센서가 하는 일: 기저귀를 갈 때 알리기, 넘어질 위험 알리기, 숨과 심장 박동 살피기, 말로 남긴 기록을 글로 정리하기. 가족이 앱으로 하는 일: 어르신 건강 상태 보기, 방문 날짜 예약하기. 알아 두세요: 이제 막 시작했어요. 얼마나 도움이 되는지는 더 지켜봐야 해요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "5곳",
+          "what": {
+            "text": "AI와 센서를 들여놓은 부산의 요양원",
+            "phrases": [
+              "AI와 센서를 들여놓은",
+              "부산의 요양원"
+            ]
+          },
+          "source": "부산시 · 12월 17일 문 연 행사 · 과학기술정보통신부 사업"
+        },
+        "blocks": [
+          {
+            "head": "AI와 센서가 하는 일",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "기저귀를 갈 때 알리기",
+                "phrases": [
+                  "기저귀를",
+                  "갈 때 알리기"
+                ]
+              },
+              {
+                "text": "넘어질 위험 알리기",
+                "phrases": [
+                  "넘어질 위험",
+                  "알리기"
+                ]
+              },
+              {
+                "text": "숨과 심장 박동 살피기",
+                "phrases": [
+                  "숨과 심장 박동",
+                  "살피기"
+                ]
+              },
+              {
+                "text": "말로 남긴 기록을 글로 정리하기",
+                "phrases": [
+                  "말로 남긴 기록을",
+                  "글로 정리하기"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "가족이 앱으로 하는 일",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "어르신 건강 상태 보기",
+                "phrases": [
+                  "어르신 건강 상태 보기"
+                ]
+              },
+              {
+                "text": "방문 날짜 예약하기",
+                "phrases": [
+                  "방문 날짜 예약하기"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "이제 막 시작했어요. 얼마나 도움이 되는지는 더 지켜봐야 해요.",
+                "phrases": [
+                  "이제 막 시작했어요.",
+                  "얼마나 도움이 되는지는",
+                  "더 지켜봐야 해요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "부산시가 요양원 5곳에 AI와 센서를 들여놓고 12월 17일 문 여는 행사를 했어요. 기저귀에 달린 센서가 갈아야 할 때를 알려 줘요. 방에 둔 센서는 몸에 닿지 않고도 넘어질 위험을 알아채요. 숨과 심장 박동도 살펴서, AI가 이상한 낌새를 찾아요. 여기에 모두 9억 원이 들었어요.",
+            "nobreak": [
+              "5곳",
+              "12월 17일",
+              "9억 원"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "요양원에서는 적은 사람이 많은 어르신을 돌볼 때가 많아요. 밤에는 방마다 계속 지켜보기도 어려워요. 센서가 먼저 알려 주면 꼭 필요한 때에 바로 갈 수 있어요. 돌본 일을 손으로 적는 시간도 줄어요. 말로 남기면 AI가 글로 정리해 주거든요. 그만큼 어르신 곁에 있는 시간이 늘기를 바라는 거예요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "부산시노인건강센터, 무량수노인요양원, 기장실버홈, 해운대실버홈, 부산진구노인요양센터가 이 5곳이에요. 가족이 여기에 계신다면 안부 앱을 쓰는 방법을 물어보세요. 다른 요양원을 알아볼 때도 이렇게 물어보면 좋아요. \"밤에 넘어지면 어떻게 알아채나요?\" 건강 정보를 모으는 기기이니, 누가 그 정보를 보는지도 함께 확인하세요.",
+            "nobreak": [
+              "5곳"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "국제뉴스",
+          "date": "12월 17일",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784593"
+        },
+        {
+          "name": "코메디닷컴",
+          "date": "12월 17일",
+          "url": "https://kormedi.com/2926229/"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "date": "12월 17일",
+          "url": "https://www.fnnews.com/news/202612171838538889"
+        },
+        {
+          "name": "미디어인뉴스",
+          "date": "12월 17일",
+          "url": "https://www.mediainnews.com/news/articleView.html?idxno=49595"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200609_64b0c6af-7841-4166-aced-acbc026f08b6.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261217_200609_64b0c6af-7841-4166-aced-acbc026f08b6.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "이용권",
+      "meaning": {
+        "text": "서비스를 쓸 수 있게 해 주는 권리",
+        "phrases": [
+          "서비스를 쓸 수 있게",
+          "해 주는 권리"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "합의",
+      "meaning": {
+        "text": "끝까지 다투지 않고 조건을 정해 마무리하는 일",
+        "phrases": [
+          "끝까지 다투지 않고",
+          "조건을 정해 마무리하는 일"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "패밀리 링크",
+      "meaning": {
+        "text": "부모가 자녀의 구글 계정과 휴대폰을 관리하는 앱",
+        "phrases": [
+          "부모가 자녀의",
+          "구글 계정과 휴대폰을",
+          "관리하는 앱"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "센서",
+      "meaning": {
+        "text": "움직임이나 온도 같은 변화를 알아채는 장치",
+        "phrases": [
+          "움직임이나 온도 같은",
+          "변화를 알아채는 장치"
+        ]
+      },
+      "color": "green"
+    }
+  ]
+}
