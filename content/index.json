@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-18",
+      "title": "서울 청년 무료 AI, AI를 끄는 구글 검색, 부산의 AI 요양원",
+      "file": "content/2026-12-18.json",
+      "stories": [
+        {
+          "anchor": "seoul-youth-ai",
+          "tag": "돈",
+          "color": "yellow",
+          "title": "서울 청년 50만 명, 유료 AI를 1년 동안 무료로 써요"
+        },
+        {
+          "anchor": "google-school",
+          "tag": "학교",
+          "color": "pink",
+          "title": "구글 검색의 AI, 학교와 부모가 끌 수 있게 돼요"
+        },
+        {
+          "anchor": "smart-care",
+          "tag": "건강",
+          "color": "green",
+          "title": "부산 요양원 5곳, AI가 기저귀 갈 때와 넘어질 위험을 알려 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "title": "네이버 AI 비서, 과제와 AI 판별기, 지역 병원을 돕는 AI",
       "file": "content/2026-12-17.json",
