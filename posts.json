@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "함께 보는 챗GPT,|AI 쓰면 알리는 법,|AI 특허 찾기",
+    "summary": "챗GPT가 휴대폰 카메라로 함께 보면서 말로 도와줘요. 정부는 대출·채용·진료에 AI를 쓰면 미리 알리게 하는 법을 준비하고 있고, 특허 검색 누리집 '키프리스'에는 쉬운 말로 물어보는 AI가 생겼어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "chatgpt-live",
+        "title": "챗GPT가|카메라로 함께 보며|말로 도와줘요",
+        "dek": "영상 대화는|유료 요금제에서|쓸 수 있어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "pink",
+        "anchor": "ai-notice",
+        "title": "대출·채용·진료에|AI를 쓰면,|미리 알리게 한대요",
+        "dek": "정부가 법을 고칠|초안을 내놓았어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "yellow",
+        "anchor": "easy-patent",
+        "title": "내 아이디어,|이미 특허가 있는지|AI에게 물어봐요",
+        "dek": "특허 검색 누리집|'키프리스'에|생겼어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "요금제",
+        "meaning": "서비스를 쓰고|돈을 내는 방식"
+      },
+      {
+        "word": "AI 기본법",
+        "meaning": "AI를 안전하게 쓰고|키우려고 만든|우리나라 법"
+      },
+      {
+        "word": "딥페이크",
+        "meaning": "AI로 진짜처럼 만든|가짜 영상이나 사진"
+      },
+      {
+        "word": "특허",
+        "meaning": "새로운 발명을 한 사람의|권리를 지켜 주는 제도"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "서울 청년 무료 AI,|AI를 끄는 구글 검색,|부산의 AI 요양원",
     "summary": "서울시가 청년 50만 명에게 유료 AI를 1년 동안 무료로 쓰게 해 줘요. 구글은 학교와 부모가 검색 속 AI를 끌 수 있게 하기로 했고, 부산 요양원 5곳에서는 AI가 기저귀 갈 때와 넘어질 위험을 알려 줘요.",

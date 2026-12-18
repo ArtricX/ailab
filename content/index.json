@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-19",
+      "title": "함께 보는 챗GPT, AI 쓰면 알리는 법, AI 특허 찾기",
+      "file": "content/2026-12-19.json",
+      "stories": [
+        {
+          "anchor": "chatgpt-live",
+          "tag": "생활",
+          "color": "blue",
+          "title": "챗GPT가 카메라로 함께 보며 말로 도와줘요"
+        },
+        {
+          "anchor": "ai-notice",
+          "tag": "안전",
+          "color": "pink",
+          "title": "대출·채용·진료에 AI를 쓰면, 미리 알리게 한대요"
+        },
+        {
+          "anchor": "easy-patent",
+          "tag": "일",
+          "color": "yellow",
+          "title": "내 아이디어, 이미 특허가 있는지 AI에게 물어봐요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "title": "서울 청년 무료 AI, AI를 끄는 구글 검색, 부산의 AI 요양원",
       "file": "content/2026-12-18.json",
