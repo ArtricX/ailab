@@ -19,7 +19,11 @@ import difflib, json, os, pathlib, re, subprocess, sys, tempfile, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TAIL_SEC = 30      # 녹음 끝에서 몇 초를 받아 적을지
 PASS = 0.6         # 마지막 문장 글자의 이만큼이 받아 적은 끝부분에 있으면 통과
-_model = None
+TAIL_MODEL = "small"
+# 전체 받아 적기는 큰 모델로 해요. 작은 모델은 '서비스소스도'로 잘못 읽은 소리를 '서비스도'로
+# 알아서 고쳐 적어 놓쳤고(2026-12-17 세 번째 소식), 멀쩡한 문장도 더 많이 틀리게 적었어요.
+FULL_MODEL = "large-v3-turbo"
+_models = {}
 
 
 def hangul(s):
@@ -39,25 +43,20 @@ def local(src):
     return src
 
 
-def _load():
-    global _model
-    if _model is None:
+def _load(name):
+    if name not in _models:
         from faster_whisper import WhisperModel
-        _model = WhisperModel("small", device="cpu", compute_type="int8")
-    return _model
+        _models[name] = WhisperModel(name, device="cpu", compute_type="int8")
+    return _models[name]
 
 
 def transcribe_tail(path):
-    global _model
-    if _model is None:
-        from faster_whisper import WhisperModel
-        _model = WhisperModel("small", device="cpu", compute_type="int8")
     import numpy as np
     # 소리는 ffmpeg로 직접 풀어서 넘겨요(faster-whisper의 파일 열기 부품과 버전이 엇갈려 멈추는 일을 피해요)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-sseof", f"-{TAIL_SEC}", "-i", path, "-ac", "1", "-ar", "16000",
                           "-f", "s16le", "-"], capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
-    segs, _ = _model.transcribe(audio, language="ko", beam_size=5, vad_filter=False)
+    segs, _ = _load(TAIL_MODEL).transcribe(audio, language="ko", beam_size=5, vad_filter=False)
     return " ".join(s.text for s in segs)
 
 
@@ -90,7 +89,7 @@ def transcribe_full(path):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
-    segs, _ = _load().transcribe(audio, language="ko", beam_size=5, vad_filter=False)
+    segs, _ = _load(FULL_MODEL).transcribe(audio, language="ko", beam_size=5, vad_filter=False)
     return " ".join(s.text for s in segs)
 
 
@@ -134,7 +133,7 @@ def best_match(sentence, heard):
 
 
 def full(dates):
-    """녹음 전체를 받아 적어 문장마다 견줘요. 음성 인식도 틀릴 수 있으니 ✗ 문장은 사람이 들어 봐요."""
+    """녹음 전체를 받아 적어 문장마다 견줘요. ✗ 문장은 하나도 그냥 넘기지 않아요(CLAUDE.md 5-2)."""
     lines, bad = [], 0
     for d in dates:
         for t, src in stories(d):
@@ -208,6 +207,12 @@ def test():
         ok, line = check_one(label, str(ROOT / f), text)
         lines.append(line)
         bad += ok != want
+    # 전체 받아 적기: '서비스도'를 '서비스소스도'로 읽은 12월 17일 녹음에서 그 문장이 ✗로 나와야 해요
+    said = "아이와 청소년의 건강 상담을 돕는 에이아이 서비스도 열 가지 만들었어요."
+    heard = spoken(transcribe_full(str(ROOT / "assets/audio/hf_20261216_200700_2a639038-54a1-4925-8126-ae3cc93a913a.mp3")))
+    sc, _, diffs = best_match(said, heard)
+    lines.append(f"{'✓' if sc < FULL_PASS else '✗'} 잘못 읽은 '서비스도' 찾기: {', '.join(diffs) or '못 찾았어요'}")
+    bad += sc >= FULL_PASS
     lines.append(f"검사 자체 점검: {'통과' if not bad else '실패'}")
     return report(lines, bad)
 

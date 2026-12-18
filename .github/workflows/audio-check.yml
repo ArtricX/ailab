@@ -41,7 +41,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: whisper-small-v1
+          key: whisper-small-turbo-v1
       - name: 검사 도구 자체 점검
         if: github.event_name == 'push'
         run: python3 scripts/check_audio.py --test
@@ -56,8 +56,8 @@ jobs:
           echo "검사할 날짜: $DATES"
           python3 scripts/check_audio.py $DATES
           echo "DATES=$DATES" >> "$GITHUB_ENV"
-      - name: 녹음 전체 받아 적기 (문장마다 견주기, 참고용)
-        # 음성 인식도 틀릴 수 있어 아직은 실패로 막지 않아요. ✗ 문장은 사람이 들어 봐요.
+      - name: 녹음 전체 받아 적기 (문장마다 견주기)
+        # 음성 인식도 틀릴 수 있어 실패로 막지는 않아요. 대신 ✗ 문장은 모두 다시 만들거나 PR 설명에 적어요(CLAUDE.md 5-2).
         if: always() && env.DATES != ''
         continue-on-error: true
         run: python3 scripts/check_audio.py --full $DATES
