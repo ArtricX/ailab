@@ -11,8 +11,8 @@
         "anchor": "chatgpt-live",
         "title": "챗GPT가|카메라로 함께 보며|말로 도와줘요",
         "dek": "영상 대화는|유료 요금제에서|쓸 수 있어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972_min.webp"
+        "illust": "assets/img/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972.webp",
+        "thumb": "assets/img/hf_20261218_200259_201e3af3-7939-4046-b788-917264956972_min.webp"
       },
       {
         "tag": "안전",
@@ -20,8 +20,8 @@
         "anchor": "ai-notice",
         "title": "대출·채용·진료에|AI를 쓰면,|미리 알리게 한대요",
         "dek": "정부가 법을 고칠|초안을 내놓았어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a_min.webp"
+        "illust": "assets/img/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a.webp",
+        "thumb": "assets/img/hf_20261218_200259_4a5f1685-a0f3-4d69-9eb0-5b4446c24d3a_min.webp"
       },
       {
         "tag": "일",
@@ -29,8 +29,8 @@
         "anchor": "easy-patent",
         "title": "내 아이디어,|이미 특허가 있는지|AI에게 물어봐요",
         "dek": "특허 검색 누리집|'키프리스'에|생겼어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610_min.webp"
+        "illust": "assets/img/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610.webp",
+        "thumb": "assets/img/hf_20261218_200259_03427606-9191-446a-8dad-f33473584610_min.webp"
       }
     ],
     "keywords": [
