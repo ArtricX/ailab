@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-20",
+      "title": "AI 대화와 광고, 말로 쓰는 컴퓨터, 은행과 AI 전화",
+      "file": "content/2026-12-20.json",
+      "stories": [
+        {
+          "anchor": "muse-ads",
+          "tag": "안전",
+          "color": "pink",
+          "title": "메타 AI에게 한 말이, 인스타그램 광고에 쓰일 수 있어요"
+        },
+        {
+          "anchor": "voice-pc",
+          "tag": "일",
+          "color": "green",
+          "title": "말로 시키면 챗GPT가 컴퓨터를 대신 눌러 줘요"
+        },
+        {
+          "anchor": "bank-call",
+          "tag": "돈",
+          "color": "blue",
+          "title": "AI 비서에게 맡긴 은행 전화, 중간에 끊길 수 있어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "title": "함께 보는 챗GPT, AI 쓰면 알리는 법, AI 특허 찾기",
       "file": "content/2026-12-19.json",

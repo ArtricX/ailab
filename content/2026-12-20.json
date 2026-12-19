@@ -1,0 +1,605 @@
+{
+  "schema": 1,
+  "date": "2026-12-20",
+  "weekday": "일",
+  "url": "https://aigo.artricx.com/posts/2026-12-20.html",
+  "minutes": 5,
+  "title": {
+    "text": "AI 대화와 광고, 말로 쓰는 컴퓨터, 은행과 AI 전화",
+    "phrases": [
+      "AI 대화와 광고,",
+      "말로 쓰는 컴퓨터,",
+      "은행과 AI 전화"
+    ]
+  },
+  "share": {
+    "title": "메타 AI에게 한 말이, 인스타그램 광고에 쓰일 수 있어요 외 2건 · 아이고 12월 20일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 20일 일요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-20.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "muse-ads",
+      "tag": "안전",
+      "color": "pink",
+      "label": "AI 대화와 광고"
+    },
+    {
+      "anchor": "voice-pc",
+      "tag": "일",
+      "color": "green",
+      "label": "말로 쓰는 컴퓨터"
+    },
+    {
+      "anchor": "bank-call",
+      "tag": "돈",
+      "color": "blue",
+      "label": "은행과 AI 전화"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "muse-ads",
+      "url": "https://aigo.artricx.com/posts/2026-12-20.html#muse-ads",
+      "tag": "안전",
+      "color": "pink",
+      "title": {
+        "text": "메타 AI에게 한 말이, 인스타그램 광고에 쓰일 수 있어요",
+        "phrases": [
+          "메타 AI에게 한 말이,",
+          "인스타그램 광고에",
+          "쓰일 수 있어요"
+        ]
+      },
+      "dek": {
+        "text": "광고에 쓰는 건 빨라도 내년 3월 31일부터예요.",
+        "phrases": [
+          "광고에 쓰는 건",
+          "빨라도",
+          "내년 3월 31일부터예요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_338d5fe3-e447-4cd3-ae9d-fba4def42af3.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_338d5fe3-e447-4cd3-ae9d-fba4def42af3.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 벽 거실 그림. 가운데 소파에 앉은 파란 카디건 차림의 50대 여성이 팔짱을 끼고 한쪽 눈썹을 올린 채 정면을 봐요. 왼쪽의 작은 로봇은 등산화가 그려진 쪽지를 미안한 얼굴로 내밀고, 오른쪽 열린 문으로는 노란 앞치마를 두른 신발 가게 직원이 빨간 등산화를 들고 벌써 들어오고 있어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-20-muse-ads.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-20-muse-ads.png",
+        "viewBox": "0 0 1080 2127",
+        "title": "한눈에 보기: 3월 31일 내년 이날 전에는 광고에 쓰지 않겠대요",
+        "desc": "3월 31일 내년 이날 전에는 광고에 쓰지 않겠대요. 메타 · 12월 18일 발표 · 2027년 기준. 나는 켜져 있을까요: 뮤즈를 이미 쓰는 사람은 내가 켜야 시작, 인스타그램이나 페이스북을 쓰던 사람이 뮤즈를 새로 시작하면 처음부터 켜짐. 이렇게 꺼요: 뮤즈에서 설정을 열어요, '관심사' 연결을 찾아요, 연결을 끊어요. 알아 두세요: 연결을 끊어도 이미 넘어간 정보는 메타가 계속 쓸 수 있어요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "3월 31일",
+          "what": {
+            "text": "내년 이날 전에는 광고에 쓰지 않겠대요",
+            "phrases": [
+              "내년 이날 전에는",
+              "광고에 쓰지 않겠대요"
+            ]
+          },
+          "source": "메타 · 12월 18일 발표 · 2027년 기준"
+        },
+        "blocks": [
+          {
+            "head": "나는 켜져 있을까요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "뮤즈를 이미 쓰는 사람은 내가 켜야 시작",
+                "phrases": [
+                  "뮤즈를 이미 쓰는 사람은",
+                  "내가 켜야 시작"
+                ]
+              },
+              {
+                "text": "인스타그램이나 페이스북을 쓰던 사람이 뮤즈를 새로 시작하면 처음부터 켜짐",
+                "phrases": [
+                  "인스타그램이나",
+                  "페이스북을 쓰던 사람이",
+                  "뮤즈를 새로 시작하면",
+                  "처음부터 켜짐"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "이렇게 꺼요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "뮤즈에서 설정을 열어요",
+                "phrases": [
+                  "뮤즈에서",
+                  "설정을 열어요"
+                ]
+              },
+              {
+                "text": "'관심사' 연결을 찾아요",
+                "phrases": [
+                  "'관심사' 연결을",
+                  "찾아요"
+                ]
+              },
+              {
+                "text": "연결을 끊어요",
+                "phrases": [
+                  "연결을 끊어요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "연결을 끊어도 이미 넘어간 정보는 메타가 계속 쓸 수 있어요.",
+                "phrases": [
+                  "연결을 끊어도",
+                  "이미 넘어간 정보는",
+                  "메타가 계속 쓸 수 있어요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "메타가 12월 18일 AI 비서 '뮤즈'에 새 연결 기능을 넣는다고 발표했어요. 이름은 '관심사'라는 뜻의 '인터레스트'예요. 뮤즈와 나눈 대화에서 내 취향을 짧게 간추려요. 그리고 그 요약을 페이스북과 인스타그램에 넘겨줘요. 넘어간 요약은 추천 영상과 쇼핑 추천, 광고를 고르는 데 쓰여요.",
+            "nobreak": [
+              "12월 18일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "메타는 광고로 돈을 버는 회사예요. 내가 무엇을 좋아하는지 잘 알수록 광고를 더 알맞게 보여 줄 수 있어요. 예를 들어 뮤즈에게 등산화를 물어봤다면, 인스타그램에 등산화 광고가 뜰 수 있는 거예요. 메타는 대화 전체가 아니라 요약만 넘긴다고 해요. 종교나 정치 성향처럼 아주 개인적인 내용은 뺀다고도 했어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "뮤즈는 이달 우리나라에도 나왔어요. 새 기능은 앞으로 며칠에 걸쳐 대부분의 지역에 나온대요. 우리나라가 들어가는지는 발표문에 적혀 있지 않아요. 뮤즈를 쓴다면 설정에서 '관심사' 연결이 켜져 있는지 한번 살펴보세요. 요약을 직접 보고, 빼고 싶은 것만 지울 수도 있어요. 켜기 전에 나눈 대화도 요약에 들어갈 수 있으니, 켤 때는 잘 생각해 보세요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "메타 뮤즈 발표문",
+          "date": "12월 18일",
+          "url": "https://muse.ai/blog/muse-interests-connector"
+        },
+        {
+          "name": "엔가젯",
+          "date": "12월 18일",
+          "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+        },
+        {
+          "name": "맥루머스",
+          "date": "12월 18일",
+          "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_76f2216d-1999-4a81-8b56-6d8726931f60.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_76f2216d-1999-4a81-8b56-6d8726931f60.mp3"
+      }
+    },
+    {
+      "anchor": "voice-pc",
+      "url": "https://aigo.artricx.com/posts/2026-12-20.html#voice-pc",
+      "tag": "일",
+      "color": "green",
+      "title": {
+        "text": "말로 시키면 챗GPT가 컴퓨터를 대신 눌러 줘요",
+        "phrases": [
+          "말로 시키면",
+          "챗GPT가 컴퓨터를",
+          "대신 눌러 줘요"
+        ]
+      },
+      "dek": {
+        "text": "윈도우 컴퓨터에서도 쓸 수 있게 됐어요.",
+        "phrases": [
+          "윈도우 컴퓨터에서도",
+          "쓸 수 있게 됐어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201809_6f7f77d6-1d3b-4225-bdcb-cf6a32e65dd9.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201809_6f7f77d6-1d3b-4225-bdcb-cf6a32e65dd9.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "초록 벽 부엌 그림. 노란 식탁에 놓인 파란 노트북의 뒷면 너머로, 빨간 고무장갑을 낀 50대 여성이 김치를 버무리며 즐겁게 말하고 있어요. 옆에 앉은 작은 로봇은 노트북 화면을 보면서 마우스를 대신 눌러요. 창밖에는 눈이 내려요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-20-voice-pc.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-20-voice-pc.png",
+        "viewBox": "0 0 1080 2073",
+        "title": "한눈에 보기: 1시간 플러스 요금제로 일주일에 써 볼 수 있는 시간",
+        "desc": "1시간 플러스 요금제로 일주일에 써 볼 수 있는 시간. 오픈AI · 12월 18일 · 1월 초까지 여는 체험 행사. 같은 일을 하는 데 걸린 시간: 예전 챗GPT 기능 11분, 스카이다이브 2분. 막대가 짧을수록 빨라요. 오픈AI가 직접 잰 평균이에요. 이렇게 멈춰요: '멈춤' 단추 누르기, 키보드의 Esc를 두 번 누르기. 알아 두세요: 켜 두는 동안 AI가 내 화면을 봐요. 은행 화면이나 비밀번호 메모는 닫아 두세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "1시간",
+          "what": {
+            "text": "플러스 요금제로 일주일에 써 볼 수 있는 시간",
+            "phrases": [
+              "플러스 요금제로",
+              "일주일에 써 볼 수 있는 시간"
+            ]
+          },
+          "source": "오픈AI · 12월 18일 · 1월 초까지 여는 체험 행사"
+        },
+        "blocks": [
+          {
+            "head": "같은 일을 하는 데 걸린 시간",
+            "head_style": "",
+            "type": "bars",
+            "items": [
+              {
+                "label": "예전 챗GPT 기능",
+                "value": "11분",
+                "ratio": 1.0,
+                "main": false
+              },
+              {
+                "label": "스카이다이브",
+                "value": "2분",
+                "ratio": 0.18,
+                "main": true
+              }
+            ],
+            "note": "막대가 짧을수록 빨라요. 오픈AI가 직접 잰 평균이에요."
+          },
+          {
+            "head": "이렇게 멈춰요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "'멈춤' 단추 누르기",
+                "phrases": [
+                  "'멈춤' 단추 누르기"
+                ]
+              },
+              {
+                "text": "키보드의 Esc를 두 번 누르기",
+                "phrases": [
+                  "키보드의 Esc를",
+                  "두 번 누르기"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "켜 두는 동안 AI가 내 화면을 봐요. 은행 화면이나 비밀번호 메모는 닫아 두세요.",
+                "phrases": [
+                  "켜 두는 동안",
+                  "AI가 내 화면을 봐요.",
+                  "은행 화면이나",
+                  "비밀번호 메모는",
+                  "닫아 두세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "챗GPT에게 말하면 컴퓨터를 대신 움직여 주는 기능이 있어요. 이름은 '스카이다이브'예요. 애플 컴퓨터인 맥에 먼저 나왔고, 12월 18일에는 윈도우 컴퓨터에도 나왔어요. 챗GPT가 화면을 보면서 마우스를 누르고 글자를 쳐요. 말로 시켜도 되고 글로 시켜도 돼요. 어디를 눌러야 하는지 화면에 동그라미를 그려 알려 주기도 해요.",
+            "nobreak": [
+              "12월 18일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "컴퓨터는 할 줄 알면 편하지만, 처음 배우기는 어려워요. 단추가 어디 있는지 몰라서 헤매는 일도 많아요. 이제는 단추 자리를 외우는 대신, 하고 싶은 일을 말하면 되는 거예요. 예전에도 비슷한 기능이 있었지만 느렸어요. 오픈AI는 같은 일을 하는 시간이 11분에서 2분쯤으로 줄었다고 해요.",
+            "nobreak": [
+              "11분",
+              "2분"
+            ]
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "챗GPT 무료 이용자는 아직 쓸 수 없어요. 유료인 플러스 요금제를 쓴다면 일주일에 1시간까지 더 내는 돈 없이 써 볼 수 있어요. 체험은 우리 시각으로 1월 3일 새벽에 끝나요. 유럽의 여러 나라는 빠졌고, 준비된 사람부터 차례로 열려요. 메일을 보내거나 파일을 지우기 전에는 몇 초 멈춰서 살펴볼 시간을 줘요. 그래도 처음에는 옆에서 지켜보면서 쉬운 일부터 시켜 보세요.",
+            "nobreak": [
+              "1시간",
+              "1월 3일"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "오픈AI 발표문",
+          "date": "12월 18일 고침",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "name": "오픈AI 도움말",
+          "date": "",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+        },
+        {
+          "name": "유나이트AI",
+          "date": "12월 18일",
+          "url": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/"
+        },
+        {
+          "name": "MLQ",
+          "date": "12월 18일",
+          "url": "https://mlq.ai/news/openai-brings-skydive-to-windows-and-gives-plus-users-a-free-hour-a-week/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_24853105-7cbd-4412-ab79-adf5cdbbfa8c.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_24853105-7cbd-4412-ab79-adf5cdbbfa8c.mp3"
+      }
+    },
+    {
+      "anchor": "bank-call",
+      "url": "https://aigo.artricx.com/posts/2026-12-20.html#bank-call",
+      "tag": "돈",
+      "color": "blue",
+      "title": {
+        "text": "AI 비서에게 맡긴 은행 전화, 중간에 끊길 수 있어요",
+        "phrases": [
+          "AI 비서에게 맡긴",
+          "은행 전화,",
+          "중간에 끊길 수 있어요"
+        ]
+      },
+      "dek": {
+        "text": "은행 일은 내가 직접 거는 편이 빨라요.",
+        "phrases": [
+          "은행 일은",
+          "내가 직접 거는 편이",
+          "빨라요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_0db5dbba-5b77-4de5-ac0e-942427020f1c.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_0db5dbba-5b77-4de5-ac0e-942427020f1c.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 거실 그림. 왼쪽의 작은 로봇은 노란 전화기의 수화기를 귀에서 떼고, 전화가 끊겨 놀란 얼굴로 바라봐요. 오른쪽 소파에 앉은 빨간 카디건 차림의 60대 남성은 파란 통장을 무릎에 올려놓고, 웃으며 수화기를 달라고 손을 내밀어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-20-bank-call.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-20-bank-call.png",
+        "viewBox": "0 0 1080 2232",
+        "title": "한눈에 보기: 2,039건 11월에 은행 5곳이 받은 AI 비서 전화",
+        "desc": "2,039건 11월에 은행 5곳이 받은 AI 비서 전화. 국민일보 보도 · 12월 15일 · 5대 은행 합계. 61건 10월에는 이만큼이었어요. 통화를 끝내는 은행: KB국민은행, 우리은행, 하나은행. 간단한 것만 알려 주는 은행: 신한은행, NH농협은행. 알아 두세요: 카드를 잃어버렸을 때는 AI에게 맡기지 말고 바로 직접 전화하세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "2,039건",
+          "what": {
+            "text": "11월에 은행 5곳이 받은 AI 비서 전화",
+            "phrases": [
+              "11월에 은행 5곳이 받은",
+              "AI 비서 전화"
+            ]
+          },
+          "source": "국민일보 보도 · 12월 15일 · 5대 은행 합계"
+        },
+        "blocks": [
+          {
+            "type": "stat",
+            "num": "61건",
+            "text": {
+              "text": "10월에는 이만큼이었어요",
+              "phrases": [
+                "10월에는",
+                "이만큼이었어요"
+              ]
+            }
+          },
+          {
+            "head": "통화를 끝내는 은행",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "KB국민은행",
+                "phrases": [
+                  "KB국민은행"
+                ]
+              },
+              {
+                "text": "우리은행",
+                "phrases": [
+                  "우리은행"
+                ]
+              },
+              {
+                "text": "하나은행",
+                "phrases": [
+                  "하나은행"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "간단한 것만 알려 주는 은행",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "신한은행",
+                "phrases": [
+                  "신한은행"
+                ]
+              },
+              {
+                "text": "NH농협은행",
+                "phrases": [
+                  "NH농협은행"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "카드를 잃어버렸을 때는 AI에게 맡기지 말고 바로 직접 전화하세요.",
+                "phrases": [
+                  "카드를 잃어버렸을 때는",
+                  "AI에게 맡기지 말고",
+                  "바로 직접 전화하세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "요즘은 AI 비서가 사람 대신 전화를 걸어 줘요. 은행에도 이런 전화가 크게 늘었어요. 큰 은행 5곳이 받은 AI 비서 전화는 10월에 61건이었어요. 11월에는 2,039건으로 늘었어요. 그래서 국민은행과 우리은행, 하나은행은 AI 비서인 것을 알면 상담이 어렵다고 말하고 통화를 끝내요. 신한은행과 농협은행은 지점 위치처럼 누구나 볼 수 있는 것만 알려 줘요.",
+            "nobreak": [
+              "5곳",
+              "10월",
+              "61건",
+              "11월",
+              "2,039건"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "은행은 전화한 사람이 진짜 손님인지 꼭 확인해야 해요. 그런데 AI가 전화하면, 손님이 정말 시킨 일인지 알 방법이 없어요. 나쁜 사람이 남의 정보를 훔쳐서 AI에게 시킬 수도 있어요. AI가 같은 질문을 자꾸 되풀이하면 다른 손님이 오래 기다리는 문제도 있고요. 은행들이 함께 따르는 규칙은 아직 없어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "통장 내역을 보거나 계좌를 없애는 일은 직접 전화하거나 은행 앱에서 하세요. 특히 카드를 잃어버렸거나 모르는 돈이 빠져나갔다면 바로 직접 걸어야 해요. AI 비서에게 계좌 비밀번호나 주민등록번호를 알려 주는 일은 피하세요. AI 비서에게는 식당 예약처럼 본인 확인이 필요 없는 전화를 맡기는 편이 좋아요. 정부는 내년 1월부터 AI가 금융 일을 대신하는 서비스를 작게 시험해 볼 계획이에요.",
+            "nobreak": [
+              "1월"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "국민일보",
+          "date": "12월 15일",
+          "url": "https://www.kmib.co.kr/article/20261214501764"
+        },
+        {
+          "name": "이코노믹리뷰",
+          "date": "12월 11일",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=760542"
+        },
+        {
+          "name": "헤럴드경제",
+          "date": "12월 10일",
+          "url": "https://www.heraldk.com/article/2026120918510322901"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_af854b30-df53-4d26-a474-f4c9b2b96fc7.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_202126_af854b30-df53-4d26-a474-f4c9b2b96fc7.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "맞춤 광고",
+      "meaning": {
+        "text": "내 관심사에 맞춰 골라 보여 주는 광고",
+        "phrases": [
+          "내 관심사에 맞춰",
+          "골라 보여 주는 광고"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "관심사 연결",
+      "meaning": {
+        "text": "AI 비서가 알게 된 내 취향을 다른 앱에 넘겨주는 기능",
+        "phrases": [
+          "AI 비서가 알게 된 내 취향을",
+          "다른 앱에 넘겨주는 기능"
+        ]
+      },
+      "color": "pink"
+    },
+    {
+      "word": "윈도우",
+      "meaning": {
+        "text": "많은 컴퓨터에 깔린 마이크로소프트의 기본 프로그램",
+        "phrases": [
+          "많은 컴퓨터에 깔린",
+          "마이크로소프트의",
+          "기본 프로그램"
+        ]
+      },
+      "color": "green"
+    },
+    {
+      "word": "AI 비서",
+      "meaning": {
+        "text": "부탁한 일을 사람 대신 해 주는 AI",
+        "phrases": [
+          "부탁한 일을",
+          "사람 대신 해 주는 AI"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "본인 확인",
+      "meaning": {
+        "text": "전화한 사람이 진짜 그 사람인지 살펴보는 일",
+        "phrases": [
+          "전화한 사람이",
+          "진짜 그 사람인지",
+          "살펴보는 일"
+        ]
+      },
+      "color": "blue"
+    }
+  ]
+}

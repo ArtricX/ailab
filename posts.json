@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "AI 대화와 광고,|말로 쓰는 컴퓨터,|은행과 AI 전화",
+    "summary": "메타의 AI 비서 '뮤즈'와 나눈 대화 요약이 인스타그램과 페이스북 광고에 쓰일 수 있어요. 말로 시키면 컴퓨터를 대신 움직이는 챗GPT 기능은 윈도우에도 나왔고, AI 비서가 대신 건 은행 전화는 중간에 끊기는 일이 늘었어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "안전",
+        "color": "pink",
+        "anchor": "muse-ads",
+        "title": "메타 AI에게 한 말이,|인스타그램 광고에|쓰일 수 있어요",
+        "dek": "광고에 쓰는 건|빨라도|내년 3월 31일부터예요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_338d5fe3-e447-4cd3-ae9d-fba4def42af3.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_338d5fe3-e447-4cd3-ae9d-fba4def42af3_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "green",
+        "anchor": "voice-pc",
+        "title": "말로 시키면|챗GPT가 컴퓨터를|대신 눌러 줘요",
+        "dek": "윈도우 컴퓨터에서도|쓸 수 있게 됐어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201809_6f7f77d6-1d3b-4225-bdcb-cf6a32e65dd9.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201809_6f7f77d6-1d3b-4225-bdcb-cf6a32e65dd9_min.webp"
+      },
+      {
+        "tag": "돈",
+        "color": "blue",
+        "anchor": "bank-call",
+        "title": "AI 비서에게 맡긴|은행 전화,|중간에 끊길 수 있어요",
+        "dek": "은행 일은|내가 직접 거는 편이|빨라요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_0db5dbba-5b77-4de5-ac0e-942427020f1c.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261219_201807_0db5dbba-5b77-4de5-ac0e-942427020f1c_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "맞춤 광고",
+        "meaning": "내 관심사에 맞춰|골라 보여 주는 광고"
+      },
+      {
+        "word": "관심사 연결",
+        "meaning": "AI 비서가 알게 된 내 취향을|다른 앱에 넘겨주는 기능"
+      },
+      {
+        "word": "윈도우",
+        "meaning": "많은 컴퓨터에 깔린|마이크로소프트의|기본 프로그램"
+      },
+      {
+        "word": "AI 비서",
+        "meaning": "부탁한 일을|사람 대신 해 주는 AI"
+      },
+      {
+        "word": "본인 확인",
+        "meaning": "전화한 사람이|진짜 그 사람인지|살펴보는 일"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "함께 보는 챗GPT,|AI 쓰면 알리는 법,|AI 특허 찾기",
     "summary": "챗GPT가 휴대폰 카메라로 함께 보면서 말로 도와줘요. 정부는 대출·채용·진료에 AI를 쓰면 미리 알리게 하는 법을 준비하고 있고, 특허 검색 누리집 '키프리스'에는 쉬운 말로 물어보는 AI가 생겼어요.",
