@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-21",
+      "title": "무료 AI로 등본 떼기, AI로 만난 시인, 만화가 된 공부 자료",
+      "file": "content/2026-12-21.json",
+      "stories": [
+        {
+          "anchor": "modu-docs",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "등본 떼기와 기차표, 무료 AI에게 말로 부탁해요"
+        },
+        {
+          "anchor": "poet-ai",
+          "tag": "창작",
+          "color": "blue",
+          "title": "세상을 떠난 시인 이상, AI로 돌아와 말을 걸어요"
+        },
+        {
+          "anchor": "note-comic",
+          "tag": "학교",
+          "color": "pink",
+          "title": "딱딱한 공부 자료를, 구글 AI가 만화로 바꿔 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "title": "AI 대화와 광고, 말로 쓰는 컴퓨터, 은행과 AI 전화",
       "file": "content/2026-12-20.json",

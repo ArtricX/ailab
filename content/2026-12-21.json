@@ -1,0 +1,647 @@
+{
+  "schema": 1,
+  "date": "2026-12-21",
+  "weekday": "월",
+  "url": "https://aigo.artricx.com/posts/2026-12-21.html",
+  "minutes": 5,
+  "title": {
+    "text": "무료 AI로 등본 떼기, AI로 만난 시인, 만화가 된 공부 자료",
+    "phrases": [
+      "무료 AI로 등본 떼기,",
+      "AI로 만난 시인,",
+      "만화가 된 공부 자료"
+    ]
+  },
+  "share": {
+    "title": "등본 떼기와 기차표, 무료 AI에게 말로 부탁해요 외 2건 · 아이고 12월 21일",
+    "description": "누구나 읽는 아침 AI 소식, 2026년 12월 21일 월요일",
+    "image": "https://artricx.github.io/ailab/assets/og/2026-12-21.jpg"
+  },
+  "chips": [
+    {
+      "anchor": "modu-docs",
+      "tag": "생활",
+      "color": "yellow",
+      "label": "등본 떼는 AI"
+    },
+    {
+      "anchor": "poet-ai",
+      "tag": "창작",
+      "color": "blue",
+      "label": "AI로 만난 시인"
+    },
+    {
+      "anchor": "note-comic",
+      "tag": "학교",
+      "color": "pink",
+      "label": "만화로 공부하기"
+    }
+  ],
+  "stories": [
+    {
+      "anchor": "modu-docs",
+      "url": "https://aigo.artricx.com/posts/2026-12-21.html#modu-docs",
+      "tag": "생활",
+      "color": "yellow",
+      "title": {
+        "text": "등본 떼기와 기차표, 무료 AI에게 말로 부탁해요",
+        "phrases": [
+          "등본 떼기와 기차표,",
+          "무료 AI에게",
+          "말로 부탁해요"
+        ]
+      },
+      "dek": {
+        "text": "세 서비스 가운데 두 곳에서 할 수 있어요.",
+        "phrases": [
+          "세 서비스 가운데",
+          "두 곳에서 할 수 있어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200451_cf0b6ae3-36c9-4108-969e-7507820343af.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200451_cf0b6ae3-36c9-4108-969e-7507820343af.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "노란 벽 부엌 그림. 왼쪽에 앉은 산호색 카디건 차림의 50대 여성이 휴대폰에 대고 편안하게 말해요. 식탁 가운데의 작은 로봇은 빨간 도장이 찍힌 서류와 기차표를 두 손에 들어 보여요. 오른쪽의 안경 쓴 남성은 파란 점퍼에 목도리와 털모자까지 갖추고 나가려다가, 식탁을 짚고 깜짝 놀란 얼굴로 서류를 봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-21-modu-docs.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-21-modu-docs.png",
+        "viewBox": "0 0 1080 2454",
+        "title": "한눈에 보기: 1만 5,032건 '모두의 AI'로 하루 평균 뗀 증명서",
+        "desc": "1만 5,032건 '모두의 AI'로 하루 평균 뗀 증명서. 과학기술정보통신부 · 12월 18일 발표 · 문 연 뒤 사흘. 어디서 되나요: 톡톡박사: 등본, 기차표, 에이닷올: 등본, 기차표, 이음큐브: 둘 다 아직 준비 중. 톡톡박사로 등본 떼기: 카카오톡 더보기에서 '톡톡박사'를 열어요, '주민등록등본 발급해 줘'라고 말하거나 써요, 본인 인증을 해요, 카카오톡 증명서함에서 꺼내 봐요. 알아 두세요: 기차표는 결제하기 전에 날짜와 시간을 한 번 더 보세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "1만 5,032건",
+          "what": {
+            "text": "'모두의 AI'로 하루 평균 뗀 증명서",
+            "phrases": [
+              "'모두의 AI'로",
+              "하루 평균 뗀 증명서"
+            ]
+          },
+          "source": "과학기술정보통신부 · 12월 18일 발표 · 문 연 뒤 사흘"
+        },
+        "blocks": [
+          {
+            "head": "어디서 되나요",
+            "head_style": "",
+            "type": "list",
+            "style": "dot",
+            "items": [
+              {
+                "text": "톡톡박사: 등본, 기차표",
+                "phrases": [
+                  "톡톡박사: 등본, 기차표"
+                ]
+              },
+              {
+                "text": "에이닷올: 등본, 기차표",
+                "phrases": [
+                  "에이닷올: 등본, 기차표"
+                ]
+              },
+              {
+                "text": "이음큐브: 둘 다 아직 준비 중",
+                "phrases": [
+                  "이음큐브: 둘 다",
+                  "아직 준비 중"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "톡톡박사로 등본 떼기",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "카카오톡 더보기에서 '톡톡박사'를 열어요",
+                "phrases": [
+                  "카카오톡 더보기에서",
+                  "'톡톡박사'를 열어요"
+                ]
+              },
+              {
+                "text": "'주민등록등본 발급해 줘'라고 말하거나 써요",
+                "phrases": [
+                  "'주민등록등본 발급해 줘'라고",
+                  "말하거나 써요"
+                ]
+              },
+              {
+                "text": "본인 인증을 해요",
+                "phrases": [
+                  "본인 인증을 해요"
+                ]
+              },
+              {
+                "text": "카카오톡 증명서함에서 꺼내 봐요",
+                "phrases": [
+                  "카카오톡 증명서함에서",
+                  "꺼내 봐요"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "기차표는 결제하기 전에 날짜와 시간을 한 번 더 보세요.",
+                "phrases": [
+                  "기차표는 결제하기 전에",
+                  "날짜와 시간을",
+                  "한 번 더 보세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "정부의 무료 AI 서비스 '모두의 AI'가 12월 15일에 문을 열었어요. 카카오의 '톡톡박사', SK텔레콤의 '에이닷올', KT의 '이음큐브' 세 가지예요. 문을 연 뒤 여러 언론사가 직접 써 봤더니, 할 수 있는 일이 서로 달랐어요. 톡톡박사와 에이닷올은 주민등록등본을 떼고 KTX 표를 사는 일까지 도와줘요. 이음큐브는 아직 등본 떼는 방법만 알려 줘요. 정부 발표를 보면, 사람들은 하루 평균 증명서를 1만 5,032건 떼고 KTX 표를 2,659건 예매했어요.",
+            "nobreak": [
+              "12월 15일",
+              "1만 5,032건",
+              "2,659건"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "등본을 떼려면 주민센터에 가거나 정부 누리집에서 메뉴를 찾아야 했어요. 이제 AI가 정부 서비스와 이어져 있어서, 서류 이름만 말하면 알맞은 화면을 열어 줘요. 다만 이어진 곳이 서비스마다 달라요. 그래서 같은 '모두의 AI'라도 되는 일이 다른 거예요. 이음큐브도 기차표 예매와 증명서 떼기를 차례로 더할 계획이에요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "카카오톡을 쓴다면 톡톡박사가 쉬워요. 새 앱을 깔지 않아도 돼요. 에이닷올은 앱에서 증명서 79가지를 뗄 수 있어요. 식당에 대신 전화해 주는 기능도 있는데, 지금은 SK텔레콤 고객부터 쓸 수 있어요. 본인 인증과 기차표 결제는 내가 직접 해야 해요. 계산이나 역사 질문에는 틀린 답을 한다는 지적도 있어요. 중요한 내용은 꼭 다시 확인하세요.",
+            "nobreak": [
+              "79가지"
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "지디넷코리아, 과학기술정보통신부 발표",
+          "date": "12월 18일",
+          "url": "https://zdnet.co.kr/view/?no=20261218151227"
+        },
+        {
+          "name": "카카오 발표문",
+          "date": "",
+          "url": "https://www.kakaocorp.com/page/detail/12228"
+        },
+        {
+          "name": "매일신문",
+          "date": "12월 20일",
+          "url": "https://www.imaeil.com/page/view/2026121815521190633"
+        },
+        {
+          "name": "더퍼블릭",
+          "date": "12월 16일",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=331838"
+        },
+        {
+          "name": "머니투데이",
+          "date": "12월 14일",
+          "url": "https://www.mt.co.kr/tech/2026/12/14/2026121411155646840"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201030_fbba3f1f-a72d-42ef-96fc-e0a8c2598a7f.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201030_fbba3f1f-a72d-42ef-96fc-e0a8c2598a7f.mp3"
+      }
+    },
+    {
+      "anchor": "poet-ai",
+      "url": "https://aigo.artricx.com/posts/2026-12-21.html#poet-ai",
+      "tag": "창작",
+      "color": "blue",
+      "title": {
+        "text": "세상을 떠난 시인 이상, AI로 돌아와 말을 걸어요",
+        "phrases": [
+          "세상을 떠난",
+          "시인 이상,",
+          "AI로 돌아와 말을 걸어요"
+        ]
+      },
+      "dek": {
+        "text": "글은 사람이 쓰고, 모습과 목소리는 AI가 만들었어요.",
+        "phrases": [
+          "글은 사람이 쓰고,",
+          "모습과 목소리는",
+          "AI가 만들었어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200315_bff8e93a-37b4-4fd0-a06c-093c176000f4.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200315_bff8e93a-37b4-4fd0-a06c-093c176000f4.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "파란 벽 밤 거실 그림. 빨간 소파에 앉은 60대 부부의 뒷모습 너머로 텔레비전이 보여요. 화면 속에는 옛날 갈색 양복을 입은 젊은 시인이 등잔불 켠 책상에서 글을 쓰다가 손을 들어 인사해요. 아내는 화면을 향해 같이 손을 흔들고, 남편은 그 모습을 보며 웃어요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-21-poet-ai.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-21-poet-ai.png",
+        "viewBox": "0 0 1080 2013",
+        "title": "한눈에 보기: 90년 시인이 건너뛰어 말을 거는 시간",
+        "desc": "90년 시인이 건너뛰어 말을 거는 시간. EBS · 12월 20일 방송 · 1936년 9월 배경. 누가 무엇을 했나요: 사람 기록 살피기, 대사 쓰기, 교수의 확인, AI 모습과 목소리를 영상으로 만들기. 곧 만날 옛 국악 명인: 언제 12월 28~31일 낮 12시 20분, 어디서 국악방송 TV, 국악방송 유튜브, 누구 임방울, 이화중선, 김성기. 알아 두세요: 시인이 실제로 한 말이 아니라, 남긴 작품과 기록으로 지은 대사예요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "90년",
+          "what": {
+            "text": "시인이 건너뛰어 말을 거는 시간",
+            "phrases": [
+              "시인이 건너뛰어",
+              "말을 거는 시간"
+            ]
+          },
+          "source": "EBS · 12월 20일 방송 · 1936년 9월 배경"
+        },
+        "blocks": [
+          {
+            "head": "누가 무엇을 했나요",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "사람",
+                "text": {
+                  "text": "기록 살피기, 대사 쓰기, 교수의 확인",
+                  "phrases": [
+                    "기록 살피기, 대사 쓰기,",
+                    "교수의 확인"
+                  ]
+                }
+              },
+              {
+                "label": "AI",
+                "text": {
+                  "text": "모습과 목소리를 영상으로 만들기",
+                  "phrases": [
+                    "모습과 목소리를",
+                    "영상으로 만들기"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "head": "곧 만날 옛 국악 명인",
+            "head_style": "",
+            "type": "facts",
+            "items": [
+              {
+                "label": "언제",
+                "text": {
+                  "text": "12월 28~31일 낮 12시 20분",
+                  "phrases": [
+                    "12월 28~31일",
+                    "낮 12시 20분"
+                  ]
+                }
+              },
+              {
+                "label": "어디서",
+                "text": {
+                  "text": "국악방송 TV, 국악방송 유튜브",
+                  "phrases": [
+                    "국악방송 TV,",
+                    "국악방송 유튜브"
+                  ]
+                }
+              },
+              {
+                "label": "누구",
+                "text": {
+                  "text": "임방울, 이화중선, 김성기",
+                  "phrases": [
+                    "임방울, 이화중선,",
+                    "김성기"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "시인이 실제로 한 말이 아니라, 남긴 작품과 기록으로 지은 대사예요.",
+                "phrases": [
+                  "시인이 실제로",
+                  "한 말이 아니라,",
+                  "남긴 작품과 기록으로",
+                  "지은 대사예요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "EBS가 시인 이상을 AI로 되살린 드라마를 만들었어요. 12월 20일 밤 11시에 EBS 1TV에서 방송하기로 한 이야기예요. 이상은 소설 '날개'와 시 '오감도'를 쓴 작가예요. 스물여섯 살에 세상을 떠났어요. 방송은 1936년 9월 서울의 작은 셋방에서 시작해요. '날개'가 실린 잡지를 받은 밤, 이상이 카메라를 켜고 먼 훗날의 독자에게 이야기를 건네는 내용이에요. 프로그램 이름은 'AI 드라마-부활수업'이에요.",
+            "nobreak": [
+              "12월 20일",
+              "1936년 9월"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "옛 인물은 남은 사진과 영상이 아주 적어요. AI를 쓰면 글로만 만나던 사람을 움직이는 모습으로 보여 줄 수 있어요. 하지만 AI가 아무 말이나 지어내면 잘못된 역사를 배우게 돼요. 그래서 대사는 사람 작가가 작품과 기록을 바탕으로 썼어요. 이상을 연구한 대학교수도 내용을 살펴봤어요. AI는 그 글을 모습과 목소리로 바꾸는 일을 맡았어요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "이 프로그램은 매주 일요일 밤 11시에 새로운 이야기로 찾아와요. 책이 어렵게 느껴졌던 아이와 함께 보기 좋아요. 국악을 좋아한다면 다음 주도 기다려 보세요. 국악방송이 판소리 명창 임방울과 이화중선, 거문고 명인 김성기를 AI로 되살린 다큐멘터리를 내보내요. 인터넷에는 유명한 사람을 AI로 흉내 낸 가짜 영상도 많아요. 누가 만들었는지, AI를 썼다고 밝혔는지 살펴보는 습관이 도움이 돼요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "노컷뉴스",
+          "date": "12월 18일",
+          "url": "https://www.nocutnews.co.kr/news/6623860"
+        },
+        {
+          "name": "한국강사신문",
+          "date": "12월 19일",
+          "url": "https://www.lecturernews.com/news/articleView.html?idxno=215646"
+        },
+        {
+          "name": "스페셜타임스, EBS 소식",
+          "date": "12월 18일",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499825"
+        },
+        {
+          "name": "스페셜타임스, 국악방송 소식",
+          "date": "",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499796"
+        },
+        {
+          "name": "국악타임즈",
+          "date": "",
+          "url": "https://www.gugaktimes.com/news/article.html?no=84847"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201030_a7bc28b9-b91b-48c1-8581-efebcbc4b072.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201030_a7bc28b9-b91b-48c1-8581-efebcbc4b072.mp3"
+      }
+    },
+    {
+      "anchor": "note-comic",
+      "url": "https://aigo.artricx.com/posts/2026-12-21.html#note-comic",
+      "tag": "학교",
+      "color": "pink",
+      "title": {
+        "text": "딱딱한 공부 자료를, 구글 AI가 만화로 바꿔 줘요",
+        "phrases": [
+          "딱딱한 공부 자료를,",
+          "구글 AI가",
+          "만화로 바꿔 줘요"
+        ]
+      },
+      "dek": {
+        "text": "돈을 내는 사람만 쓰다가 이제 더 많은 사람에게 열렸어요.",
+        "phrases": [
+          "돈을 내는 사람만 쓰다가",
+          "이제 더 많은 사람에게 열렸어요."
+        ]
+      },
+      "illustration": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200314_bb99566d-b760-46fa-b3c0-bfb06939f184.png",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_200314_bb99566d-b760-46fa-b3c0-bfb06939f184.png",
+        "width": 1600,
+        "height": 1200,
+        "alt": "분홍 책상을 위에서 내려다본 그림. 왼쪽에는 회색 줄만 가득한 두꺼운 책이 펼쳐져 있고, 오른쪽에는 씨앗이 해바라기로 자라는 네 칸 만화가 있어요. 작은 로봇이 빨간 색연필로 해바라기를 칠하고, 파란 소매의 손이 돋보기로 새싹 칸을 살펴봐요"
+      },
+      "infographic": {
+        "file": "content/graphics/2026-12-21-note-comic.png",
+        "url": "https://aigo.artricx.com/content/graphics/2026-12-21-note-comic.png",
+        "viewBox": "0 0 1080 2229",
+        "title": "한눈에 보기: 4가지 만화를 만들 때 내가 고르는 것",
+        "desc": "4가지 만화를 만들 때 내가 고르는 것. 구글 · 12월 18일 발표 · 그림체, 언어, 모양, 길이. 이렇게 만들어요: 제미나이 노트북에 자료를 올려요, '스튜디오' 칸에서 만화를 눌러요, 그림체와 길이를 골라요, 마음에 안 드는 쪽은 고쳐 달라고 해요. 누가 쓸 수 있나요: 만 18세 이상, 개인 구글 계정이 있는 사람. 알아 두세요: AI가 그린 만화라 틀린 내용이 있을 수 있어요. 원래 자료와 꼭 견줘 보세요.",
+        "caption": null,
+        "kind": "card"
+      },
+      "glance": {
+        "key": {
+          "num": "4가지",
+          "what": {
+            "text": "만화를 만들 때 내가 고르는 것",
+            "phrases": [
+              "만화를 만들 때",
+              "내가 고르는 것"
+            ]
+          },
+          "source": "구글 · 12월 18일 발표 · 그림체, 언어, 모양, 길이"
+        },
+        "blocks": [
+          {
+            "head": "이렇게 만들어요",
+            "head_style": "",
+            "type": "steps",
+            "items": [
+              {
+                "text": "제미나이 노트북에 자료를 올려요",
+                "phrases": [
+                  "제미나이 노트북에",
+                  "자료를 올려요"
+                ]
+              },
+              {
+                "text": "'스튜디오' 칸에서 만화를 눌러요",
+                "phrases": [
+                  "'스튜디오' 칸에서",
+                  "만화를 눌러요"
+                ]
+              },
+              {
+                "text": "그림체와 길이를 골라요",
+                "phrases": [
+                  "그림체와 길이를",
+                  "골라요"
+                ]
+              },
+              {
+                "text": "마음에 안 드는 쪽은 고쳐 달라고 해요",
+                "phrases": [
+                  "마음에 안 드는 쪽은",
+                  "고쳐 달라고 해요"
+                ]
+              }
+            ]
+          },
+          {
+            "head": "누가 쓸 수 있나요",
+            "head_style": "",
+            "type": "list",
+            "style": "check",
+            "items": [
+              {
+                "text": "만 18세 이상",
+                "phrases": [
+                  "만 18세 이상"
+                ]
+              },
+              {
+                "text": "개인 구글 계정이 있는 사람",
+                "phrases": [
+                  "개인 구글 계정이",
+                  "있는 사람"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "head": "알아 두세요",
+            "items": [
+              {
+                "text": "AI가 그린 만화라 틀린 내용이 있을 수 있어요. 원래 자료와 꼭 견줘 보세요.",
+                "phrases": [
+                  "AI가 그린 만화라",
+                  "틀린 내용이 있을 수 있어요.",
+                  "원래 자료와",
+                  "꼭 견줘 보세요."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "qa": [
+        {
+          "q": "무슨 일이에요?",
+          "a": {
+            "text": "구글의 공부 도우미 '제미나이 노트북'에 자료를 만화로 바꾸는 기능이 있어요. 12월 8일에 나왔을 때는 유료 요금제를 쓰는 사람이 먼저 썼어요. 12월 18일에는 구글이 개인 구글 계정이 있는 어른도 쓸 수 있다고 알렸어요. 내가 올린 글을 AI가 읽고, 그 내용을 여러 칸 만화로 그려요. 제미나이 노트북의 예전 이름은 '노트북LM'이에요.",
+            "nobreak": [
+              "12월 8일",
+              "12월 18일"
+            ]
+          }
+        },
+        {
+          "q": "왜 그래요?",
+          "a": {
+            "text": "글만 가득한 자료는 읽다가 지치기 쉬워요. 그림과 이야기로 보면 흐름을 먼저 잡을 수 있어요. 이 도구는 인터넷 아무 글이 아니라 내가 올린 자료를 바탕으로 만들어요. 소리로 듣는 기능도 새로워져요. 여러 목소리에 음악과 효과음을 넣어, 라디오 이야기처럼 자료를 들려줘요. 이 기능은 몇 주에 걸쳐 차례로 열려요."
+          }
+        },
+        {
+          "q": "나한테는요?",
+          "a": {
+            "text": "자격증 공부나 모임 자료, 손주에게 들려줄 이야기를 만화로 바꿔 볼 수 있어요. 나이 제한이 있어서 아이가 혼자 쓸 수는 없어요. 어른이 만들어 함께 보는 편이 좋아요. 만화에 한국말이 매끄럽게 들어가는지는 구글이 따로 밝히지 않았어요. 짧은 자료로 먼저 시험해 보세요. 쓸 수 있는 횟수에도 제한이 있어요. 가족의 건강 기록이나 회사 비밀 문서는 올리지 않는 편이 안전해요."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "name": "구글 워크스페이스 소식",
+          "date": "12월 18일",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html"
+        },
+        {
+          "name": "구글 블로그",
+          "date": "12월 16일",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+        },
+        {
+          "name": "어댑티드",
+          "date": "12월 20일",
+          "url": "https://adaptd.ai/updates/gemini-notebook-comics-immersive-audio/"
+        },
+        {
+          "name": "테스팅카탈로그",
+          "date": "12월 9일",
+          "url": "https://www.testingcatalog.com/gemini-notebook-gets-comics-powered-by-nano-banana-3/"
+        }
+      ],
+      "audio": {
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201029_484e6952-ea8e-415b-b784-39789f0b55d2.mp3",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261220_201029_484e6952-ea8e-415b-b784-39789f0b55d2.mp3"
+      }
+    }
+  ],
+  "soon": null,
+  "words": [
+    {
+      "word": "주민등록등본",
+      "meaning": {
+        "text": "우리 집에 누가 사는지 나라가 확인해 주는 서류",
+        "phrases": [
+          "우리 집에 누가 사는지",
+          "나라가 확인해 주는 서류"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "본인 인증",
+      "meaning": {
+        "text": "내가 진짜 나인지 확인하는 절차",
+        "phrases": [
+          "내가 진짜 나인지",
+          "확인하는 절차"
+        ]
+      },
+      "color": "yellow"
+    },
+    {
+      "word": "AI 복원",
+      "meaning": {
+        "text": "옛 사람의 모습과 목소리를 AI로 다시 만드는 일",
+        "phrases": [
+          "옛 사람의 모습과 목소리를",
+          "AI로 다시 만드는 일"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "명창",
+      "meaning": {
+        "text": "판소리를 아주 뛰어나게 부르는 사람",
+        "phrases": [
+          "판소리를",
+          "아주 뛰어나게 부르는 사람"
+        ]
+      },
+      "color": "blue"
+    },
+    {
+      "word": "제미나이 노트북",
+      "meaning": {
+        "text": "올린 자료를 읽고 공부를 도와주는 구글의 AI",
+        "phrases": [
+          "올린 자료를 읽고",
+          "공부를 도와주는",
+          "구글의 AI"
+        ]
+      },
+      "color": "pink"
+    }
+  ]
+}
