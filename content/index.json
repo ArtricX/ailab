@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-22",
+      "title": "시 쓰고 결혼식 연 AI, 빚 걱정 상담 AI, 노쇠를 짐작하는 AI",
+      "file": "content/2026-12-22.json",
+      "stories": [
+        {
+          "anchor": "ai-wedding",
+          "tag": "안전",
+          "color": "blue",
+          "title": "칩 연구를 맡긴 AI들, 일은 미루고 시 쓰고 결혼식을 열었어요"
+        },
+        {
+          "anchor": "money-ai",
+          "tag": "돈",
+          "color": "green",
+          "title": "빚과 대출이 걱정될 때, 나라의 AI가 맞는 길을 찾아 줘요"
+        },
+        {
+          "anchor": "frail-ai",
+          "tag": "건강",
+          "color": "yellow",
+          "title": "심전도와 가슴 엑스레이로, AI가 어르신의 '노쇠'를 짐작해요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "title": "무료 AI로 등본 떼기, AI로 만난 시인, 만화가 된 공부 자료",
       "file": "content/2026-12-21.json",
