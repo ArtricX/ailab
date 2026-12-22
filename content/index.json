@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-23",
+      "title": "다시 보는 수학 시험, AI 안전을 요구한 간호사, 달걀 줍는 AI 로봇",
+      "file": "content/2026-12-23.json",
+      "stories": [
+        {
+          "anchor": "math-retest",
+          "tag": "학교",
+          "color": "pink",
+          "title": "AI 부정 의혹이 나온 미국 수학 대회, 금속 탐지기 두고 다시 시험 봐요"
+        },
+        {
+          "anchor": "nurse-ai",
+          "tag": "건강",
+          "color": "blue",
+          "title": "미국 간호사 약 2만 5천 명, AI 안전 약속을 요구하며 파업했어요"
+        },
+        {
+          "anchor": "farm-robot",
+          "tag": "일",
+          "color": "green",
+          "title": "달걀을 줍고 불을 끄는 국산 AI 로봇들이 일터에서 시험을 마쳤어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "title": "시 쓰고 결혼식 연 AI, 빚 걱정 상담 AI, 노쇠를 짐작하는 AI",
       "file": "content/2026-12-22.json",
