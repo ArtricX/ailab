@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-24",
+      "title": "가짜 공무원 잡는 AI, 말 한 번에 움직이는 차, 늘어난 AI 해킹",
+      "file": "content/2026-12-24.json",
+      "stories": [
+        {
+          "anchor": "modu-made",
+          "tag": "일",
+          "color": "yellow",
+          "title": "가짜 공무원 잡는 AI, 국민이 직접 만들었어요"
+        },
+        {
+          "anchor": "car-ai",
+          "tag": "생활",
+          "color": "blue",
+          "title": "음악 끄고 화면은 어둡게, 차 안 AI가 말 한 번에 해 줘요"
+        },
+        {
+          "anchor": "ai-hack",
+          "tag": "안전",
+          "color": "pink",
+          "title": "AI 해킹이 늘자, 도와 달라는 전화가 30배 넘게 늘었어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "title": "다시 보는 수학 시험, AI 안전을 요구한 간호사, 달걀 줍는 AI 로봇",
       "file": "content/2026-12-23.json",

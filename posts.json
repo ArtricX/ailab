@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "가짜 공무원 잡는 AI,|말 한 번에|움직이는 차,|늘어난 AI 해킹",
+    "summary": "휴대폰으로 명함을 찍으면 사칭 위험을 알려 주는 AI처럼, 국민이 넉 달 동안 만든 AI 서비스 4,325개가 공개됐어요. 말 한 번으로 여러 기능을 움직이는 차량용 AI가 나왔고, AI 해킹이 늘며 도움 요청 전화가 30배 넘게 늘었다는 소식도 있어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "일",
+        "color": "yellow",
+        "anchor": "modu-made",
+        "title": "가짜 공무원 잡는 AI,|국민이 직접|만들었어요",
+        "dek": "넉 달 동안 국민이 만든|AI 서비스 4,325개가|공개됐어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200353_0c3e5770-246a-42c2-91c3-06b9375f069e.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200353_0c3e5770-246a-42c2-91c3-06b9375f069e_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "blue",
+        "anchor": "car-ai",
+        "title": "음악 끄고 화면은 어둡게,|차 안 AI가|말 한 번에 해 줘요",
+        "dek": "LG유플러스 '익시 드라이빙'이|새 렉스턴에 처음 들어가요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200352_e290fa10-14d0-4a91-b05b-1f4cedd877ca.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200352_e290fa10-14d0-4a91-b05b-1f4cedd877ca_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "pink",
+        "anchor": "ai-hack",
+        "title": "AI 해킹이 늘자,|도와 달라는 전화가|30배 넘게 늘었어요",
+        "dek": "덜 지킨 시험용 웹사이트가|먼저 노려져요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200349_19bfd8cb-d093-491e-9a06-fbc478d0765a.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261223_200349_19bfd8cb-d093-491e-9a06-fbc478d0765a_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "사칭",
+        "meaning": "다른 사람이나 기관인 척|속이는 것"
+      },
+      {
+        "word": "AI 에이전트",
+        "meaning": "말로 부탁하면|여러 일을 알아서 해 주는 AI"
+      },
+      {
+        "word": "거대 언어 모델",
+        "meaning": "아주 많은 글을 배워|사람 말을 알아듣는 AI"
+      },
+      {
+        "word": "해킹",
+        "meaning": "허락 없이|남의 컴퓨터나 웹사이트에|몰래 들어가는 것"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "다시 보는 수학 시험,|AI 안전을|요구한 간호사,|달걀 줍는 AI 로봇",
     "summary": "AI 부정 의혹이 나온 미국 여학생 수학 대회가 금속 탐지기를 두고 다시 시험을 봐요. 미국 간호사 약 2만 5천 명은 AI 안전 약속을 요구하며 파업했고, 달걀을 줍고 불을 끄는 국산 AI 로봇들이 일터 시험 성과를 선보였어요.",
