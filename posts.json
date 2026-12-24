@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "한강 구조 AI 드론,|소리 만드는 챗GPT,|예금 묻는 AI",
+    "summary": "서울 반포대교에서 물에 빠지는 소리를 AI가 듣고, 약 2분 만에 드론이 구명튜브를 떨어뜨리는 구조 시연이 열렸어요. 챗GPT는 글로 부탁하면 효과음과 배경 음악을 만들어 주고, 예금보험공사는 예금 보호를 말로 묻는 AI 안내를 시작했어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "han-rescue",
+        "title": "한강을 지키는 AI,|2분 만에|구명튜브를 보내요",
+        "dek": "반포대교에서 시연한 AI 구조,|2027년 2월부터|정식으로 써요.",
+        "illust": "assets/img/han-rescue-20261225-v3.webp",
+        "thumb": "assets/img/han-rescue-20261225-v3_min.webp"
+      },
+      {
+        "tag": "창작",
+        "color": "yellow",
+        "anchor": "chatgpt-sound",
+        "title": "챗GPT가 이제|효과음과 배경 음악도|만들어 줘요",
+        "dek": "글로 부탁하면|영상에 넣을 소리를|만들어 줘요.",
+        "illust": "assets/img/hf_20261224_200746_d4330dbb-a5e1-4fdb-a5bd-a9420e832e45.webp",
+        "thumb": "assets/img/hf_20261224_200746_d4330dbb-a5e1-4fdb-a5bd-a9420e832e45_min.webp"
+      },
+      {
+        "tag": "돈",
+        "color": "green",
+        "anchor": "yesom-ai",
+        "title": "예금 보호가 궁금할 때,|예금보험공사 AI에게|말로 물어봐요",
+        "dek": "가입이나 본인 인증 없이|홈페이지에서|바로 쓸 수 있어요.",
+        "illust": "assets/img/hf_20261224_200748_f3c04723-7193-477b-aff1-40fb75fa9f27.webp",
+        "thumb": "assets/img/hf_20261224_200748_f3c04723-7193-477b-aff1-40fb75fa9f27_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "구명튜브",
+        "meaning": "물에 빠진 사람이 붙잡고|떠 있게 돕는 고리"
+      },
+      {
+        "word": "AI 반도체",
+        "meaning": "AI 계산을 빠르게 하려고|만든 컴퓨터 부품"
+      },
+      {
+        "word": "효과음",
+        "meaning": "영상이나 게임에서|장면을 살려 주는 소리"
+      },
+      {
+        "word": "예금 보호",
+        "meaning": "금융회사가 문을 닫아도|맡긴 돈을 정해진 만큼|돌려주는 제도"
+      },
+      {
+        "word": "생성형 AI",
+        "meaning": "질문에 맞춰|글이나 그림을|새로 만들어 내는 AI"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "가짜 공무원 잡는 AI,|말 한 번에|움직이는 차,|늘어난 AI 해킹",
     "summary": "휴대폰으로 명함을 찍으면 사칭 위험을 알려 주는 AI처럼, 국민이 넉 달 동안 만든 AI 서비스 4,325개가 공개됐어요. 말 한 번으로 여러 기능을 움직이는 차량용 AI가 나왔고, AI 해킹이 늘며 도움 요청 전화가 30배 넘게 늘었다는 소식도 있어요.",

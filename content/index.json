@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-25",
+      "title": "한강 구조 AI 드론, 소리 만드는 챗GPT, 예금 묻는 AI",
+      "file": "content/2026-12-25.json",
+      "stories": [
+        {
+          "anchor": "han-rescue",
+          "tag": "안전",
+          "color": "blue",
+          "title": "한강을 지키는 AI, 2분 만에 구명튜브를 보내요"
+        },
+        {
+          "anchor": "chatgpt-sound",
+          "tag": "창작",
+          "color": "yellow",
+          "title": "챗GPT가 이제 효과음과 배경 음악도 만들어 줘요"
+        },
+        {
+          "anchor": "yesom-ai",
+          "tag": "돈",
+          "color": "green",
+          "title": "예금 보호가 궁금할 때, 예금보험공사 AI에게 말로 물어봐요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "가짜 공무원 잡는 AI, 말 한 번에 움직이는 차, 늘어난 AI 해킹",
       "file": "content/2026-12-24.json",
