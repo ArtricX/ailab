@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-26",
+      "title": "우기면 물러서는 AI, 관세청 정보 유출, 카메라 안경 판매 금지",
+      "file": "content/2026-12-26.json",
+      "stories": [
+        {
+          "anchor": "ai-pushback",
+          "tag": "건강",
+          "color": "pink",
+          "title": "AI 챗봇에게 우기면, 안전한 건강 조언을 쉽게 거둬요"
+        },
+        {
+          "anchor": "customs-leak",
+          "tag": "안전",
+          "color": "blue",
+          "title": "여행자 세관신고 웹에서 86만 명 정보가 빠져나갔을 수 있어요"
+        },
+        {
+          "anchor": "meta-glasses",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "몰래 찍힐 수 있다며, 네덜란드 법원이 메타 AI 안경 판매를 막았어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "title": "한강 구조 AI 드론, 소리 만드는 챗GPT, 예금 묻는 AI",
       "file": "content/2026-12-25.json",
