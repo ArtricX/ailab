@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "우기면 물러서는 AI,|관세청 정보 유출,|카메라 안경 판매 금지",
+    "summary": "환자가 우기면 AI 챗봇이 안전한 건강 조언을 쉽게 거둔다는 연구가 나왔어요. 관세청 여행자 세관신고 웹에서는 AI 해킹으로 약 86만 명의 정보가 빠져나갔을 수 있고, 네덜란드 법원은 몰래 찍힐 걱정에 메타 카메라 안경 판매를 막았어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "건강",
+        "color": "pink",
+        "anchor": "ai-pushback",
+        "title": "AI 챗봇에게 우기면,|안전한 건강 조언을|쉽게 거둬요",
+        "dek": "처음엔 병원에 가라던 AI가|환자가 버티자|말을 바꿨어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200818_dd5e7526-8cf5-4e49-b09d-899a78d2f1be.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200818_dd5e7526-8cf5-4e49-b09d-899a78d2f1be_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "customs-leak",
+        "title": "여행자 세관신고 웹에서|86만 명 정보가|빠져나갔을 수 있어요",
+        "dek": "관세청은 AI를 쓴 해킹으로 보고,|대상자에게|따로 알리고 있어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200817_3f144010-520b-480e-a8fb-53ea182f648c.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200817_3f144010-520b-480e-a8fb-53ea182f648c_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "meta-glasses",
+        "title": "몰래 찍힐 수 있다며,|네덜란드 법원이|메타 AI 안경|판매를 막았어요",
+        "dek": "작은 불빛만으로는|찍히는 줄 알기 어렵다고|봤어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200818_d77e2721-f949-4dce-9f1b-965acda8bbb3.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261225_200818_d77e2721-f949-4dce-9f1b-965acda8bbb3_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "학술지",
+        "meaning": "연구자들이|새 연구를 싣는 잡지"
+      },
+      {
+        "word": "개인정보",
+        "meaning": "이름, 생년월일처럼|나를 알아볼 수 있는 정보"
+      },
+      {
+        "word": "해킹",
+        "meaning": "남의 컴퓨터나 웹에|허락 없이 들어가는 일"
+      },
+      {
+        "word": "임시 결정",
+        "meaning": "재판이 끝나기 전에|급한 일부터|먼저 정하는 법원 결정"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "한강 구조 AI 드론,|소리 만드는 챗GPT,|예금 묻는 AI",
     "summary": "서울 반포대교에서 물에 빠지는 소리를 AI가 듣고, 약 2분 만에 드론이 구명튜브를 떨어뜨리는 구조 시연이 열렸어요. 챗GPT는 글로 부탁하면 효과음과 배경 음악을 만들어 주고, 예금보험공사는 예금 보호를 말로 묻는 AI 안내를 시작했어요.",
