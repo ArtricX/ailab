@@ -11,8 +11,8 @@
         "anchor": "ai-call",
         "title": "AI 비서가 건|민원 전화,|경주시는|본인이 직접 걸어 달래요",
         "dek": "누가 맡긴 전화인지|전화로는|확인하기 어렵기 때문이에요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08_min.webp"
+        "illust": "assets/img/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08.webp",
+        "thumb": "assets/img/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08_min.webp"
       },
       {
         "tag": "생활",
@@ -20,8 +20,8 @@
         "anchor": "smartthings-gpt",
         "title": "\"거실 불 좀 줄여 줘\",|챗GPT에게 말하면|삼성 기기가 움직여요",
         "dek": "삼성 스마트싱스가|챗GPT 안에서|쓸 수 있게 됐어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242_min.webp"
+        "illust": "assets/img/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242.webp",
+        "thumb": "assets/img/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242_min.webp"
       },
       {
         "tag": "안전",
@@ -29,8 +29,8 @@
         "anchor": "face-stealer",
         "title": "영상통화 속|아는 얼굴,|해커가 몰래 찍어 둔|영상일 수 있어요",
         "dek": "북한 해커들이|AI까지 써서|가상화폐를 빼냈다는|보도가 나왔어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595_min.webp"
+        "illust": "assets/img/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595.webp",
+        "thumb": "assets/img/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595_min.webp"
       }
     ],
     "keywords": [
