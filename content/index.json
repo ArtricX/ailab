@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-27",
+      "title": "AI 비서 전화 응대, 챗GPT로 집안 기기, 얼굴 훔친 해커",
+      "file": "content/2026-12-27.json",
+      "stories": [
+        {
+          "anchor": "ai-call",
+          "tag": "생활",
+          "color": "green",
+          "title": "AI 비서가 건 민원 전화, 경주시는 본인이 직접 걸어 달래요"
+        },
+        {
+          "anchor": "smartthings-gpt",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "\"거실 불 좀 줄여 줘\", 챗GPT에게 말하면 삼성 기기가 움직여요"
+        },
+        {
+          "anchor": "face-stealer",
+          "tag": "안전",
+          "color": "blue",
+          "title": "영상통화 속 아는 얼굴, 해커가 몰래 찍어 둔 영상일 수 있어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "title": "우기면 물러서는 AI, 관세청 정보 유출, 카메라 안경 판매 금지",
       "file": "content/2026-12-26.json",
