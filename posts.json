@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "AI 비서 전화 응대,|챗GPT로 집안 기기,|얼굴 훔친 해커",
+    "summary": "경주시가 AI 비서가 건 민원 전화에는 본인이 직접 걸어 달라고 안내하는 기준을 만들었어요. 삼성 스마트싱스는 챗GPT에게 말로 집안 기기를 움직이게 했고, 북한 해커들이 AI를 써서 아는 사람 얼굴로 영상통화를 걸어 가상화폐를 빼냈다는 보도가 나왔어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "green",
+        "anchor": "ai-call",
+        "title": "AI 비서가 건|민원 전화,|경주시는|본인이 직접 걸어 달래요",
+        "dek": "누가 맡긴 전화인지|전화로는|확인하기 어렵기 때문이에요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_0b9ededb-4f31-4261-9ee3-5d5fd54c2f08_min.webp"
+      },
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "smartthings-gpt",
+        "title": "\"거실 불 좀 줄여 줘\",|챗GPT에게 말하면|삼성 기기가 움직여요",
+        "dek": "삼성 스마트싱스가|챗GPT 안에서|쓸 수 있게 됐어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195730_7f5eaac5-bfe2-49a8-8930-466898f25242_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "face-stealer",
+        "title": "영상통화 속|아는 얼굴,|해커가 몰래 찍어 둔|영상일 수 있어요",
+        "dek": "북한 해커들이|AI까지 써서|가상화폐를 빼냈다는|보도가 나왔어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261226_195729_470d32f9-9d49-4276-b244-4815e5e1f595_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "민원",
+        "meaning": "관청에 무엇을 묻거나|처리해 달라고 하는 일"
+      },
+      {
+        "word": "대리인",
+        "meaning": "남의 부탁을 받아|대신 일을 처리하는 사람"
+      },
+      {
+        "word": "플러그인",
+        "meaning": "앱에 덧붙여|새 기능을 더하는|작은 프로그램"
+      },
+      {
+        "word": "가상화폐",
+        "meaning": "인터넷에서만 쓰는|디지털 돈"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "우기면 물러서는 AI,|관세청 정보 유출,|카메라 안경 판매 금지",
     "summary": "환자가 우기면 AI 챗봇이 안전한 건강 조언을 쉽게 거둔다는 연구가 나왔어요. 관세청 여행자 세관신고 웹에서는 AI 해킹으로 약 86만 명의 정보가 빠져나갔을 수 있고, 네덜란드 법원은 몰래 찍힐 걱정에 메타 카메라 안경 판매를 막았어요.",
