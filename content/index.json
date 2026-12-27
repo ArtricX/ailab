@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-28",
+      "title": "모두의 AI 오답 고침, 사진 두 장 수리 신청, 운전대 없는 차",
+      "file": "content/2026-12-28.json",
+      "stories": [
+        {
+          "anchor": "modu-fix",
+          "tag": "생활",
+          "color": "pink",
+          "title": "세차장에 걸어가라던 모두의 AI, 엉뚱한 답을 고쳐요"
+        },
+        {
+          "anchor": "lh-repair",
+          "tag": "생활",
+          "color": "green",
+          "title": "고장 난 곳 사진 두 장, LH 임대주택은 AI가 밤에도 수리 신청을 받아요"
+        },
+        {
+          "anchor": "no-wheel",
+          "tag": "생활",
+          "color": "blue",
+          "title": "운전대도 페달도 없는 자율주행차, 일본이 길을 열었어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "title": "AI 비서 전화 응대, 챗GPT로 집안 기기, 얼굴 훔친 해커",
       "file": "content/2026-12-27.json",
