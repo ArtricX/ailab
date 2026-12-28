@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-29",
+      "title": "카톡 AI 비서 하츠, AI 비서 개인정보 기준, 어르신 AI 돌봄",
+      "file": "content/2026-12-29.json",
+      "stories": [
+        {
+          "anchor": "hearts",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "카카오톡 속 AI 비서 '하츠', 오늘부터 시험해요"
+        },
+        {
+          "anchor": "agent-privacy",
+          "tag": "안전",
+          "color": "blue",
+          "title": "AI 비서에게 일을 맡겨도, 꼭 필요한 정보만 써야 해요"
+        },
+        {
+          "anchor": "smart-care",
+          "tag": "건강",
+          "color": "pink",
+          "title": "외출인지 위험인지 AI가 가려서 어르신 돌봄을 도와요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "title": "모두의 AI 오답 고침, 사진 두 장 수리 신청, 운전대 없는 차",
       "file": "content/2026-12-28.json",

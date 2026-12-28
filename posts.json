@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "카톡 AI 비서 하츠,|AI 비서|개인정보 기준,|어르신 AI 돌봄",
+    "summary": "카카오톡 안에서 일을 돕는 AI 비서 하츠를 오늘부터 일부 사람이 먼저 써 봐요. AI 비서에게 일을 맡겨도 꼭 필요한 정보만 쓰게 하는 정부 기준이 나왔고, 서울시는 AI가 어르신의 외출과 위험을 가려 주는 돌봄을 모든 구로 넓혀요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "hearts",
+        "title": "카카오톡 속 AI 비서|'하츠',|오늘부터|시험해요",
+        "dek": "두 손가락으로 화면을 밀면 나와서|메시지와 일정을|도와줘요.",
+        "illust": "assets/img/hf_20261228_200022_6c8cb1a2-40ac-4a2e-ab91-62bfe727ad87.webp",
+        "thumb": "assets/img/hf_20261228_200022_6c8cb1a2-40ac-4a2e-ab91-62bfe727ad87_min.webp"
+      },
+      {
+        "tag": "안전",
+        "color": "blue",
+        "anchor": "agent-privacy",
+        "title": "AI 비서에게|일을 맡겨도,|꼭 필요한 정보만|써야 해요",
+        "dek": "AI가 잘못해도|책임은 서비스 회사에 있다는|기준이 나왔어요.",
+        "illust": "assets/img/hf_20261228_200030_5dc648db-48f9-450c-a04d-215ce19802e1.webp",
+        "thumb": "assets/img/hf_20261228_200030_5dc648db-48f9-450c-a04d-215ce19802e1_min.webp"
+      },
+      {
+        "tag": "건강",
+        "color": "pink",
+        "anchor": "smart-care",
+        "title": "외출인지 위험인지|AI가 가려서|어르신 돌봄을|도와요",
+        "dek": "서울시가 내년 하반기,|25개 모든 구로|넓혀요.",
+        "illust": "assets/img/hf_20261228_200028_1ba67de2-c958-47b0-89ca-d3eb3f9ebf6f.webp",
+        "thumb": "assets/img/hf_20261228_200028_1ba67de2-c958-47b0-89ca-d3eb3f9ebf6f_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "비공개 시험",
+        "meaning": "정식으로 내놓기 전에|정해진 사람만 먼저 써 보는 것"
+      },
+      {
+        "word": "에이전틱 AI",
+        "meaning": "시키면 스스로 찾고|예약까지 해내는 AI"
+      },
+      {
+        "word": "블루투스",
+        "meaning": "가까운 기기끼리|선 없이 이어 주는 기술"
+      },
+      {
+        "word": "생활지원사",
+        "meaning": "어르신 집을 찾아가|안부를 살피는 사람"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "모두의 AI 오답 고침,|사진 두 장 수리 신청,|운전대 없는 차",
     "summary": "정부의 무료 AI 서비스 모두의 AI가 엉뚱한 답을 줄이도록 고치고, 31일부터 KTX 예매도 넓혀요. LH 임대주택 입주민은 고장 난 곳 사진 두 장만 올리면 AI가 수리 신청을 받아 주고, 일본은 운전대 없는 자율주행차를 허용했어요.",
