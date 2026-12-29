@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-30",
+      "title": "AI 팬 영화 삭제, 학교 AI 안내서, 청년 AI 첫 일자리",
+      "file": "content/2026-12-30.json",
+      "stories": [
+        {
+          "anchor": "ai-fan-film",
+          "tag": "창작",
+          "color": "blue",
+          "title": "AI로 닷새 만에 만든 만화 영화, 저작권 신고로 내려갔어요"
+        },
+        {
+          "anchor": "school-guide",
+          "tag": "학교",
+          "color": "green",
+          "title": "학교에서 AI 쓰는 법, 초등·중고등·선생님용 안내서가 나왔어요"
+        },
+        {
+          "anchor": "ai-first-job",
+          "tag": "일",
+          "color": "yellow",
+          "title": "AI 공부한 청년을 뽑으면, 회사에 월 최대 235만 원을 줘요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "title": "카톡 AI 비서 하츠, AI 비서 개인정보 기준, 어르신 AI 돌봄",
       "file": "content/2026-12-29.json",
