@@ -643,5 +643,20 @@
     "hash": "a7402c2f02d92f4c",
     "width": 1080,
     "height": 2313
+  },
+  "2026-12-31-ai-check.png": {
+    "hash": "c89d9f884a3b1eb6",
+    "width": 1080,
+    "height": 2223
+  },
+  "2026-12-31-ai-pay.png": {
+    "hash": "6ad4d004f2603180",
+    "width": 1080,
+    "height": 2202
+  },
+  "2026-12-31-frontier-ai.png": {
+    "hash": "65ab95979e533b5b",
+    "width": 1080,
+    "height": 2463
   }
 }
