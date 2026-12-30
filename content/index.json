@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2026-12-31",
+      "title": "AI 대신 결제, 프론티어 AI 회사, AI 검사 기준",
+      "file": "content/2026-12-31.json",
+      "stories": [
+        {
+          "anchor": "ai-pay",
+          "tag": "돈",
+          "color": "yellow",
+          "title": "AI 비서가 내 대신 이체·결제하는 서비스, 내년 초 시험해요"
+        },
+        {
+          "anchor": "frontier-ai",
+          "tag": "일",
+          "color": "blue",
+          "title": "세계 최고 AI를 만들 새 회사, 정부와 기업이 함께 세워요"
+        },
+        {
+          "anchor": "ai-check",
+          "tag": "안전",
+          "color": "pink",
+          "title": "병원·은행·채용에 쓰는 AI, 안전한지 검사하는 기준이 나왔어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "title": "AI 팬 영화 삭제, 학교 AI 안내서, 청년 AI 첫 일자리",
       "file": "content/2026-12-30.json",
