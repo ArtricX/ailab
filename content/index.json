@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2027-01-01",
+      "title": "사람 상담원 연결, 새해 생활 AI, 제미나이 코드 도난",
+      "file": "content/2027-01-01.json",
+      "stories": [
+        {
+          "anchor": "human-agent",
+          "tag": "생활",
+          "color": "pink",
+          "title": "\"사람 바꿔 주세요\" 하면, 큰 회사는 사람 상담원을 연결해야 해요"
+        },
+        {
+          "anchor": "new-year-ai",
+          "tag": "생활",
+          "color": "green",
+          "title": "장보기 값 비교부터 세금 상담까지, 올해 차례로 나오는 생활 속 AI"
+        },
+        {
+          "anchor": "gemini-theft",
+          "tag": "안전",
+          "color": "blue",
+          "title": "구글이 AI 제미나이의 코드를 해커에게 도둑맞았어요"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "title": "AI 대신 결제, 프론티어 AI 회사, AI 검사 기준",
       "file": "content/2026-12-31.json",
