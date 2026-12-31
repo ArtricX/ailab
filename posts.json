@@ -11,8 +11,8 @@
         "anchor": "human-agent",
         "title": "\"사람 바꿔 주세요\" 하면,|큰 회사는|사람 상담원을|연결해야 해요",
         "dek": "미국 캘리포니아에서|오늘부터 시행되는|새 법이에요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195729_da1b8f71-f67a-429d-b2c6-0812462eaafd.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195729_da1b8f71-f67a-429d-b2c6-0812462eaafd_min.webp"
+        "illust": "assets/img/hf_20261231_195729_da1b8f71-f67a-429d-b2c6-0812462eaafd.webp",
+        "thumb": "assets/img/hf_20261231_195729_da1b8f71-f67a-429d-b2c6-0812462eaafd_min.webp"
       },
       {
         "tag": "생활",
@@ -20,8 +20,8 @@
         "anchor": "new-year-ai",
         "title": "장보기 값 비교부터|세금 상담까지,|올해 차례로 나오는|생활 속 AI",
         "dek": "정부가 새해 달라지는 일을|책 한 권으로 묶어 냈어요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195731_5780652a-99e7-44fc-a512-1624177266a7.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195731_5780652a-99e7-44fc-a512-1624177266a7_min.webp"
+        "illust": "assets/img/hf_20261231_195731_5780652a-99e7-44fc-a512-1624177266a7.webp",
+        "thumb": "assets/img/hf_20261231_195731_5780652a-99e7-44fc-a512-1624177266a7_min.webp"
       },
       {
         "tag": "안전",
@@ -29,8 +29,8 @@
         "anchor": "gemini-theft",
         "title": "구글이|AI 제미나이의 코드를|해커에게|도둑맞았어요",
         "dek": "이용자 정보가 빠져나간|흔적은 없대요.",
-        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195730_a1be37cc-2eae-4088-8ef0-9ccc18227ea3.png",
-        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20261231_195730_a1be37cc-2eae-4088-8ef0-9ccc18227ea3_min.webp"
+        "illust": "assets/img/hf_20261231_195730_a1be37cc-2eae-4088-8ef0-9ccc18227ea3.webp",
+        "thumb": "assets/img/hf_20261231_195730_a1be37cc-2eae-4088-8ef0-9ccc18227ea3_min.webp"
       }
     ],
     "keywords": [
