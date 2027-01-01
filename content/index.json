@@ -2,6 +2,31 @@
   "schema": 1,
   "posts": [
     {
+      "date": "2027-01-02",
+      "title": "AI 장난감 금지, 유럽 은행 해킹, AI 심사 설명",
+      "file": "content/2027-01-02.json",
+      "stories": [
+        {
+          "anchor": "ai-toy",
+          "tag": "생활",
+          "color": "yellow",
+          "title": "아이와 이야기하는 AI 인형, 캘리포니아에서 4년 동안 못 팔아요"
+        },
+        {
+          "anchor": "eu-bank",
+          "tag": "돈",
+          "color": "blue",
+          "title": "해킹 공격이 몰려, 유럽 은행 18곳이 인터넷 뱅킹을 줄였어요"
+        },
+        {
+          "anchor": "ai-review",
+          "tag": "일",
+          "color": "green",
+          "title": "취업·대출 심사에 AI를 썼다면, 이유를 묻고 다시 봐 달라 할 수 있어요"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "title": "사람 상담원 연결, 새해 생활 AI, 제미나이 코드 도난",
       "file": "content/2027-01-01.json",

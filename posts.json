@@ -1,5 +1,58 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "AI 장난감 금지,|유럽 은행 해킹,|AI 심사 설명",
+    "summary": "미국 캘리포니아에서 아이와 대화하는 AI 장난감을 4년 동안 팔 수 없게 됐어요. 해킹 공격이 몰려 유럽 은행 18곳이 인터넷 뱅킹을 줄였고, 콜로라도에서는 AI가 심사에 쓰이면 이유를 물을 수 있어요.",
+    "minutes": 5,
+    "stories": [
+      {
+        "tag": "생활",
+        "color": "yellow",
+        "anchor": "ai-toy",
+        "title": "아이와 이야기하는|AI 인형,|캘리포니아에서|4년 동안 못 팔아요",
+        "dek": "새해 첫날부터|시행된 법이에요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195918_5ae90ba9-934a-423a-b386-5c35181e1cac.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195918_5ae90ba9-934a-423a-b386-5c35181e1cac_min.webp"
+      },
+      {
+        "tag": "돈",
+        "color": "blue",
+        "anchor": "eu-bank",
+        "title": "해킹 공격이 몰려,|유럽 은행 18곳이|인터넷 뱅킹을|줄였어요",
+        "dek": "AI를 쓴 공격이라는 말도 있지만,|아직 확인되지 않았어요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195920_a43f605e-58ce-4a93-bbcb-523d94fd3140.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195920_a43f605e-58ce-4a93-bbcb-523d94fd3140_min.webp"
+      },
+      {
+        "tag": "일",
+        "color": "green",
+        "anchor": "ai-review",
+        "title": "취업·대출 심사에|AI를 썼다면,|이유를 묻고|다시 봐 달라 할 수 있어요",
+        "dek": "미국 콜로라도주에서|새해부터 시행된 법이에요.",
+        "illust": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195919_3ce74dae-4ed6-48b0-83f8-b6f8f269d3da.png",
+        "thumb": "https://d8j0ntlcm91z4.cloudfront.net/user_2ygbcttAm6drSvnnNj3z0QohSs0/hf_20270101_195919_3ce74dae-4ed6-48b0-83f8-b6f8f269d3da_min.webp"
+      }
+    ],
+    "keywords": [
+      {
+        "word": "챗봇",
+        "meaning": "사람처럼 글이나 말로|대화하는 AI 프로그램"
+      },
+      {
+        "word": "해킹",
+        "meaning": "남의 컴퓨터에 몰래 들어가|망가뜨리거나 훔치는 일"
+      },
+      {
+        "word": "전산",
+        "meaning": "은행 같은 곳의 일을|처리하는 컴퓨터 시스템"
+      },
+      {
+        "word": "심사",
+        "meaning": "조건에 맞는지|꼼꼼히 살펴 정하는 일"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "title": "사람 상담원 연결,|새해 생활 AI,|제미나이 코드 도난",
     "summary": "미국 캘리포니아에서 오늘부터 큰 회사는 AI 상담 대신 사람 상담원을 연결해 줘야 해요. 장보기 값 비교와 세금 상담 AI가 올해 차례로 나오고, 구글은 AI 제미나이의 코드를 해커에게 도둑맞았다고 밝혔어요.",
